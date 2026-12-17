@@ -250,7 +250,6 @@ h3 { font-size: clamp(1.12rem, 2vw, 1.35rem); }
   object-fit: cover;
   border-radius: .75rem;
   background: var(--accent-soft);
-  box-shadow: 0 0 0 5px var(--page), 0 0 0 6px var(--line);
 }
 
 .overview, .section-row {
