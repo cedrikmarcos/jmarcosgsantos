@@ -385,7 +385,7 @@ h3 { font-size: clamp(1.12rem, 2vw, 1.35rem); }
   .menu-toggle:not([hidden]) + .menu-links {
     position: absolute;
     inset: 100% 0 auto;
-    flex-direction: column;
+    flex-flow: column nowrap;
     max-height: calc(100vh - 3.75rem);
     max-height: calc(100dvh - 3.75rem);
     overflow-y: auto;
