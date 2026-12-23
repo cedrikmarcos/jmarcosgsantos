@@ -3,6 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+const systemTheme=window.matchMedia('(prefers-color-scheme: dark)');
+const themeKey='estante:tema';
+let preference;
+try{preference=localStorage.getItem(themeKey)}catch{}
+function setTheme(){
+  const night=preference?preference==='night':systemTheme.matches;
+  document.documentElement.classList.toggle('night',night);
+  const toggle=document.getElementById('theme');
+  if(toggle){
+    const label=night?'Modo claro':'Modo noturno';
+    toggle.querySelector('span').textContent=label;
+    toggle.title=label;
+    toggle.setAttribute('aria-label','Ativar '+label.toLowerCase());
+  }
+}
+setTheme();
+systemTheme.addEventListener('change',setTheme);
+</script>
 <title>Minha estante · José Marcos Gomes dos Santos</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -107,10 +126,52 @@ button.cover{position:absolute;top:18px;left:0}
 #enlarge{display:block;position:relative;margin:auto;overflow:hidden;width:100%;height:48dvh}
 #enlarge:has(.flat){width:min(32dvh,100%);height:auto;aspect-ratio:2/3}
 .cover img.flat,#enlarge img.flat{position:absolute;inset:0;object-fit:fill!important;transform-origin:0 0;width:300%;height:300%}
+
+#theme{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:24px;padding:9px 15px;font-weight:600}
+#theme .sun,.night #theme .moon{display:none}
+.night #theme .sun{display:block}
+@media(max-width:740px){#theme{width:42px;padding:0}#theme span{display:none}header{gap:5px}}
+@media(max-width:355px){header{flex-wrap:wrap}nav{margin-left:auto}}
+.night{color-scheme:dark;background:#171620}
+.night body{background:#171620;color:#f6f1ff}
+.night .hero{background:linear-gradient(115deg,#302940,#38314e)}
+.night .hero ellipse{fill:#231f35}
+.night .hero circle{fill:#d8c5df}
+.night .hero svg>path:last-child{stroke:#f8dcaa}
+.night .brand svg{stroke:#cbb5ee;fill:#493959}
+.night em,.night summary,.night dialog a{color:#dcc3ff}
+.night nav,.night footer,.night td,.night dialog p,.night .info{color:#d2cce0}
+.night small,.night th,.night td:first-child,.night input::placeholder{color:#bfb6d2}
+.night #sync{color:#cfc4df!important}
+.night td:nth-child(2),.night td:last-child,.night .info b{color:#faf6ff}
+.night .stats,.night th,.night dialog{background:#262330}
+.night .stats hr{border-color:#4c455e!important}
+.night .bar span{background:#47405a}
+.night .bar i{background:#c5a8ed}
+.night #count,.night #mode,.night #theme{color:#ebddff;background:#413558;border-color:#5e4e7b}
+.night input,.night select,.night button:not(.cover){background-color:#272431;border-color:#50495f;color:#f6f1ff}
+.night label svg{stroke:#cec1e5}
+.night #mode:hover,.night #theme:hover,.night button:not(.cover):hover,.night select:hover{background-color:#51436a}
+.night :focus-visible{outline-color:#cdb2ff}
+.night th,.night td,.night tbody tr{border-color:#373342}
+.night table:not(.gallery) tbody tr:hover{background:#24202f}
+.night .tag{background:#224039;color:#abebd1}
+.night .wait{background:#503329;color:#ffd0ad}
+.night .star{color:#ffcf80}
+.night dialog::backdrop{background:#090810c9}
+.night .cover img,.night dialog img{mix-blend-mode:normal}
 </style>
 </head>
 <body id="topo">
-<header><a class="brand" href="../"><svg width="30" height="30" viewBox="0 0 30 30" fill="#ded5f4" stroke="#473d5b" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M15 8Q9 4 2 5v18q7-1 13 3 6-4 13-3V5Q21 4 15 8v18"/></svg>José Marcos</a><nav><a href="../">Página acadêmica</a><a href="https://docs.google.com/spreadsheets/d/1Edw8yPvcrolHWS0l3gQXj95MNG3j7boVmQjgF4lEqXM/edit?usp=sharing" target="_blank" rel="noopener">Planilha original ↗</a></nav></header>
+<header><a class="brand" href="../"><svg width="30" height="30" viewBox="0 0 30 30" fill="#ded5f4" stroke="#473d5b" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M15 8Q9 4 2 5v18q7-1 13 3 6-4 13-3V5Q21 4 15 8v18"/></svg>José Marcos</a><nav><a href="../">Página acadêmica</a><a href="https://docs.google.com/spreadsheets/d/1Edw8yPvcrolHWS0l3gQXj95MNG3j7boVmQjgF4lEqXM/edit?usp=sharing" target="_blank" rel="noopener">Planilha original ↗</a><button id="theme" type="button" aria-label="Ativar modo noturno"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg><span>Modo noturno</span></button></nav></header>
+<script>
+setTheme();
+document.getElementById('theme').onclick=()=>{
+  preference=document.documentElement.classList.contains('night')?'day':'night';
+  setTheme();
+  try{localStorage.setItem(themeKey,preference)}catch{}
+};
+</script>
 <main>
 <section class="hero">
 <small>Diário de leitura</small>
