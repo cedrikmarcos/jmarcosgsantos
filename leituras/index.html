@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha estante · José Marcos Gomes dos Santos</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,91%);background:#fdfbf7;color:#2f2c40;font:15px 'DM Sans',Arial,sans-serif}
+header,footer,.row,nav,.title,.brand,.filters,.info{display:flex;align-items:center;gap:12px}
+header,footer,.row{justify-content:space-between}
+header{padding:24px 0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+.brand{font-weight:700;font-size:17px;letter-spacing:-.5px}
+nav,footer{font-size:14px;color:#585369}nav{gap:26px}
+.hero{background:#ebe6f9;border-radius:24px;position:relative;overflow:hidden;padding:42px 5%;isolation:isolate}
+.hero svg{position:absolute;right:2%;bottom:0;height:100%;max-width:45%;z-index:-1}
+small,th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#635a77}
+h1,h2{font:400 34px/1.1 'DM Serif Display',Georgia,serif;margin:0;letter-spacing:-1px}
+h1{font-size:clamp(52px,6.4vw,84px);letter-spacing:-.045em;margin:9px 0 24px}
+em{color:#695888}
+.info{gap:24px;flex-wrap:wrap;color:#554d66}
+.info b{font-size:20px;color:#322c43;margin-right:3px}
+summary{cursor:pointer;list-style:none;font-weight:600;color:#554477;font-size:14px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:' ＋'}details[open] summary:after{content:' −'}
+details{margin-top:22px}summary{width:fit-content}
+.stats{margin-top:18px;max-width:500px;background:#ffffffea;padding:20px;border-radius:16px}
+.bar{display:grid;grid-template-columns:140px 1fr 22px;align-items:center;gap:12px;margin-top:12px;font-size:14px}
+.bar span{height:10px;background:#eeeaf4;border-radius:8px;overflow:hidden}
+.bar i{display:block;background:#9883c4;height:100%;border-radius:8px}
+.row{margin:40px 0 20px;flex-wrap:wrap}
+#count{font:600 14px 'DM Sans',sans-serif;letter-spacing:0;background:#ebe6f9;border-radius:24px;padding:5px 10px;vertical-align:middle}
+input,select,button{font:inherit;font-size:14px;color:inherit;border:1px solid #dfdce3;border-radius:12px;background:white;padding:12px;min-height:46px}
+select,button{cursor:pointer}button:hover,select:hover{background:#f2eefb}
+label{position:relative}label svg{position:absolute;left:14px;top:13px}
+input{padding-left:40px;width:275px}
+:focus-visible{outline:3px solid #8162aa;outline-offset:2px}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:15px 12px;border-bottom:1px solid #e8e4e1}
+th{letter-spacing:1px;background:#f4f1ed}
+th:first-child{border-radius:12px 0 0 12px}th:last-child{border-radius:0 12px 12px 0}
+td{color:#565263;font-size:14px}td:first-child{color:#787384;font-variant-numeric:tabular-nums}
+td:nth-child(2){width:34%;color:#302b40;font-weight:600;font-size:16px}
+td:nth-child(n+5),th:nth-child(n+5){text-align:center;white-space:nowrap}
+tbody tr:hover{background:#f7f4fb}
+.cover{flex:none;display:grid;place-items:center;width:33px;height:45px;border-radius:3px 5px 5px 3px;background:var(--c);box-shadow:inset 3px 0 #33284e18,inset 5px 0 #ffffff55,inset 0 -3px #41334c20;color:#413451;font:22px Georgia}
+.tag{display:inline-block;padding:5px 12px;border-radius:16px;font-size:13px;font-weight:600;color:#305b4a;background:#d9efe3}
+.wait{background:#fbe5d6;color:#874622}
+.star{color:#a36a1d;margin-right:5px}td:last-child{font-weight:700;color:#353044}
+footer{padding:30px 0 48px}#empty{text-align:center;padding:40px 0}
+@media(max-width:900px){.filters{width:100%}label{flex:1}input{width:100%}.hero svg{max-width:35%}.info{gap:12px}td,th{padding:12px 6px}}
+@media(max-width:740px){
+body{width:92%}header{padding:18px 0}nav,.brand{font-size:13px;gap:8px}nav a:first-child{display:none}
+.hero{padding:26px 20px;border-radius:18px}.hero svg{width:125px;height:auto;max-width:36%;bottom:12px;right:1%}.hero:has(details[open]) svg{display:none}
+h1{font-size:clamp(35px,10vw,52px);margin:10px 0 16px}.info{display:grid;gap:4px;font-size:14px}.info b{font-size:17px}
+details{margin-top:16px}summary{font-size:13px}.stats{padding:14px}.bar{grid-template-columns:118px 1fr 18px;font-size:12px}
+.row{margin:26px 0 10px}h2{font-size:29px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}label{grid-column:1/-1}select{width:100%;min-width:0;padding:8px}
+table,tbody{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tbody tr{position:relative;display:flex;flex-wrap:wrap;align-items:center;border-bottom:1px solid #e8e4e1;padding:18px 0 18px 52px;gap:6px 12px}
+td{padding:0;border:0;font-size:13px}td:first-child{position:absolute;left:0;top:79px;width:40px;text-align:center;font-size:11px}
+.cover{position:absolute;top:18px;left:0;width:40px;height:55px}
+td:nth-child(2),td:nth-child(3){width:100%}td:nth-child(3){font-weight:500}
+td:nth-child(5):after{content:' pág.'}td:nth-child(6){flex-basis:55%;text-align:left}td:last-child{margin-left:auto}
+footer{font-size:12px}}
+</style>
+</head>
+<body id="topo">
+<header><a class="brand" href="../"><svg width="30" height="30" viewBox="0 0 30 30" fill="#ded5f4" stroke="#473d5b" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M15 8Q9 4 2 5v18q7-1 13 3 6-4 13-3V5Q21 4 15 8v18"/></svg>José Marcos</a><nav><a href="../">Página acadêmica</a><a href="https://docs.google.com/spreadsheets/d/1Edw8yPvcrolHWS0l3gQXj95MNG3j7boVmQjgF4lEqXM/edit?usp=sharing" target="_blank" rel="noopener">Planilha original ↗</a></nav></header>
+<main>
+<section class="hero">
+<small>Diário de leitura</small>
+<h1>Minha <em>estante</em></h1>
+<div class="info"><span><b>58</b> livros</span><span><b>57</b> lidos</span><span><b>13.746</b> páginas lidas</span></div>
+<details><summary>Estatísticas de leitura</summary><div class="stats">1 livro não lido · 784 páginas não lidas<hr style="border:0;border-top:1px solid #ddd;margin:16px 0"><b>Livros por número de páginas</b>
+<div class="bar">Mais que 500<span><i style="width:21.73913043478261%"></i></span><b>5</b></div><div class="bar">Entre 300 e 499<span><i style="width:43.47826086956522%"></i></span><b>10</b></div><div class="bar">Entre 200 e 299<span><i style="width:65.21739130434783%"></i></span><b>15</b></div><div class="bar">Entre 100 e 199<span><i style="width:100%"></i></span><b>23</b></div><div class="bar">Menos que 100<span><i style="width:21.73913043478261%"></i></span><b>5</b></div>
+</div></details>
+<svg viewBox="0 0 420 270" aria-hidden="true" fill="none" stroke="#433b56" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="223" cy="145" r="116" fill="#f8decd" stroke="none"/>
+<ellipse cx="212" cy="235" rx="164" ry="9" fill="#d6cde9" stroke="none"/>
+<path d="M87 235q-27-20-30-69m30 68q-2-39 15-58M335 233q37-40 37-106m-26 92q13-44-5-72"/>
+<g fill="#9dcabb"><path d="M59 185q-28-14-14-42 23 21 14 42M74 221q-33-3-43-31 30 4 43 31M86 212q-5-38 25-49-1 28-25 49M369 160q-8-45 18-59 7 29-18 59M359 196q6-32 39-37-7 29-39 37M351 183q-28-16-17-51 21 23 17 51"/></g>
+<g transform="translate(99 192)"><path d="M236 0H18C-9 0-9 42 18 42h218Z" fill="#94bdb5"/><path d="M230 6H75c-14 0-14 30 0 30h155q-7-14 0-30" fill="#fff8e9"/><path d="M217 17H95m132 10h-60M25 1v39M32 1v39"/><path d="M122 18v35l10-8 10 8V18" fill="#e59b91"/></g>
+<g transform="translate(74 151)"><rect width="232" height="41" rx="8" fill="#f2b5a5"/><path d="M15 1v39M22 1v39M208 1v39M215 1v39M52 20h45m33 0h45"/><path d="m114 10 9 10-9 10-9-10Z" fill="#ffedbe"/></g>
+<g transform="translate(108 114)"><path d="M0 0h205c28 0 28 37 0 37H0Z" fill="#b5a2da"/><path d="M4 5h157c12 0 12 27 0 27H4Q10 19 4 5Z" fill="#fff9ea"/><path d="M14 15h90M7 23h134M192 1v35M198 1v35"/></g>
+<path d="M158 61h94q-1 40-24 53h-46q-24-15-24-53Z" fill="#fff3d3"/><path d="M252 68c39-14 30 36-12 33l5-10c25-1 26-21 6-14Z" fill="#fff3d3"/>
+<path d="M204 98q-23-14-12-20 6-3 12 4 7-8 12-3 8 7-12 19Z" fill="#e9a294"/>
+<path d="M194 50c-13-14 14-17 1-32m21 32c-12-10 12-15 2-24" opacity=".6"/>
+<path fill="#ffe6a3" d="M94 50q0 19 17 21-17 1-17 20-2-19-18-20 16-2 18-21ZM318 27q0 17 14 18-14 1-14 18-2-17-15-18 13-1 15-18Z"/>
+<path d="M125 30v13m-6-6h12m212 41v14m-7-7h14M55 111v12m-6-6h12"/>
+</svg></section>
+<div class="row"><h2>Acervo <span id="count" aria-live="polite">58</span></h2>
+<div class="filters"><label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#635a77" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="Buscar por título, autor ou editora" placeholder="Título, autor ou editora"></label>
+<select id="status" aria-label="Situação"><option value="">Todos os livros</option><option value="Lido">Lidos</option><option value="Não lido">Não lidos</option></select>
+<select id="order" aria-label="Ordenar por"><option value="0">Ordem original</option><option value="1">Título (A–Z)</option><option value="2">Autor (A–Z)</option><option value="3">Editora (A–Z)</option><option value="4">Mais páginas</option><option value="6">Maior nota</option></select></div></div>
+<table aria-label="Acervo de livros"><thead><tr><th scope="col">Nº</th><th scope="col">Título</th><th scope="col">Autor</th><th scope="col">Editora</th><th scope="col">Páginas</th><th scope="col">Situação</th><th scope="col">Nota</th></tr></thead><tbody>
+<tr><td>01</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>A mansão Hollow</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>252</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>02</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Assassinato no expresso do oriente</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>196</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>03</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>E não sobrou nenhum</span></div></td><td>Agatha Christie</td><td>Globo Livros</td><td>399</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>04</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Morte na Mesopotâmia</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>235</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>05</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>Morte no Nilo</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>248</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>06</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Os crimes ABC</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>240</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>07</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Os elefantes não esquecem</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>162</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>08</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Um corpo na biblioteca</span></div></td><td>Agatha Christie</td><td>Harper Collins</td><td>180</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>09</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>O misterioso caso de Styles</span></div></td><td>Agatha Christie</td><td>Globo Livros</td><td>288</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>10</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>O pequeno príncipe</span></div></td><td>Antoine de Saint-Exupéry</td><td>Garnier</td><td>95</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>11</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>Sherlock Holmes Vol. 1</span></div></td><td>Arthur Conan Doyle</td><td>Harper Collins</td><td>510</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>12</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Sherlock Holmes Vol. 2</span></div></td><td>Arthur Conan Doyle</td><td>Harper Collins</td><td>396</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>13</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Sherlock Holmes Vol. 3</span></div></td><td>Arthur Conan Doyle</td><td>Harper Collins</td><td>468</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>14</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Sherlock Holmes Vol. 4</span></div></td><td>Arthur Conan Doyle</td><td>Harper Collins</td><td>420</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>15</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>Upgrade</span></div></td><td>Blake Crouch</td><td>Intrínseca</td><td>302</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>16</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Drácula</span></div></td><td>Bram Stoker</td><td>Martin Claret</td><td>470</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>17</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>A garota do lago</span></div></td><td>Charlie Donlea</td><td>Faro Editorial</td><td>283</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>1</td></tr>
+<tr><td>18</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Batman Noir</span></div></td><td>DC Comics</td><td>Panini</td><td>224</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>19</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Batman: a tumba do Rei Tut</span></div></td><td>DC Comics</td><td>Panini</td><td>128</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>20</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Batman: o homem que ri e Asilo Arkham</span></div></td><td>DC Comics</td><td>Eaglemoss</td><td>192</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>21</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>Batman: silêncio, parte I</span></div></td><td>DC Comics</td><td>Eaglemoss</td><td>160</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>22</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>LJA: justiça, parte II</span></div></td><td>DC Comics</td><td>Eaglemoss</td><td>144</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>23</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>O teorema do papagaio</span></div></td><td>Denis Guedj</td><td>Cia das Letras</td><td>501</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>24</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>A queda da casa Usher</span></div></td><td>Edgar Allan Poe</td><td>Camelot Editora</td><td>128</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>25</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>O corvo e outros contos</span></div></td><td>Edgar Allan Poe</td><td>PandorgA</td><td>119</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>26</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>O escaravelho de ouro e outras histórias</span></div></td><td>Edgar Allan Poe</td><td>PandorgA</td><td>123</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>27</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>O gato preto e outras histórias extraordinárias</span></div></td><td>Edgar Allan Poe</td><td>PandorgA</td><td>110</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>28</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>A cadeira de balanço</span></div></td><td>Edgar J. Hyde</td><td>Ciranda Cultural</td><td>103</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>29</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>A fuga de Edgar</span></div></td><td>Edgar J. Hyde</td><td>Ciranda Cultural</td><td>98</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>30</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>O soldado fantasma</span></div></td><td>Edgar J. Hyde</td><td>Ciranda Cultural</td><td>98</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>6</td></tr>
+<tr><td>31</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>A metamorfose</span></div></td><td>Franz Kafka</td><td>Principis</td><td>96</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>32</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>1984</span></div></td><td>George Orwell</td><td>Cia das Letras</td><td>414</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>33</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>A revolução dos bichos</span></div></td><td>George Orwell</td><td>Cia das Letras</td><td>147</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>34</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Fogo e Sangue</span></div></td><td>George R. R. Martin</td><td>Suma</td><td>595</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>35</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>A cor que caiu do céu</span></div></td><td>H.P. Lovecraft</td><td>PandorgA</td><td>124</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>36</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>O chamado de Cthulhu e outros contos</span></div></td><td>H.P. Lovecraft</td><td>PandorgA</td><td>164</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>37</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Sussurros na escuridão</span></div></td><td>H.P. Lovecraft</td><td>PandorgA</td><td>121</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>38</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Da Terra à Lua</span></div></td><td>Júlio Verne</td><td>Principis</td><td>192</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>39</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>Alice através do espelho</span></div></td><td>Lewis Carrol</td><td>Ciranda Cultural</td><td>128</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>40</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Alice no país das maravilhas</span></div></td><td>Lewis Carrol</td><td>Darkside</td><td>152</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>41</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>Frankenstein, ou o Prometeu Moderno</span></div></td><td>Mary Shelley</td><td>Martin Claret</td><td>260</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>42</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Arsène Lupin contra Herlock Sholmes</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>222</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>43</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Arsène Lupin e a condessa Cagliostro</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>255</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>44</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Arsène Lupin e a rolha de cristal</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>255</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>45</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>Arsène Lupin e a vingança de Cagliostro</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>191</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>46</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Arsène Lupin e Victor, da brigada anticrime</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>191</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>47</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>Arsène Lupin: o ladrão de casaca</span></div></td><td>Maurice Leblanc</td><td>Principis</td><td>192</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>48</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Cai a noite em Hollywood</span></div></td><td>Michael Connelly</td><td>Trama</td><td>324</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>49</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Coraline</span></div></td><td>Neil Gaiman</td><td>Intrínseca</td><td>223</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>50</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Oito assassinatos perfeitos</span></div></td><td>Peter Swanson</td><td>Jangada</td><td>310</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+<tr><td>51</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>O médico e o monstro</span></div></td><td>Robert Louis Stevenson</td><td>Martin Claret</td><td>90</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>52</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Carmilla: a vampira de Karnstein</span></div></td><td>Sheridan Le Fanu</td><td>PandorgA</td><td>174</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>53</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#bbd4ec">✴</span><span>Uma breve história do tempo</span></div></td><td>Stephen Hawking</td><td>Intrínseca</td><td>255</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>8</td></tr>
+<tr><td>54</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#ecc2d5">◒</span><span>Vilão</span></div></td><td>V. E. Schwab</td><td>Galera</td><td>364</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>10</td></tr>
+<tr><td>55</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#cfc1ec">✧</span><span>Vingança</span></div></td><td>V. E. Schwab</td><td>Galera</td><td>532</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>56</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f6c6b4">☾</span><span>Senhor das moscas</span></div></td><td>William Golding</td><td>Alfaguara</td><td>215</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>9</td></tr>
+<tr><td>57</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#b4dacf">❀</span><span>Trilogia cósmica</span></div></td><td>C. S. Lewis</td><td>Thomas N. Brasil</td><td>784</td><td><span class="tag wait">Não lido</span></td><td><span aria-label="Sem nota">—</span></td></tr>
+<tr><td>58</td><td><div class="title"><span class="cover" aria-hidden="true" style="--c:#f4d999">◇</span><span>Cinco semanas em um balão</span></div></td><td>Júlio Verne</td><td>Principis</td><td>288</td><td><span class="tag">Lido</span></td><td><span class="star" aria-hidden="true">★</span>7</td></tr>
+</tbody></table>
+<div id="empty" hidden><p>Nenhum livro encontrado.</p><button type="button">Limpar filtros</button></div>
+</main>
+<footer><a href="../">← Página acadêmica</a><a href="#topo">Voltar ao topo ↑</a></footer>
+<script>
+const byId = id => document.getElementById(id);
+const q=byId('q'), situation=byId('status'), order=byId('order');
+const body=document.querySelector('tbody');
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const books=Array.from(body.rows,row=>{
+  const values=Array.from(row.cells,c=>c.textContent);
+  values[1]=row.cells[1].querySelector('span:last-child').textContent;
+  values[6]=parseInt(values[6].replace('★',''),10)||0;
+  return {row,values,search:normalize(values.slice(1,4).join(' '))};
+});
+function render(){
+  const key=Number(order.value), query=normalize(q.value);
+  const shown=books.filter(b=>b.search.includes(query)&&(!situation.value||b.values[5]===situation.value));
+  shown.sort(({values:a},{values:b})=>key===0?a[0]-b[0]:key>=4?b[key]-a[key]:a[key].localeCompare(b[key],'pt-BR'));
+  body.replaceChildren(...shown.map(b=>b.row));
+  byId('count').textContent=shown.length;
+  byId('empty').hidden=shown.length>0;
+}
+q.oninput=situation.onchange=order.onchange=render;
+document.querySelector('button').onclick=()=>{q.value=situation.value='';render();q.focus()};
+window.addEventListener('pageshow',render);
+</script>
+</body></html>
