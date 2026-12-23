@@ -74,8 +74,9 @@ footer{font-size:12px}}
 <h1>Minha <em>estante</em></h1>
 <div class="info"><span><b>58</b> livros</span><span><b>57</b> lidos</span><span><b>13.746</b> páginas lidas</span></div>
 <details><summary>Estatísticas de leitura</summary><div class="stats">1 livro não lido · 784 páginas não lidas<hr style="border:0;border-top:1px solid #ddd;margin:16px 0"><b>Livros por número de páginas</b>
-<div class="bar">Mais que 500<span><i style="width:21.73913043478261%"></i></span><b>5</b></div><div class="bar">Entre 300 e 499<span><i style="width:43.47826086956522%"></i></span><b>10</b></div><div class="bar">Entre 200 e 299<span><i style="width:65.21739130434783%"></i></span><b>15</b></div><div class="bar">Entre 100 e 199<span><i style="width:100%"></i></span><b>23</b></div><div class="bar">Menos que 100<span><i style="width:21.73913043478261%"></i></span><b>5</b></div>
+<div class="bar">500 ou mais<span><i style="width:21.73913043478261%"></i></span><b>5</b></div><div class="bar">Entre 300 e 499<span><i style="width:43.47826086956522%"></i></span><b>10</b></div><div class="bar">Entre 200 e 299<span><i style="width:65.21739130434783%"></i></span><b>15</b></div><div class="bar">Entre 100 e 199<span><i style="width:100%"></i></span><b>23</b></div><div class="bar">Menos que 100<span><i style="width:21.73913043478261%"></i></span><b>5</b></div>
 </div></details>
+<div id="sync" style="font-size:12px;color:#605576;margin-top:10px;max-width:55%">Consultando a planilha…</div>
 <svg viewBox="0 0 420 270" aria-hidden="true" fill="none" stroke="#433b56" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
 <circle cx="223" cy="145" r="116" fill="#f8decd" stroke="none"/>
 <ellipse cx="212" cy="235" rx="164" ry="9" fill="#d6cde9" stroke="none"/>
@@ -162,7 +163,7 @@ const byId = id => document.getElementById(id);
 const q=byId('q'), situation=byId('status'), order=byId('order');
 const body=document.querySelector('tbody');
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
-const books=Array.from(body.rows,row=>{
+let books=Array.from(body.rows,row=>{
   const values=Array.from(row.cells,c=>c.textContent);
   values[1]=row.cells[1].querySelector('span:last-child').textContent;
   values[6]=parseInt(values[6].replace('★',''),10)||0;
@@ -179,5 +180,110 @@ function render(){
 q.oninput=situation.onchange=order.onchange=render;
 document.querySelector('button').onclick=()=>{q.value=situation.value='';render();q.focus()};
 window.addEventListener('pageshow',render);
+
+const template=books[0].row;
+const covers=books.slice(0,6).map(b=>b.row.querySelector('.cover'));
+const syncNote=byId('sync');
+const cacheKey='estante:gid0:v1';
+const fmt=n=>n.toLocaleString('pt-BR');
+const quantity=(n,one,many)=>fmt(n)+' '+(n===1?one:many);
+let last='', busy=false, checkedAt=0;
+
+function applyData(rows){
+  if(!Array.isArray(rows)||!rows.every(r=>Array.isArray(r)&&r.length===7&&r.every(v=>typeof v==='string')))throw Error('Dados inválidos');
+  const signature=JSON.stringify(rows);
+  if(last===signature)return;
+  let read=0,readPages=0,waiting=0,waitingPages=0;
+  const bins=[0,0,0,0,0];
+  const next=rows.map(([id,author,title,publisher,pages,status,rating],i)=>{
+    const row=template.cloneNode(true), c=row.cells;
+    const p=Number(pages)||0, score=Number(rating.replace(',','.'));
+    const state=normalize(status);
+    const done=state==='lido', pending=state==='nao lido';
+    if(done){read++;readPages+=p}
+    if(pending){waiting++;waitingPages+=p}
+    if(p>0)bins[p>=500?0:p>=300?1:p>=200?2:p>=100?3:4]++;
+    c[0].textContent=id.padStart(2,'0');
+    c[1].querySelector('.cover').replaceWith(covers[i%6].cloneNode(true));
+    c[1].querySelector('span:last-child').textContent=title;
+    c[2].textContent=author;
+    c[3].textContent=publisher;
+    c[4].textContent=pages||'—';
+    const tag=c[5].firstElementChild;
+    tag.textContent=done?'Lido':pending?'Não lido':status||'—';
+    tag.classList.toggle('wait',!done);
+    if(rating)c[6].lastChild.textContent=rating.replace('.',',');
+    else c[6].textContent='—';
+    return {row,values:[i,title,author,publisher,p,tag.textContent,rating&&Number.isFinite(score)?score:-1],
+      search:normalize([title,author,publisher].join(' '))};
+  });
+  const totals=[rows.length,read,readPages];
+  const labels=[['livro','livros'],['lido','lidos'],['página lida','páginas lidas']];
+  document.querySelectorAll('.info b').forEach((el,i)=>{
+    el.textContent=fmt(totals[i]);
+    el.nextSibling.textContent=' '+labels[i][totals[i]===1?0:1];
+  });
+  document.querySelector('.stats').firstChild.textContent=quantity(waiting,'livro não lido','livros não lidos')+' · '+quantity(waitingPages,'página não lida','páginas não lidas');
+  document.querySelectorAll('.bar').forEach((el,i)=>{
+    el.querySelector('b').textContent=fmt(bins[i]);
+    el.querySelector('i').style.width=100*bins[i]/Math.max(1,...bins)+'%';
+  });
+  books=next;
+  render();
+  last=signature;
+}
+
+// Somente as colunas públicas A:G da aba de livros.
+function fromSheet(table){
+  if(!Array.isArray(table?.rows)||normalize(table.cols[2]?.label||'')!=='titulo'||normalize(table.cols[1]?.label||'')!=='autor')throw Error('Confira o cabeçalho da planilha');
+  return table.rows.map(({c})=>Array.from({length:7},(_,i)=>String(c[i]?.v??'').trim())).filter(r=>r[2]);
+}
+
+function readSheet(){
+  return new Promise((resolve,reject)=>{
+    const callback='estante'+Date.now();
+    const script=document.createElement('script');
+    const url=new URL('https://docs.google.com/spreadsheets/d/1Edw8yPvcrolHWS0l3gQXj95MNG3j7boVmQjgF4lEqXM/gviz/tq');
+    url.search=new URLSearchParams({gid:'0',headers:'2',range:'A1:G',tqx:'out:json;responseHandler:'+callback});
+    const timeout=setTimeout(()=>finish(),15000);
+    function finish(response){
+      clearTimeout(timeout);
+      delete window[callback];
+      script.remove();
+      if(response?.status==='ok')resolve(response.table);
+      else reject(Error('Planilha indisponível'));
+    }
+    window[callback]=finish;
+    script.onerror=()=>finish();
+    script.src=url;
+    script.referrerPolicy='no-referrer';
+    document.head.append(script);
+  });
+}
+function stamp(time){
+  return new Date(time).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+}
+async function refresh(){
+  if(busy||document.hidden)return;
+  busy=true;
+  try{
+    const rows=fromSheet(await readSheet());
+    applyData(rows);
+    checkedAt=Date.now();
+    syncNote.textContent='Planilha consultada às '+stamp(checkedAt);
+    try{localStorage.setItem(cacheKey,JSON.stringify({rows,checkedAt}))}catch{}
+  }catch{
+    syncNote.textContent='Sem conexão com a planilha. '+(checkedAt?'Última consulta em '+new Date(checkedAt).toLocaleString('pt-BR')+'.':'Exibindo a cópia inicial.')+' Nova tentativa automática.';
+  }finally{busy=false}
+}
+try{
+  const saved=JSON.parse(localStorage.getItem(cacheKey));
+  if(saved?.checkedAt){applyData(saved.rows);checkedAt=saved.checkedAt}
+}catch{}
+refresh();
+setInterval(refresh,30000);
+document.addEventListener('visibilitychange',refresh);
+window.addEventListener('online',refresh);
+window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
 </script>
 </body></html>
