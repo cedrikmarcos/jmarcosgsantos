@@ -98,6 +98,12 @@ button.cover{position:absolute;top:18px;left:0}
 }
 @media(min-width:741px) and (max-width:860px){.filters{flex-wrap:wrap}}
 
+.gallery .cover{aspect-ratio: .71}
+.gallery tbody{align-items:start}
+.gallery td:nth-child(2){line-height:1.35}
+.gallery .title>span:last-child{display:block}
+@media(max-width:740px){.gallery tr{min-height:0}}
+
 </style>
 </head>
 <body id="topo">
@@ -226,19 +232,19 @@ const template=books[0].row.cloneNode(true);
 const covers=books.slice(0,6).map(b=>b.row.querySelector('.cover'));
 const syncNote=byId('sync');
 const editions=[["A mansão Hollow","Agatha Christie","Harper Collins","https://down-br.img.susercontent.com/file/5e59f8c6e966b3151e89903db68ef50e","https://shopee.com.br/A-mans%C3%A3o-hollow-%28CAPA-DURA%29-Agatha-Christie-i.213111870.8509261133"],
-["Assassinato no expresso do oriente","Agatha Christie","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788595080621_vi_15.png?v=1714148074","https://harpercollins.com.br/products/colecao-agatha-christie-box-1-agatha-christie"],
+["Assassinato no expresso do oriente","Agatha Christie","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788595080621_vi_15.png?v=1714148074&width=480","https://harpercollins.com.br/products/colecao-agatha-christie-box-1-agatha-christie"],
 ["E não sobrou nenhum","Agatha Christie","Globo Livros","https://livrariascuritiba.vteximg.com.br/arquivos/ids/1962482-525-525/LV346619.jpg?v=639148678937770000","https://www.livrariascuritiba.com.br/e-nao-sobrou-nenhum-lv346619/p"],
 ["Morte na Mesopotâmia","Agatha Christie","Harper Collins","https://images.tcdn.com.br/img/img_prod/1170935/morte_na_mesopotamia_capa_dura_78667_1_d37384de54686f1b79f47fc7c3cacfa7.jpg","https://www.vitrola.com.br/ficcao/morte-na-mesopotamia-capa-dura"],
-["Morte no Nilo","Agatha Christie","Harper Collins","https://livrariascuritiba.vteximg.com.br/arquivos/ids/1921835-1000-1000/LV465100.jpg?v=638562927610970000","https://www.livrariascuritiba.com.br/morte-no-nilo---capa-nova-lv465100/p"],
+["Morte no Nilo","Agatha Christie","Harper Collins","https://plenitudedistribuidora.com.br/cdn/shop/files/284988-6.jpg?v=1772131473","https://plenitudedistribuidora.com.br/products/colecao-agatha-christie-box-1"],
 ["Os crimes ABC","Agatha Christie","Harper Collins","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1333620-1000-1000/922703.jpg?v=637376384660070000","https://www.martinsfontespaulista.com.br/os-crimes-abc-922703/p"],
 ["Os elefantes não esquecem","Agatha Christie","Harper Collins","https://plenitudedistribuidora.com.br/cdn/shop/files/284989-5.jpg?v=1772131478","https://plenitudedistribuidora.com.br/products/colecao-agatha-christie-box-2"],
 ["Um corpo na biblioteca","Agatha Christie","Harper Collins","https://plenitudeatacado.com.br/cdn/shop/files/284988-4.jpg?v=1755144452","https://plenitudeatacado.com.br/products/colecao-agatha-christie-box-4"],
 ["O misterioso caso de Styles","Agatha Christie","Globo Livros","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/565797-1000-1000/733304_ampliada.jpg?v=637274497982400000","https://www.martinsfontespaulista.com.br/o-misterioso-caso-de-styles-733304/p"],
 ["O pequeno príncipe","Antoine de Saint-Exupéry","Garnier","https://images.tcdn.com.br/img/img_prod/1271663/o_pequeno_principe_2305_1_955755a2bc54596c911fb45282eb345c.jpg","https://www.editoraonline.com.br/feirao-de-livros/o-pequeno-principe"],
-["Sherlock Holmes Vol. 1","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924112.jpg?v=1781726686","https://harpercollins.com.br/products/sherlock-holmes-vol-1-arthur-conan-doyle"],
-["Sherlock Holmes Vol. 2","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924143.jpg?v=1776242919","https://harpercollins.com.br/products/sherlock-holmes-vol-2-arthur-conan-doyle"],
-["Sherlock Holmes Vol. 3","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924167.jpg?v=1781726687","https://harpercollins.com.br/products/sherlock-holmes-vol-3-arthur-conan-doyle"],
-["Sherlock Holmes Vol. 4","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924174.jpg?v=1781726729","https://harpercollins.com.br/products/sherlock-holmes-vol-4-arthur-conan-doyle"],
+["Sherlock Holmes Vol. 1","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924112.jpg?v=1781726686&width=480","https://harpercollins.com.br/products/sherlock-holmes-vol-1-arthur-conan-doyle"],
+["Sherlock Holmes Vol. 2","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924143.jpg?v=1776242919&width=480","https://harpercollins.com.br/products/sherlock-holmes-vol-2-arthur-conan-doyle"],
+["Sherlock Holmes Vol. 3","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924167.jpg?v=1781726687&width=480","https://harpercollins.com.br/products/sherlock-holmes-vol-3-arthur-conan-doyle"],
+["Sherlock Holmes Vol. 4","Arthur Conan Doyle","Harper Collins","https://harpercollins.com.br/cdn/shop/files/9788520924174.jpg?v=1781726729&width=480","https://harpercollins.com.br/products/sherlock-holmes-vol-4-arthur-conan-doyle"],
 ["Upgrade","Blake Crouch","Intrínseca","https://intrinseca.com.br/wp-content/uploads/2023/06/blake1-1024x1024.png","https://intrinseca.com.br/blog/2023/06/novo-livro-do-autor-de-materia-escura-e-recursao-chega-as-livrarias-em-agosto/"],
 ["Drácula","Bram Stoker","Martin Claret","https://http2.mlstatic.com/D_Q_NP_913835-MLU50499563295_062022-O.webp","https://www.mercadolivre.com.br/livro-dracula-de-stoker-bram-editora-martin-claret-ltda-capa-dura-2021/p/MLB19371260"],
 ["A garota do lago","Charlie Donlea","Faro Editorial","https://livrariascuritiba.vteximg.com.br/arquivos/ids/1625122-1000-1000/LV410062.jpg?v=639080865888330000","https://www.livrariascuritiba.com.br/a-garota-do-lago-lv410062/p"],
@@ -249,7 +255,7 @@ const editions=[["A mansão Hollow","Agatha Christie","Harper Collins","https://
 ["LJA: justiça, parte II","DC Comics","Eaglemoss","https://down-br.img.susercontent.com/file/br-11134207-7r98o-m0t2ropes0ps1f","https://shopee.com.br/HQs-DC-Eaglemoss-Graphic-Novels-volumes-de-1-a-40-%28Batman-Superman-Supergirl-Mulher-Maravilha%29-i.805811696.23593006342"],
 ["O teorema do papagaio","Denis Guedj","Cia das Letras","https://down-br.img.susercontent.com/file/171643894db87e574f9797af6c32c3e1","https://shopee.com.br/O-Teorema-do-papagaio-um-Thriller-da-hist%C3%B3ria-da-matem%C3%A1tica-Dennis-Guedj-i.459136743.11559939069"],
 ["A queda da casa Usher","Edgar Allan Poe","Camelot Editora","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1589763-511-511/1073285.jpg?v=638373062151000000","https://www.martinsfontespaulista.com.br/a-queda-da-casa-de-usher-e-outros-contos-1073285/p"],
-["O corvo e outros contos","Edgar Allan Poe","PandorgA","https://tocalivros.s3.amazonaws.com/images/audiolivros/200/o/-/o-corvo-e-outros-contos-edgar-allan-poe-1050534.jpg","https://www.tocalivros.com/ebook/o-corvo-e-outros-contos-edgar-allan-poe-pandorga-editora"],
+["O corvo e outros contos","Edgar Allan Poe","PandorgA","https://imgv2-2-f.scribdassets.com/img/word_document/458852408/original/e93b9dfd96/1?v=1","https://pt.everand.com/book/458852408/O-Corvo-e-outros-contos"],
 ["O escaravelho de ouro e outras histórias","Edgar Allan Poe","PandorgA","https://imgv2-1-f.scribdassets.com/img/word_document/461576688/original/a68e5cbcc2/1?v=1","https://pt.everand.com/book/461576688/O-Escaravelho-de-Ouro-e-outras-historias"],
 ["O gato preto e outras histórias extraordinárias","Edgar Allan Poe","PandorgA","https://imgv2-2-f.scribdassets.com/img/word_document/461576675/original/6af75e3e0e/1?v=1","https://pt.everand.com/book/461576675/O-Gato-Preto-e-Outras-Historias-Extraordinarias"],
 ["A cadeira de balanço","Edgar J. Hyde","Ciranda Cultural","https://cirandacultural.fbitsstatic.net/img/p/livro-ciranda-jovem-hora-do-espanto-a-cadeira-de-balanco-73613/260139.jpg?h=520&qs=ignore&v=no-change&w=520","https://www.cirandacultural.com.br/produto/livro-ciranda-jovem-hora-do-espanto-a-cadeira-de-balanco-73613"],
@@ -259,8 +265,8 @@ const editions=[["A mansão Hollow","Agatha Christie","Harper Collins","https://
 ["1984","George Orwell","Cia das Letras","https://plenitudedistribuidora.com.br/cdn/shop/files/285767-1.jpg?v=1772114400","https://plenitudedistribuidora.com.br/products/1984-george-orwell-companhia-das-letras"],
 ["A revolução dos bichos","George Orwell","Cia das Letras","https://uploads.folhavitoria.com.br/2025/11/A-revolucao-dos-bichos.jpg","https://www.folhavitoria.com.br/opiniao/resenha-da-obra-a-revolucao-dos-bichos-de-george-orwell/"],
 ["Fogo e Sangue","George R. R. Martin","Suma","https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/bc/91/f5/bc91f5bb-6d5b-8229-3da9-ddba63631305/1026900397.jpg/1200x1200wz.jpg","https://books.apple.com/us/book/fogo-sangue-volume-1/id1437035638"],
-["A cor que caiu do céu","H.P. Lovecraft","PandorgA","https://tocalivros.s3.amazonaws.com/images/audiolivros/200/a/-/a-cor-que-caiu-do-ceu-hp-lovecraft-1055518.jpg","https://www.tocalivros.com/ebook/a-cor-que-caiu-do-ceu-hp-lovecraft-pandorga-editora"],
-["O chamado de Cthulhu e outros contos","H.P. Lovecraft","PandorgA","https://tocalivros.s3.amazonaws.com/images/audiolivros/200/o/-/o-chamado-de-cthulhu-e-outros-contos-h-p-lovecraft-1048513.jpg","https://www.tocalivros.com/ebook/o-chamado-de-cthulhu-e-outros-contos-h-p-lovecraft-principis"],
+["A cor que caiu do céu","H.P. Lovecraft","PandorgA","https://covers.storytel.com/jpg-640/9786555790122.50507cac-636c-484e-8726-5fb7f89a1b6b?optimize=high&quality=70&width=480","https://www.storytel.com/tv/books/a-cor-que-caiu-do-c%C3%A9u-930931"],
+["O chamado de Cthulhu e outros contos","H.P. Lovecraft","PandorgA","https://covers.storytel.com/jpg-640/9786555790139.53da7221-a210-4455-b3e4-66313468a5c8?optimize=high&quality=70&width=480","https://www.storytel.com/br/books/o-chamado-de-cthulhu-e-outros-contos-930932"],
 ["Sussurros na escuridão","H.P. Lovecraft","PandorgA","https://imgv2-2-f.scribdassets.com/img/word_document/464863078/original/31fc44bfd3/1?v=1","https://pt.everand.com/book/464863078/Sussurros-na-Escuridao"],
 ["Da Terra à Lua","Júlio Verne","Principis","https://images.kabum.com.br/produtos/fotos/magalu/424690/Livro-Da-Terra-Lua_1675446482_gg.jpg","https://www.kabum.com.br/produto/424690/livro-da-terra-a-lua"],
 ["Alice através do espelho","Lewis Carrol","Ciranda Cultural","https://images.tcdn.com.br/img/img_prod/738131/alice_atraves_do_espelho_capa_nova_ciranda_cultural_5163_1_6cc4398baef691d6756751888609900d.jpg","https://www.livrariacristaemmerick.com.br/alice-atraves-do-espelho-lewis-carroll-ciranda-cultural"],
@@ -268,15 +274,15 @@ const editions=[["A mansão Hollow","Agatha Christie","Harper Collins","https://
 ["Frankenstein, ou o Prometeu Moderno","Mary Shelley","Martin Claret","https://livrarialoyola.fbitsstatic.net/img/p/frankenstein-ou-o-prometeu-moderno-219663/414407.jpg?h=800&qs=ignore&v=no-change&w=800","https://www.livrarialoyola.com.br/produto/frankenstein-ou-o-prometeu-moderno-219663"],
 ["Arsène Lupin contra Herlock Sholmes","Maurice Leblanc","Principis","https://down-br.img.susercontent.com/file/sg-11134201-8260w-mknsawjhvu9t89","https://shopee.com.br/Livro-Ars%C3%A8ne-Lupin-contra-Herlock-Sholmes-de-Leblanc-Maurice.-Editora-Ciranda-Cultural-capa-mole-%282021%29-i.345867380.58205188482"],
 ["Arsène Lupin e a condessa Cagliostro","Maurice Leblanc","Principis","https://cirandacultural.fbitsstatic.net/img/p/livro-principis-arsene-lupin-e-a-condessa-de-cagliostro-70496/257010.jpg?h=520&qs=ignore&v=no-change&w=520","https://www.cirandacultural.com.br/produto/livro-principis-arsene-lupin-e-a-condessa-de-cagliostro-70496"],
-["Arsène Lupin e a rolha de cristal","Maurice Leblanc","Principis","https://images.tcdn.com.br/img/img_prod/1323385/arsene_lupin_e_a_rolha_de_cristal_maurice_leblanc_17008_2_f02c7bdfdc318a9139ef123f71ed7d5d.jpg","https://www.livrariasfamiliacrista.com.br/arsene-lupin-e-a-rolha-de-cristal-maurice-leblanc"],
+["Arsène Lupin e a rolha de cristal","Maurice Leblanc","Principis","https://down-br.img.susercontent.com/file/5092010c7fa810bd1eb8de86dc567949","https://shopee.com.br/Livro-Ars%C3%A8ne-Lupin-e-a-rolha-de-cristal-Capa-comum-Principis-i.458071934.8370286048"],
 ["Arsène Lupin e a vingança de Cagliostro","Maurice Leblanc","Principis","https://plenitudedistribuidora.com.br/cdn/shop/files/275487.jpg?v=1772119718","https://plenitudedistribuidora.com.br/products/arsene-lupin-e-a-vinganca-de-cagliostro-maurice-leblanc"],
 ["Arsène Lupin e Victor, da brigada anticrime","Maurice Leblanc","Principis","https://cirandacultural.fbitsstatic.net/img/p/livro-principis-arsene-lupin-e-victor-da-brigada-anticrime-70510/257024.jpg?h=520&qs=ignore&v=no-change&w=520","https://www.cirandacultural.com.br/produto/livro-principis-arsene-lupin-e-victor-da-brigada-anticrime-70510"],
-["Arsène Lupin: o ladrão de casaca","Maurice Leblanc","Principis","https://images.tcdn.com.br/img/img_prod/1323385/arsene_lupin_o_ladrao_de_casaca_maurice_leblanc_16840_3_5f01bc4f9dc6cf17665fc14feef7fe88.jpg","https://www.livrariasfamiliacrista.com.br/arsene-lupin-o-ladr-o-de-casaca-maurice-leblanc"],
+["Arsène Lupin: o ladrão de casaca","Maurice Leblanc","Principis","https://down-br.img.susercontent.com/file/ba488e970feb034d443922af7d980536","https://shopee.com.br/Ars%C3%A8ne-Lupin-O-Ladr%C3%A3o-De-Casaca-Maurice-LeBlanc-Ciranda-i.339566174.13930523683"],
 ["Cai a noite em Hollywood","Michael Connelly","Trama","https://cdn.awsli.com.br/2500x2500/2444/2444709/produto/190709825/capa-cai-a-noite-em-hollywood-3c0481e6fe.jpg","https://www.lojaeditoratrama.com.br/produto/cai-a-noite-em-hollywood.html"],
 ["Coraline","Neil Gaiman","Intrínseca","https://plenitudedistribuidora.com.br/cdn/shop/files/283693-1.jpg?v=1772133345","https://plenitudedistribuidora.com.br/products/coraline-neil-gaiman"],
 ["Oito assassinatos perfeitos","Peter Swanson","Jangada","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1446441-1000-1000/982429.jpg?v=637795522399730000","https://www.martinsfontespaulista.com.br/oito-assassinatos-perfeitos-982429/p"],
 ["O médico e o monstro","Robert Louis Stevenson","Martin Claret","https://down-br.img.susercontent.com/file/sg-11134201-22110-fysoysbexujvaa","https://shopee.com.br/Livro-O-M%C3%A9dico-e-o-Monstro-Robert-Louis-Stevenson-i.716203660.21562212106"],
-["Carmilla: a vampira de Karnstein","Sheridan Le Fanu","PandorgA","https://tocalivros.s3.amazonaws.com/images/audiolivros/200/c/a/carmilla-a-vampira-de-karnstein-j-sheridan-le-fanu-1055528.jpg","https://www.tocalivros.com/ebook/carmilla-a-vampira-de-karnstein-j-sheridan-le-fanu-pandorga-editora"],
+["Carmilla: a vampira de Karnstein","Sheridan Le Fanu","PandorgA","https://covers.storytel.com/jpg-640/9786555791051.86c98b79-3bd7-4f54-886d-25df520e665e?optimize=high&quality=70&width=480","https://www.storytel.com/br/books/carmilla-a-vampira-de-karnstein-1369428"],
 ["Uma breve história do tempo","Stephen Hawking","Intrínseca","https://imgs.extra.com.br/1556097501/1xg.jpg?imwidth=1000","https://www.extra.com.br/uma-breve-historia-do-tempo/p/1556097501"],
 ["Vilão","V. E. Schwab","Galera","https://livrarialoyola.fbitsstatic.net/img/p/vilao-vol-1-302826/497588.jpg?h=800&qs=ignore&v=no-change&w=800","https://www.livrarialoyola.com.br/produto/vilao-vol-1-302826"],
 ["Vingança","V. E. Schwab","Galera","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1270919-800-800/917115.jpg?v=637320725373000000","https://www.martinsfontespaulista.com.br/vinganca--vol--2-viloes----vol--2-917115/p"],
@@ -304,6 +310,10 @@ function addCover(row,title,author,publisher){
   img.alt='';
   img.referrerPolicy='no-referrer';
   img.decoding='async';
+  img.onload=()=>{
+    if(img.naturalWidth===img.naturalHeight && !['Upgrade','O teorema do papagaio','Alice no país das maravilhas'].includes(title))
+      img.style.objectFit='cover';
+  };
   img.onerror=()=>button.replaceWith(original);
   button.onclick=()=>{
     modal.querySelector('img').src=img.src;
