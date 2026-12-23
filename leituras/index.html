@@ -106,7 +106,7 @@ button.cover{position:absolute;top:18px;left:0}
 
 #enlarge{display:block;position:relative;margin:auto;overflow:hidden;width:100%;height:48dvh}
 #enlarge:has(.flat){width:min(32dvh,100%);height:auto;aspect-ratio:2/3}
-.cover img.flat,#enlarge img.flat{position:absolute;inset:0;object-fit:fill!important;transform-origin:0 0;width:100%;height:100%}
+.cover img.flat,#enlarge img.flat{position:absolute;inset:0;object-fit:fill!important;transform-origin:0 0;width:300%;height:300%}
 </style>
 </head>
 <body id="topo">
@@ -317,9 +317,11 @@ const fronts={
 };
 const geometry=new WeakMap();
 const resizeCovers=new ResizeObserver(entries=>{
-  for(const {target,contentRect:{width:w,height:h}} of entries){
+  for(const {target,contentRect:{width,height}} of entries){
+    const w=width/3,h=height/3;
     const points=geometry.get(target);
     if(!points||!w||!h)continue;
+    // A imagem é renderizada a 3× para manter as letras legíveis após a projeção.
     const [size,...coords]=points;
     const [x0,y0,x1,y1,x2,y2,x3,y3]=coords.map((v,i)=>i%2?v*h/360:v*w/size);
     // Projeção do retângulo sobre a foto. A inversa retifica a capa.
@@ -333,7 +335,7 @@ const resizeCovers=new ResizeObserver(entries=>{
       (x3-x0+k*x3)/h,(y3-y0+k*y3)/h,0,k/h,
       0,0,1,0,x0,y0,0,1
     ]);
-    target.style.transform=projection.inverse().toString();
+    target.style.transform=projection.inverse().scale(1/3).toString();
   }
 });
 function alignCover(img,title){
