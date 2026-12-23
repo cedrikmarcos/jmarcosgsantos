@@ -177,7 +177,7 @@ button.synopsis:hover{background:#d9cef4;text-decoration:underline}
 #synSource{font-size:14px}
 #synMore{display:block;margin:10px 0}
 @media(max-width:740px){
-  tbody td:nth-child(6){flex:1 0 auto}
+  tbody td:nth-child(6){flex:1 0 65%}
   .tag{padding:5px 9px}
   #synopsis{padding:22px}
 }
@@ -739,13 +739,29 @@ function attachSynopsis(row,title,author,publisher,isbn){
     const desc=byId('synText'),source=byId('synSource'),note=byId('synNote');
     const more=byId('synMore');
     more.hidden=true;
-    desc.textContent=item?item[0]:'Buscando a descrição do livro…';
-    note.textContent=item?'Resumo da estante':'Consultando catálogos';
+    desc.textContent='Buscando a descrição do livro…';
+    note.textContent='Consultando catálogos';
+    let readingSummary=false;
+    const showSummary=()=>{
+      readingSummary=true;
+      desc.textContent=item[0];
+      note.textContent='Resumo da estante';
+      source.href=item[1];
+      source.textContent='Consultar a referência ↗';
+      source.hidden=false;
+      more.hidden=true;
+      synopsisDialog.scrollTop=0;
+    };
+    if(item){
+      more.textContent='Ler resumo da estante';
+      more.onclick=showSummary;
+      more.hidden=false;
+    }
     source.hidden=!item;
     if(item){source.href=item[1];source.textContent='Consultar a referência ↗'}
     synopsisDialog.showModal();
     synopsisDialog.scrollTop=0;
-    const result=await findDescription(title,author,publisher,isbn);
+    const result=await findDescription(title,author,publisher,isbn).catch(()=>null);
     if(n!==openNumber||!synopsisDialog.open)return;
     if(result){
       const display=()=>{
@@ -757,12 +773,24 @@ function attachSynopsis(row,title,author,publisher,isbn){
         more.hidden=true;
         synopsisDialog.scrollTop=0;
       };
-      if(!item)display();
-      else{
-        more.onclick=display;
+      const showCatalog=()=>{
+        display();
+        if(item){
+          more.textContent='Ler resumo da estante';
+          more.onclick=()=>{showSummary();offerCatalog()};
+          more.hidden=false;
+        }
+      };
+      const offerCatalog=()=>{
+        more.textContent='Ler sinopse do catálogo';
+        more.onclick=showCatalog;
         more.hidden=false;
-      }
-    }else if(!item){
+      };
+      if(readingSummary)offerCatalog();
+      else showCatalog();
+    }else if(item){
+      if(!readingSummary)showSummary();
+    }else{
       note.textContent='Sinopse indisponível';
       desc.textContent='Não encontramos uma descrição em português para este livro. A busca será repetida quando você abrir a sinopse novamente.';
       source.href='https://books.google.com/books?q='+encodeURIComponent(isbn||title+' '+author);
