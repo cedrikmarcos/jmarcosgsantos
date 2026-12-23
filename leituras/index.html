@@ -104,6 +104,9 @@ button.cover{position:absolute;top:18px;left:0}
 .gallery .title>span:last-child{display:block}
 @media(max-width:740px){.gallery tr{min-height:0}}
 
+#enlarge{display:block;position:relative;margin:auto;overflow:hidden;width:100%;height:48dvh}
+#enlarge:has(.flat){width:min(32dvh,100%);height:auto;aspect-ratio:2/3}
+.cover img.flat,#enlarge img.flat{position:absolute;inset:0;object-fit:fill!important;transform-origin:0 0;width:100%;height:100%}
 </style>
 </head>
 <body id="topo">
@@ -200,7 +203,7 @@ button.cover{position:absolute;top:18px;left:0}
 <footer><a href="../">← Página acadêmica</a><a href="#topo">Voltar ao topo ↑</a></footer>
 <dialog id="book" aria-labelledby="bookTitle">
 <button id="close" type="button" aria-label="Fechar">×</button>
-<img alt="" referrerpolicy="no-referrer">
+<span id="enlarge"><img alt="" referrerpolicy="no-referrer"></span>
 <h2 id="bookTitle"></h2><p id="credit"></p>
 <p style="font-size:13px">Capa provável. A edição pode variar.</p>
 <a target="_blank" rel="noopener noreferrer">Fonte da capa ↗</a>
@@ -289,6 +292,61 @@ const editions=[["A mansão Hollow","Agatha Christie","Harper Collins","https://
 ["Senhor das moscas","William Golding","Alfaguara","https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1445174-1000-1000/725560.jpg?v=637988803974300000","https://www.martinsfontespaulista.com.br/senhor-das-moscas-725560/p"],
 ["Trilogia cósmica","C. S. Lewis","Thomas N. Brasil","https://images.tcdn.com.br/img/img_prod/1345958/trilogia_cosmica_vol_unico_c_s_lewis_697531_1_094db12bec1283aa15a08da12d125dc4.jpg","https://www.editoraheziom.com.br/livros/ficcao/trilogia-cosmica-vol-unico-c-s-lewis"],
 ["Cinco semanas em um balão","Júlio Verne","Principis","https://cdn.awsli.com.br/2500x2500/2738/2738514/produto/399942372/00f57ca8e71f03fa0458d99ef3267bf6-xvhpumfnv4.jpg","https://www.inventiostore.com.br/kit-6-livros-as-extraordinarias-viagens-de-julio-verne"]];
+// Cantos da face frontal, em sentido horário, na escala indicada por largura × 360.
+const fronts={
+  "Assassinato no expresso do oriente": [270,88,27,205,55,200,289,87,339],
+  "Morte no Nilo": [360,137,16,244,45,242,279,141,342],
+  "Os elefantes não esquecem": [360,102,13,261,42,261,319,102,340],
+  "Um corpo na biblioteca": [360,135,18,243,50,240,286,135,340],
+  "Upgrade": [360,93,58,267,58,267,304,93,304],
+  "Drácula": [360,115,24,276,40,275,314,115,333],
+  "Batman Noir": [360,75,23,279,2,279,358,76,333],
+  "Batman: a tumba do Rei Tut": [360,71,27,283,7,283,353,71,329],
+  "Batman: o homem que ri e Asilo Arkham": [360,106,2,272,47,272,323,107,353],
+  "Batman: silêncio, parte I": [360,104,3,272,47,273,327,105,357],
+  "LJA: justiça, parte II": [360,89,11,306,16,299,341,81,334],
+  "O teorema do papagaio": [360,48,80,236,30,305,310,107,353],
+  "1984": [360,91,17,295,30,295,332,92,343],
+  "Fogo e Sangue": [360,73,22,288,22,288,333,73,333],
+  "Alice através do espelho": [360,102,10,265,43,266,301,105,349],
+  "Alice no país das maravilhas": [360,82,46,280,45,280,321,82,321],
+  "Arsène Lupin: o ladrão de casaca": [360,99,14,269,31,263,299,109,346],
+  "Cai a noite em Hollywood": [360,96,19,249,47,249,303,97,339],
+  "Coraline": [360,90,5,275,22,272,337,91,355],
+  "O médico e o monstro": [360,90,41,262,38,274,332,68,329]
+};
+const geometry=new WeakMap();
+const resizeCovers=new ResizeObserver(entries=>{
+  for(const {target,contentRect:{width:w,height:h}} of entries){
+    const points=geometry.get(target);
+    if(!points||!w||!h)continue;
+    const [size,...coords]=points;
+    const [x0,y0,x1,y1,x2,y2,x3,y3]=coords.map((v,i)=>i%2?v*h/360:v*w/size);
+    // Projeção do retângulo sobre a foto. A inversa retifica a capa.
+    const ax=x1-x2,ay=y1-y2,bx=x3-x2,by=y3-y2;
+    const dx=x0-x1+x2-x3,dy=y0-y1+y2-y3;
+    const det=ax*by-bx*ay;
+    if(Math.abs(det)<1e-8)continue;
+    const g=(dx*by-bx*dy)/det,k=(ax*dy-dx*ay)/det;
+    const projection=new DOMMatrix([
+      (x1-x0+g*x1)/w,(y1-y0+g*y1)/w,0,g/w,
+      (x3-x0+k*x3)/h,(y3-y0+k*y3)/h,0,k/h,
+      0,0,1,0,x0,y0,0,1
+    ]);
+    target.style.transform=projection.inverse().toString();
+  }
+});
+function alignCover(img,title){
+  resizeCovers.unobserve(img);
+  geometry.delete(img);
+  img.style.transform='';
+  const points=fronts[title];
+  img.classList.toggle('flat',!!points);
+  if(points){
+    geometry.set(img,points);
+    resizeCovers.observe(img);
+  }
+}
 const modal=byId('book');
 byId('close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal)modal.close()};
@@ -316,13 +374,16 @@ function addCover(row,title,author,publisher){
   };
   img.onerror=()=>button.replaceWith(original);
   button.onclick=()=>{
-    modal.querySelector('img').src=img.src;
+    const large=modal.querySelector('img');
+    large.src=img.src;
+    alignCover(large,match[0]);
     byId('bookTitle').textContent=title;
     byId('credit').textContent=author+' · '+publisher;
     modal.querySelector('a').href=match[4];
     modal.showModal();
   };
   button.append(img);
+  alignCover(img,match[0]);
   original.replaceWith(button);
   img.src=match[3];
 }
@@ -371,6 +432,10 @@ function applyData(rows){
   document.querySelectorAll('.bar').forEach((el,i)=>{
     el.querySelector('b').textContent=fmt(bins[i]);
     el.querySelector('i').style.width=100*bins[i]/Math.max(1,...bins)+'%';
+  });
+  books.forEach(({row})=>{
+    const img=row.querySelector('img.flat');
+    if(img)resizeCovers.unobserve(img);
   });
   books=next;
   render();
