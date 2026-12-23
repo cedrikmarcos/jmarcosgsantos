@@ -160,6 +160,27 @@ button.cover{position:absolute;top:18px;left:0}
 .night .star{color:#ffcf80}
 .night dialog::backdrop{background:#090810c9}
 .night .cover img,.night dialog img{mix-blend-mode:normal}
+
+button.synopsis{min-height:0;line-height:normal;border:0;margin-right:7px;background:#e8e2f7;color:#574182}
+button.synopsis:hover{background:#d9cef4;text-decoration:underline}
+.night button.synopsis{background:#44365e;color:#e9dfff}
+.night button.synopsis:hover{background:#59477c}
+.gallery tbody td:nth-child(6){display:block;text-align:center;padding:9px 0 0;border:0}
+.gallery td:nth-child(6) span{display:none}
+.gallery .synopsis{margin:0}
+#synopsis{width:min(540px,92vw);padding:28px;text-align:left}
+#synopsis [hidden]{display:none}
+#synopsis h2{font-size:29px;padding-right:20px}
+#synClose{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:44px;min-height:44px;font-size:24px;line-height:1;padding:6px}
+#synText{white-space:pre-line;overflow-wrap:anywhere;line-height:1.65;font-size:16px;color:inherit;margin:20px 0}
+#synNote{margin:0 44px 16px 0;display:block}
+#synSource{font-size:14px}
+#synMore{display:block;margin:10px 0}
+@media(max-width:740px){
+  tbody td:nth-child(6){flex:1 0 auto}
+  .tag{padding:5px 9px}
+  #synopsis{padding:22px}
+}
 </style>
 </head>
 <body id="topo">
@@ -262,6 +283,15 @@ document.getElementById('theme').onclick=()=>{
 <div id="empty" hidden><p>Nenhum livro encontrado.</p><button type="button">Limpar filtros</button></div>
 </main>
 <footer><a href="../">← Página acadêmica</a><a href="#topo">Voltar ao topo ↑</a></footer>
+<dialog id="synopsis" aria-labelledby="synTitle">
+<button id="synClose" type="button" aria-label="Fechar sinopse" autofocus>×</button>
+<small id="synNote"></small>
+<h2 id="synTitle"></h2>
+<p id="synAuthor"></p>
+<p id="synText" aria-live="polite"></p>
+<button id="synMore" type="button" hidden>Ler sinopse do catálogo</button>
+<a id="synSource" target="_blank" rel="noopener noreferrer" hidden></a>
+</dialog>
 <dialog id="book" aria-labelledby="bookTitle">
 <button id="close" type="button" aria-label="Fechar">×</button>
 <span id="enlarge"><img alt="" referrerpolicy="no-referrer"></span>
@@ -596,6 +626,160 @@ function displayCover(row,title,author,publisher,match,autoKey){
   img.src=match[3];
 }
 books.forEach(({row,values:v})=>addCover(row,v[1],v[2],v[3]));
+const blurbs=[["Num almoço de domingo na casa de campo dos Angkatell, Hercule Poirot encontra um médico agonizando à beira da piscina. A mulher da vítima segura um revólver, mas a cena parece ter sido montada para receber o detetive.","https://www.lpm.com.br/site/default.asp?ID=522723&Template=..%2Flivros%2Flayout_produto.asp"],
+["Uma nevasca imobiliza o Expresso do Oriente. Quando um passageiro aparece morto numa cabine trancada, Poirot precisa descobrir como alguém conseguiu entrar, matar e sair sem deixar pegadas na neve.","https://www.galvaocultural.com.br/produto/assassinato-no-expresso-do-oriente/"],
+["Dez desconhecidos chegam a uma ilha a convite de um anfitrião ausente. Uma gravação acusa cada hóspede de uma morte impune. À medida que o grupo encolhe, uma velha cantiga infantil anuncia o que pode acontecer a seguir.","https://books.apple.com/br/book/e-n%C3%A3o-sobrou-nenhum/id894871435"],
+["Contratada para cuidar da esposa de um arqueólogo no Iraque, a enfermeira Amy Leatheran ouve relatos de ameaças e aparições. Um crime no alojamento da expedição leva Poirot a investigar também o passado da paciente.","https://www.lpm.com.br/site/imprimir.asp?CategoriaID=927382&ID=726270&Template=..%2Flivros%2Flayout_produto.asp"],
+["A lua de mel de uma herdeira é perturbada pela presença constante de uma antiga amiga. Durante um cruzeiro pelo Nilo, um assassinato obriga Poirot a reconstituir os movimentos dos passageiros na noite do crime.","https://harpercollins.com.br/collections/allya/products/morte-no-nilo-agatha-christie"],
+["Cartas anônimas desafiam Poirot a impedir uma série de crimes. Os nomes das vítimas e das cidades seguem a ordem do alfabeto, e um guia ferroviário aparece ao lado de cada corpo.","https://harpercollins.com.br/products/os-crimes-abc-agatha-christie?variant=41815743692966"],
+["Uma jovem quer saber qual de seus pais matou o outro antes de tirar a própria vida. A escritora Ariadne Oliver e Poirot procuram testemunhas capazes de distinguir lembranças de boatos, muitos anos depois da tragédia.","https://www.lepm.com.br/site/default.asp?CategoriaID=927382&ID=937272&Template=..%2Flivros%2Flayout_produto.asp"],
+["Os Bantry acordam com a notícia de que uma jovem desconhecida está morta na biblioteca da casa. Miss Marple segue as pistas até um hotel à beira-mar, onde descobre quem poderia lucrar com a morte da moça.","https://www.lpm.com.br/site/default.asp?CategoriaID=927382&ID=545463&Template=..%2Flivros%2Flayout_produto.asp"],
+["Enquanto se recupera da guerra na propriedade de Styles, Hastings presencia a morte suspeita da dona da casa. Seu velho amigo Hercule Poirot examina as xícaras, os horários e as disputas pela herança em seu primeiro caso publicado.","https://www.travessa.com.br/o-misterioso-caso-de-styles/artigo/373c2984-f9d8-4313-9d64-af4da9805f87"],
+["Um aviador perdido no Saara conhece um menino que lhe pede o desenho de um carneiro. Ao ouvir a história da rosa, da raposa e dos pequenos planetas visitados pelo príncipe, o piloto revê o que considera importante.","https://grupoeditorialglobal.com.br/catalogos/livro/?id=3932"],
+["Em Um estudo em vermelho, Watson conhece o homem com quem dividirá o endereço da Baker Street. O sinal dos quatro e os contos de As aventuras de Sherlock Holmes acompanham a dupla entre tesouros desaparecidos, chantagens e segredos de família.","https://harpercollins.com.br/products/sherlock-holmes-vol-1-arthur-conan-doyle"],
+["As Memórias de Sherlock Holmes apresentam casos da juventude do detetive e seu confronto com Moriarty. Em O cão dos Baskerville, Watson viaja às charnecas de Dartmoor para proteger o herdeiro de uma família perseguida por uma lenda.","https://harpercollins.com.br/products/sherlock-holmes-vol-2-arthur-conan-doyle"],
+["Os contos de A volta de Sherlock Holmes retomam a parceria com Watson após anos de ausência. Em O vale do medo, uma mensagem cifrada e um assassinato numa casa cercada por um fosso conduzem a uma sociedade secreta americana.","https://harpercollins.com.br/products/sherlock-holmes-vol-3-arthur-conan-doyle"],
+["Os últimos casos de Sherlock Holmes e Histórias de Sherlock Holmes reúnem investigações que vão do desaparecimento de documentos sigilosos à espionagem às vésperas da guerra. Em alguns episódios, o próprio Holmes assume a narração.","https://harpercollins.com.br/products/sherlock-holmes-vol-4-arthur-conan-doyle"],
+["Depois de uma operação policial, Logan Ramsay começa a recordar detalhes esquecidos e a pensar com uma rapidez incomum. Alguém alterou seu genoma, e a mudança faz parte de um plano que pode alcançar toda a humanidade.","https://intrinseca.com.br/livro/upgrade/"],
+["O advogado Jonathan Harker viaja à Transilvânia para tratar da compra de uma propriedade inglesa. Seu anfitrião, o conde Drácula, logo se revela um carcereiro. Na Inglaterra, cartas e diários registram o avanço de uma ameaça que atravessou o mar.","https://www.companhiadasletras.com.br/9788585466916-dracula-728/p"],
+["A repórter Kelsey Castle chega a uma pequena cidade para investigar o assassinato da estudante Becca Eckersley numa casa de veraneio. Ao reconstruir os últimos meses da jovem, Kelsey encontra ecos de uma violência que ela própria sofreu.","https://faroeditorial.com.br/produto/a-garota-do-lago/"],
+["No traço em preto e branco de Eduardo Risso, Batman percorre uma Gotham de becos escuros e alianças frágeis. Os roteiros de Brian Azzarello colocam o detetive no caminho de figuras como o Coringa, o Pinguim e o Crocodilo.","https://www.comix.com.br/batman-noir-eduardo-risso.html"],
+["Crimes inspirados no Egito antigo deixam enigmas pelas ruas de Gotham. Para compreender as pistas do Rei Tut, Batman precisa recorrer a um especialista pouco confiável, o próprio Charada.","https://orelhadelivro.com.br/batman-a-tumba-do-rei-tut-nunzio-defilippis"],
+["Duas histórias colocam Batman diante da lógica do Coringa. Na primeira, um criminoso anuncia publicamente suas próximas vítimas. Na segunda, os internos de Arkham tomam o asilo e exigem que o herói entre no edifício.","https://www.guiadosquadrinhos.com//edicao/dc-comics-colecao-de-graphic-novels-n-34/dc125010/128252"],
+["Um resgate dá errado e Batman quase morre. Enquanto se recupera, Bruce Wayne reencontra um amigo de infância e começa a perceber que alguém conhece bem demais seus hábitos, seus inimigos e as pessoas em quem confia.","https://www.skoob.com.br/pt/book/469286?title=batman-silencio-parte-1"],
+["Depois de conquistar a confiança da população com aparentes milagres, os inimigos da Liga da Justiça avançam com seu plano. Os heróis precisam se reagrupar e descobrir o que se esconde por trás das promessas de salvação.","https://www.skoob.com.br/pt/book/628101"],
+["Um livreiro parisiense recebe uma biblioteca de matemática enviada por um velho amigo da Amazônia. Uma carta enigmática e um papagaio falante levam a família a procurar, na história das demonstrações, a chave para uma morte misteriosa.","https://www.travessa.com.br/o-teorema-do-papagaio/artigo/97444267-b509-4c05-a21f-c1c1dd2221e5"],
+["Chamado por um amigo de infância, um viajante encontra Roderick Usher doente numa mansão em ruínas. A enfermidade da irmã de Roderick e os ruídos vindos do interior da casa tornam a visita cada vez mais inquietante.","https://www.martinsfontespaulista.com.br/a-queda-da-casa-de-usher-e-outros-contos-1073285/p"],
+["À meia-noite, um homem de luto recebe a visita de um corvo que sabe dizer uma única palavra. O poema que dá nome à coletânea acompanha a transformação dessa resposta repetida em instrumento de tormento.","https://books.apple.com/br/book/o-corvo-e-outros-contos/id1513450649"],
+["Um escaravelho de aparência metálica, um desenho e um pedaço de pergaminho levam William Legrand a decifrar uma mensagem. Na narrativa que abre o mistério do tesouro, até a posição de um olho numa caveira pode mudar o resultado da busca.","https://books.apple.com/br/book/o-escaravelho-de-ouro-e-outras-hist%C3%B3rias/id1513598432"],
+["À espera da execução, um homem tenta explicar como se voltou contra os animais que amava. No conto que dá título à seleção, um segundo gato, muito parecido com o primeiro, ameaça revelar o que o narrador acredita ter escondido.","https://books.apple.com/pt/book/o-gato-preto-e-outras-hist%C3%B3rias-extraordin%C3%A1rias/id1513598341"],
+["Gerry Tooms vê um idoso se balançando na varanda da casa abandonada em frente à sua. O estranho usa manchetes de jornal para lhe transmitir uma missão urgente. De algum modo, cabe a Gerry salvar a cidade.","https://www.cirandacultural.com.br/produto/livro-ciranda-jovem-hora-do-espanto-a-cadeira-de-balanco-73613"],
+["Depois de narrar tantas assombrações, Edgar J. Hyde decide explicar a sua. Ele volta à própria infância para revelar como passou a contar histórias do além e por que ainda tem assuntos a resolver entre os vivos.","https://www.cirandacultural.com.br/produto/livro-ciranda-jovem-hora-do-espanto-a-fuga-de-edgar-72967"],
+["Depois de visitar o campo de batalha de Culloden, Alan imagina como seria lutar ao lado dos escoceses. Uma explosão no jardim dá vida à fantasia, e ele e Isabel precisam encontrar uma saída para os soldados condenados a repetir o combate.","https://www.cirandacultural.com.br/produto/livro-ciranda-jovem-hora-do-espanto-o-soldado-fantasma-72964"],
+["Gregor Samsa acorda transformado num inseto monstruoso e sua primeira preocupação é perder o trem para o trabalho. Impedido de sustentar a família, ele passa a observar do quarto como os parentes reorganizam a vida sem contar com ele.","https://www.planetadelivros.com.br/livro-a-metamorfose/305012"],
+["Winston Smith ganha a vida reescrevendo notícias antigas para que o Partido jamais pareça ter errado. Ao começar um diário clandestino e se aproximar de Julia, ele tenta preservar uma parte da vida fora do alcance do Grande Irmão.","https://www.companhiadasletras.com.br/9788582851197-1984---com-introducao-de-thomas-pynchon-1383/p"],
+["Os animais de uma granja expulsam o proprietário e estabelecem regras para repartir o trabalho e a produção. Aos poucos, os porcos assumem o comando e os mandamentos pintados na parede começam a mudar.","https://www.companhiadasletras.com.br/livro/9788535909555/"],
+["Um arquimeistre reconstrói a ascensão da dinastia Targaryen em Westeros. Da conquista de Aegon à guerra civil conhecida como Dança dos Dragões, relatos contraditórios disputam a versão que entrará para a história.","https://www.travessa.com.br/fogo-e-sangue/artigo/e5eb2a15-4d45-41ff-baa6-cef07cf95426"],
+["Um agrimensor investiga uma área desolada perto de Arkham. Um morador se lembra do meteorito que caiu na fazenda dos Gardner e da estranha cor que, desde então, apareceu nas plantas, nos animais e na água do poço.","https://livrosdigitais.martinsfontespaulista.com.br/library/publication/a-cor-que-caiu-do-ceu-1659192037"],
+["Ao examinar os papéis de um parente falecido, um pesquisador encontra um baixo-relevo e relatos de sonhos semelhantes em lugares distantes. A investigação o conduz a um culto e ao testemunho de um marinheiro sobre uma cidade impossível.","https://www.storytel.com/br/books/o-chamado-de-cthulhu-e-outros-contos-930932"],
+["Depois de uma enchente em Vermont, surgem relatos de corpos estranhos levados pelos rios. Um professor cético começa a trocar cartas com um morador isolado, até que uma mudança no tom das mensagens o leva a viajar para as montanhas.","https://pt.everand.com/book/460190068/Sussurros-na-escuridao"],
+["Terminada a Guerra de Secessão, os artilheiros de Baltimore procuram um novo desafio. O presidente do clube propõe construir um canhão capaz de lançar um projétil até a Lua. Um francês aparece com uma sugestão ainda mais ousada para a carga.","https://aleph.com.br/products/da-terra-a-lua"],
+["Alice atravessa o espelho da sala e descobre um mundo organizado como um tabuleiro de xadrez. Para chegar à última casa e se tornar rainha, terá de aprender as regras de um lugar onde até o tempo pode correr ao contrário.","https://www.cirandacultural.com.br/produto/livro-ciranda-jovem-alice-atraves-do-espelho-71242"],
+["Ao seguir um coelho apressado, Alice cai numa toca e chega a um lugar em que seu tamanho muda a cada refeição. Entre um chá interminável e um julgamento absurdo, ela começa a questionar as regras impostas pela Rainha de Copas.","https://www.darksidebooks.com.br/alice-no-pais-das-maravilhas--classic-edition--drk-x/p"],
+["Victor Frankenstein descobre como dar vida à matéria e abandona o ser que criou. Rejeitada por todos, a criatura procura o cientista para contar o que viveu e cobrar dele uma companhia que ponha fim à sua solidão.","https://www.martinclaret.com.br/produtos/frankenstein/"],
+["Uma série de roubos leva o célebre detetive inglês Herlock Sholmes a Paris. Arsène Lupin conhece cada passagem da cidade e se diverte antecipando os movimentos do adversário, que conta com o fiel Wilson para surpreendê-lo.","https://www.companhiadasletras.com.br/9788537817100-arsene-lupin-contra-herlock-sholmes--edicao-bolso-de-luxo-6834/p"],
+["Aos vinte anos, o futuro Arsène Lupin salva uma mulher acusada de crimes extraordinários. Conhecida como condessa de Cagliostro, ela o envolve numa disputa por um antigo tesouro e põe à prova sua lealdade ao primeiro amor.","https://www.storytel.com/br/books/ars%C3%A8ne-lupin-e-a-condessa-de-cagliostro-1310053"],
+["Um assalto à casa de um deputado termina em morte e dois cúmplices de Lupin são presos. Para impedir uma execução, ele precisa descobrir por que tanta gente está disposta a matar por uma pequena rolha de cristal.","https://www.novafronteira.com.br/produto/arsene-lupin-e-a-rolha-de-cristal.html"],
+["Anos depois de enfrentar a condessa de Cagliostro, Lupin encontra sinais de uma vingança preparada com antecedência. A suspeita de que um jovem envolvido em crimes possa ser seu filho desaparecido torna a investigação pessoal.","https://www.cirandacultural.com.br/produto/livro-principis-arsene-lupin-e-a-vinganca-de-cagliostro-70480"],
+["O inspetor Victor Hautin tem talento para resolver crimes e pouca paciência para obedecer a ordens. O roubo de títulos do governo lhe oferece a oportunidade de retomar a carreira e medir forças com Arsène Lupin.","https://www.storytel.com/br/books/ars%C3%A8ne-lupin-e-victor-da-brigada-anticrime-1293599"],
+["Durante uma travessia do Atlântico, os passageiros recebem a notícia de que Arsène Lupin está a bordo sob outro nome. É a primeira de uma série de aventuras em que o ladrão transforma até a prisão em ocasião para um novo golpe.","https://altabooks.com.br/produto/arsene-lupin-o-ladrao-de-casaca/"],
+["Em meio aos disparos da virada do ano em Los Angeles, Renée Ballard investiga uma morte atribuída a uma bala perdida. As evidências apontam para um tiro deliberado e para um caso antigo que Harry Bosch conhece bem.","https://www.lojaeditoratrama.com.br/produto/cai-a-noite-em-hollywood.html"],
+["Uma porta na casa nova de Coraline dá acesso a uma cópia quase perfeita de seu lar. Do outro lado, pais com botões no lugar dos olhos oferecem tudo o que ela deseja, desde que aceite uma pequena mudança permanente.","https://loja.intrinseca.com.br/coraline/"],
+["O livreiro Malcolm Kershaw publicou uma lista de oito crimes quase insolúveis da literatura policial. Anos depois, uma agente do FBI aparece em sua loja convencida de que alguém está reproduzindo aqueles enredos na vida real.","https://www.travessa.com.br/oito-assassinatos-perfeitos/artigo/7d86c8db-dd3a-4957-b6eb-c0751f55b69e"],
+["O advogado Utterson descobre que seu amigo, o respeitado doutor Jekyll, pretende deixar a fortuna a Edward Hyde, um homem conhecido pela crueldade. Ao investigar a ligação entre os dois, ele se depara com um experimento mantido em segredo.","https://www.martinclaret.com.br/produtos/o-medico-e-o-monstro/"],
+["Laura cresce num castelo isolado e recebe com entusiasmo a inesperada companhia de Carmilla. A intimidade entre as jovens aumenta enquanto uma doença misteriosa se espalha pela região e antigas lembranças voltam a perturbar Laura.","https://www.storytel.com/br/books/carmilla-a-vampira-de-karnstein-1369428"],
+["O universo teve um começo? O que acontece com a luz nas proximidades de um buraco negro? Stephen Hawking parte dessas perguntas para apresentar a expansão do cosmos, a natureza do tempo e a busca por uma teoria que concilie gravidade e física quântica.","https://loja.intrinseca.com.br/uma-breve-historia-do-tempo/"],
+["Victor e Eli, colegas de universidade, suspeitam que experiências de quase morte possam produzir habilidades extraordinárias. Quando resolvem testar a hipótese em si mesmos, a amizade se desfaz. Dez anos depois, Victor sai da prisão à procura de Eli.","https://www.record.com.br/products/vilao-vol-1"],
+["Marcella Riggins sobrevive a uma tentativa de assassinato e descobre que pode destruir o que toca. Enquanto ela disputa o controle do submundo de Merit, Victor procura uma solução para as falhas de seu poder e Eli permanece sob vigilância.","https://www.record.com.br/products/vinganca-vol-2-viloes/"],
+["Após um acidente aéreo, meninos isolados numa ilha elegem um líder e combinam manter uma fogueira acesa para atrair socorro. A rivalidade entre Ralph e Jack e o medo de uma criatura desconhecida ameaçam desfazer o acordo.","https://www.companhiadasletras.com.br/9788556521224-senhor-das-moscas--nova-edicao--4128/p"],
+["O filólogo Elwin Ransom é levado à força para Marte em Além do planeta silencioso. Em Perelandra, uma missão o conduz a Vênus. Já em Uma força medonha, o conflito chega à Terra, onde um instituto científico disputa o controle de uma cidade universitária.","https://thomasnelson.com.br/products/trilogia-cosmica-volume-unico-cs-lewis"],
+["O doutor Samuel Fergusson, seu amigo Dick Kennedy e o criado Joe partem de Zanzibar num balão para cruzar a África. Entre correntes de ar imprevisíveis e a escassez de água, cada mudança de altitude pode decidir o destino da expedição.","https://books.apple.com/br/book/cinco-semanas-em-um-bal%C3%A3o/id1549744477"]];
+
+const synopsisDialog=byId('synopsis');
+const synopsisCache=new Map();
+let openNumber=0;
+function textOnly(value){
+  const raw=String(value||'').replace(/<br\s*\/?>|<\/p>/gi,'\n').replace(/<[^>]*>/g,'');
+  const decoder=document.createElement('textarea');
+  decoder.innerHTML=raw.replace(/</g,'&lt;');
+  return decoder.value.replace(/\r/g,'').replace(/\n{3,}/g,'\n\n').trim();
+}
+async function findDescription(title,author,publisher,rawISBN){
+  const isbn=isbnOf(rawISBN);
+  const key=JSON.stringify([title,author,publisher,isbn]);
+  if(synopsisCache.has(key))return synopsisCache.get(key);
+  const remember=result=>{synopsisCache.set(key,result);return result};
+  if(isbn){
+    try{
+      const res=await fetch('https://www.googleapis.com/books/v1/volumes?q=isbn:'+isbn+'&langRestrict=pt&maxResults=3',{signal:AbortSignal.timeout(5500),referrerPolicy:'no-referrer'});
+      if(res.ok)for(const {volumeInfo:v,id} of (await res.json()).items||[]){
+        if(v?.language!=='pt'||!v.industryIdentifiers?.some(x=>isbnOf(x.identifier)===isbn))continue;
+        const text=textOnly(v.description);
+        if(text.length>=60)return remember({text,url:'https://books.google.com/books?id='+encodeURIComponent(id),via:'Google Livros'});
+      }
+    }catch{}
+  }
+  if(author)try{
+    const data=await catalogScript('https://itunes.apple.com/search',{term:title+' '+author,media:'ebook',entity:'ebook',country:'BR',limit:'15'});
+    const matches=[];
+    for(const item of data.results||[]){
+      if(!Number.isSafeInteger(item.trackId))continue;
+      const score=rankCover(title,author,publisher,item.trackName,[item.artistName],[]);
+      const text=textOnly(item.description);
+      if(score&&text.length>=60&&/\b(que|uma|com|dos|das|para|pelo|seu|sua|por|como|mas|aos|sem|entre|numa)\b/i.test(text))
+        matches.push({score,text,url:'https://books.apple.com/br/book/id'+item.trackId,via:'Apple Books'});
+    }
+    if(matches.length)return remember(matches.sort((a,b)=>b.score-a.score)[0]);
+  }catch{}
+  return null;
+}
+function attachSynopsis(row,title,author,publisher,isbn){
+  const index=editions.findIndex(x=>clean(x[0])===clean(title)&&clean(x[1])===clean(author));
+  const item=blurbs[index];
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='tag synopsis';
+  button.textContent='Sinopse';
+  button.setAttribute('aria-haspopup','dialog');
+  button.setAttribute('aria-label','Sinopse de '+title);
+  button.onclick=async()=>{
+    const n=++openNumber;
+    byId('synTitle').textContent=title;
+    byId('synAuthor').textContent=[author,publisher].filter(Boolean).join(' · ');
+    const desc=byId('synText'),source=byId('synSource'),note=byId('synNote');
+    const more=byId('synMore');
+    more.hidden=true;
+    desc.textContent=item?item[0]:'Buscando a descrição do livro…';
+    note.textContent=item?'Resumo da estante':'Consultando catálogos';
+    source.hidden=!item;
+    if(item){source.href=item[1];source.textContent='Consultar a referência ↗'}
+    synopsisDialog.showModal();
+    synopsisDialog.scrollTop=0;
+    const result=await findDescription(title,author,publisher,isbn);
+    if(n!==openNumber||!synopsisDialog.open)return;
+    if(result){
+      const display=()=>{
+        note.textContent='Sinopse do catálogo · '+result.via;
+        desc.textContent=result.text;
+        source.textContent='Ver no '+result.via+' ↗';
+        source.href=result.url;
+        source.hidden=false;
+        more.hidden=true;
+        synopsisDialog.scrollTop=0;
+      };
+      if(!item)display();
+      else{
+        more.onclick=display;
+        more.hidden=false;
+      }
+    }else if(!item){
+      note.textContent='Sinopse indisponível';
+      desc.textContent='Não encontramos uma descrição em português para este livro. A busca será repetida quando você abrir a sinopse novamente.';
+      source.href='https://books.google.com/books?q='+encodeURIComponent(isbn||title+' '+author);
+      source.textContent='Pesquisar no Google Livros ↗';
+      source.hidden=false;
+    }
+  };
+  row.cells[5].prepend(button);
+}
+byId('synClose').onclick=()=>synopsisDialog.close();
+synopsisDialog.addEventListener('click',e=>{
+  if(e.target!==synopsisDialog)return;
+  const r=synopsisDialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)synopsisDialog.close();
+});
+books.forEach(({row,values:v})=>attachSynopsis(row,v[1],v[2],v[3]));
+
 const cacheKey='estante:gid0:v1';
 const fmt=n=>n.toLocaleString('pt-BR');
 const quantity=(n,one,many)=>fmt(n)+' '+(n===1?one:many);
@@ -625,6 +809,7 @@ function applyData(rows){
     const tag=c[5].firstElementChild;
     tag.textContent=done?'Lido':pending?'Não lido':status||'—';
     tag.classList.toggle('wait',!done);
+    attachSynopsis(row,title,author,publisher,isbn);
     if(rating)c[6].lastChild.textContent=rating.replace('.',',');
     else c[6].textContent='—';
     return {row,values:[i,title,author,publisher,p,tag.textContent,rating&&Number.isFinite(score)?score:-1],
