@@ -28,3 +28,8 @@
 .theory-tip h3{font-size:15px;margin:0 0 8px;color:var(--ink)}
 .theory-actions{display:flex;justify-content:flex-end;margin-top:22px}
 @media(max-width:500px){.study-tab{font-size:13px;gap:5px;padding:9px 5px}.tab-meta{display:none}.theory-index ul{grid-template-columns:1fr}.theory-head h2{font-size:21px}.theory-panel{font-size:15px}.theory-section h3{font-size:17px}.theory-actions .primary{width:100%}}
+
+/* Keep attempts from previous question banks available without changing their grading. */
+.legacy-list { margin: 16px 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface2); }
+.legacy-list p { margin: 0 0 8px; }
+.legacy-list button { font-size: .875rem; }

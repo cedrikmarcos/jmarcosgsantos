@@ -1,0 +1,15 @@
+/* Scroll unusually long formulas locally, including inside narrow answer rows. */
+.option-text, .question-text, .solution, .theory-panel, #results details {
+  min-width: 0;
+}
+mjx-container[jax] {
+  max-width: 100%;
+}
+.question-text, .option-text, .solution, .theory-panel p, #results details p {
+  line-height: 1.75;
+  overflow-x: auto;
+}
+mjx-container[jax][display="true"] {
+  overflow-x: auto;
+  padding-block: .2em;
+}

@@ -1,0 +1,90 @@
+.study-profile-heading {
+  overflow-wrap: anywhere;
+}
+
+.study-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 12px;
+}
+
+.study-profile-edit {
+  min-height: 44px;
+  padding: 6px 10px;
+  background: transparent;
+  color: var(--primary);
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.study-profile-edit:hover {
+  background: var(--surface2);
+}
+
+.hero .study-profile-status,
+.study-profile-error {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.hero .study-profile-status:not(:empty),
+.study-profile-error:not(:empty) {
+  margin-top: 8px;
+}
+
+.study-profile-dialog {
+  width: min(calc(100% - 32px), 460px);
+  max-height: calc(100% - 32px);
+  padding: clamp(20px, 6vw, 30px);
+  overflow: auto;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.study-profile-dialog::backdrop {
+  background: rgb(18 28 21 / 65%);
+}
+
+.study-profile-dialog h2 {
+  font-size: clamp(1.375rem, 6vw, 1.75rem);
+  line-height: 1.2;
+}
+
+.study-profile-dialog label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 650;
+}
+
+.study-profile-dialog input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.study-profile-error {
+  color: var(--danger);
+}
+
+.study-profile-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.study-profile-dialog-actions > button {
+  flex: 1 1 auto;
+}

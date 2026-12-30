@@ -4,10 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f7f3">
 <title>Matemática em 5 semanas</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="math-display.css?v=1"><link rel="stylesheet" href="profile.css?v=1">
 <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']},startup:{typeset:false}};</script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
-<script defer src="bank-a.js"></script><script defer src="bank-b.js"></script><script defer src="bank-c.js"></script><script defer src="theory.js?v=1"></script><script defer src="app.js?v=2"></script>
+<script defer src="bank-a.js"></script><script defer src="bank-b.js"></script><script defer src="bank-c.js"></script><script defer src="theory.js?v=1"></script><script defer src="bank-v2-a.js?v=1"></script><script defer src="bank-v2-b.js?v=1"></script><script defer src="bank-v2-c.js?v=1"></script>
+<script defer src="theory-v2-a.js?v=1"></script><script defer src="theory-v2-b.js?v=1"></script>
+<script defer src="math-display.js?v=1"></script><script defer src="app.js?v=3"></script><script defer src="profile.js?v=1"></script>
 </head>
 <body>
 <header><div class="shell top"><a class="brand" href="./" aria-label="Página inicial"><span class="logo">∑</span><span>Matemática <small>em 5 semanas</small></span></a><button class="icon-button" id="theme" aria-label="Alternar tema" title="Alternar tema">☾</button></div></header>
@@ -47,6 +50,7 @@
 <div class="panel" id="quiz" hidden>
 <div class="quiz-top"><div><span id="quizBadge" class="eyebrow">LISTA DO DIA</span><h2 id="quizTitle">Questões</h2></div><span class="pill" id="answerCount">0/20</span></div>
 <div class="track"><div id="answerBar"></div></div>
+<div id="legacyList" class="legacy-list" hidden><p class="note">Sua lista anterior foi preservada para manter as respostas e o gabarito corretos. A nova lista pode ser iniciada quando você desejar.</p><button type="button" class="secondary" id="switchList">Usar a lista atualizada</button></div>
 <div id="questionNav" class="question-nav" aria-label="Navegação das questões"></div>
 <div id="question"></div>
 <div class="quiz-actions"><button class="secondary" id="prevQ">← Anterior</button><button class="secondary" id="nextQ">Próxima →</button></div>
