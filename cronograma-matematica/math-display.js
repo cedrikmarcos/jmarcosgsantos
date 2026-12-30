@@ -96,9 +96,35 @@
     return valid ? reduce(nodes) : input;
   }
 
+  // Size matched literal parentheses and brackets only around genuinely tall
+  // TeX. Do not pair across brace groups or environments; retain the author's
+  // explicit \left/\right and all ordinary interval delimiters.
+  function sizeDelimiters(tex) {
+    if (/\\(?:left|right|middle|begin|end|big[lrm]?|Big[lrm]?|bigg[lrm]?|Bigg[lrm]?)(?![A-Za-z])/.test(tex)) return tex;
+    const stack=[], insert=new Map(); let depth=0;
+    for(let i=0;i<tex.length;i++){
+      const c=tex[i];
+      if(c==='\\'){
+        const command=tex.slice(i).match(/^\\(?:[A-Za-z]+|.)/);
+        if(command){i+=command[0].length-1;continue;}
+      }
+      if(c==='{'){depth++;continue;}
+      if(c==='}'){depth--;while(stack.length&&stack.at(-1).depth>depth)stack.pop();continue;}
+      if(c==='('||c==='['){stack.push({c,i,depth});continue;}
+      if(c===')'||c===']'){
+        const open=stack.pop();
+        if(!open||open.depth!==depth||closing[open.c]!==c)continue;
+        if(/\\(?:dfrac|frac|tfrac|int|iint|iiint|oint|sum|prod|lim|binom|dbinom)(?![A-Za-z])/.test(tex.slice(open.i+1,i))){
+          insert.set(open.i,'\\left');insert.set(i,'\\right');
+        }
+      }
+    }
+    return tex.split('').map((c,i)=>(insert.get(i)||'')+c).join('');
+  }
+
   function formatFormula(source) {
-    const tex = normalizeFractions(source).replace(/\\(?:t?frac)\b/g, '\\dfrac');
-    return /\\(?:dfrac|int|iint|iiint|oint|sum|prod|lim)\b/.test(tex) && !/^\s*\\displaystyle\b/.test(tex)
+    const tex = sizeDelimiters(normalizeFractions(source.replace(/\^\{(-?\d+)\s*\/\s*(\d+)\}/g, '^{'+'\\frac{$1}{$2}'+'}')).replace(/\\(?:t?frac)(?![A-Za-z])/g, '\\dfrac'));
+    return /\\(?:dfrac|int|iint|iiint|oint|sum|prod|lim|binom|dbinom)(?![A-Za-z])/.test(tex) && !/^\s*\\displaystyle(?![A-Za-z])/.test(tex)
       ? '\\displaystyle ' + tex : tex;
   }
 

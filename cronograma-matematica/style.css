@@ -33,3 +33,20 @@
 .legacy-list { margin: 16px 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface2); }
 .legacy-list p { margin: 0 0 8px; }
 .legacy-list button { font-size: .875rem; }
+
+.source-card { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:12px 0 18px; padding:14px; background:var(--surface2); border:1px solid var(--line); border-radius:14px; }
+.source-info { display:flex; flex-direction:column; gap:4px; flex:1 1 180px; font-size:.9rem; }
+.source-info span { color:var(--muted); }
+.source-link { text-decoration:none; flex:0 1 auto; }
+.source-key { color:var(--primary); font-size:.875rem; flex:1 1 100%; }
+.partial-list { background:var(--surface2); border:1px solid var(--line); border-radius:12px; padding:12px; }
+.solution p { margin:0 0 12px; white-space:pre-wrap; }
+.solution p:last-child { margin-bottom:0; }
+#appendReal, #restoreArchive {margin:4px 8px 8px 0;}
+.source-info small,.theory-refs small { color:var(--muted);font-size:.8rem; }
+.theory-refs li { margin:.7em 0; }
+.theory-refs small { display:block; }
+.theory-refs a { color:var(--primary);overflow-wrap:anywhere; }
+.math-block { overflow-x:auto; max-width:100%; padding:4px 0; }
+#archiveChoice { max-width:100%; border:1px solid var(--line); border-radius:10px; background:var(--surface); color:var(--ink); padding:.6em; margin:.3em; }
+#catalogNote { margin: 0 0 18px; }

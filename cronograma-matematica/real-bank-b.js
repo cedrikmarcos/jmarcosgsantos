@@ -1,0 +1,1474 @@
+window.REAL_BANK_B = {
+  "11": [
+    {
+      "id": "consulpam-gn-2024-01-29",
+      "board": "Instituto Consulpam",
+      "year": 2024,
+      "city": "Guaraciaba do Norte – CE",
+      "role": "17 – Professor da Educação Básica II – Matemática",
+      "exam": "Concurso Público 001/2024",
+      "number": 29,
+      "source": "https://www.consulpam.com.br/arquivos/20241014_231203_17-%20PROFESSOR%20DA%20EDUCAC%CC%A7A%CC%83O%20BA%CC%81SICA%20II%20-%20MATEMA%CC%81TICA%20-%20PROVA%2001.pdf#page=8",
+      "keySource": "https://www.consulpam.com.br/arquivos/20241030_172327_GUARACIABA%20DO%20NORTE%20-%20CE%20001.pdf#page=33",
+      "topic": "Defasagem entre seno e cosseno",
+      "instruction": "A questão continua na página 9 do caderno.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "No círculo de raio unitário, as projeções horizontal e vertical são \\(\\cos\\theta\\) e \\(\\sin\\theta\\).\n\nO cosseno já atinge seu máximo em \\(\\theta=0\\). O seno atinge o primeiro máximo em \\(\\theta=\\frac{\\pi}{2}\\), após um quarto de volta.\n\nPela fórmula da adição, \\(\\sin\\left(\\theta+\\frac{\\pi}{2}\\right)=\\cos\\theta\\). Assim o menor deslocamento horizontal em módulo é \\(\\frac{\\pi}{2}\\) radiano. Alternativa C.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-it-2025-01-57",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 57,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=13",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Área com hipotenusa e cosseno",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Sendo \\(B\\) agudo, o seno é positivo. Pela identidade fundamental, \\(\\sin B=\\sqrt{1-\\frac{40}{81}}=\\frac{\\sqrt{41}}9\\).\n\nSe a hipotenusa é \\(h\\), os catetos medem \\(h\\cos B\\) e \\(h\\sin B\\). A área é metade do produto, logo \\(A=\\frac{h^2}{2}\\cos B\\sin B\\).\n\nComo \\(h^2=(3\\sqrt6)^2=54\\), obtemos \\(A=27\\cdot\\frac{2\\sqrt{10}}9\\cdot\\frac{\\sqrt{41}}9=\\frac23\\sqrt{410}\\). Alternativa B.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-pi-2026-01-35",
+      "board": "Instituto Consulpam",
+      "year": 2026,
+      "city": "Pindorama – SP",
+      "role": "066 – Professor de Ensino Fundamental II – Matemática/Fundamentos da Matemática (PEF – II – M/FM)",
+      "exam": "Concurso Público 001/2026",
+      "number": 35,
+      "source": "https://consulpam.com.br/arquivos/20260713_175206_066-%20PROFESSOR%20DE%20ENSINO%20FUNDAMENTAL%20II%20-%20MATEM%C3%81TICA%20FUNDAMENTOS%20DA%20MATEM%C3%81TICA%20%28PEF-II-M-FM%29%20-%20PROVA%2001.pdf#page=10",
+      "keySource": "https://consulpam.com.br/arquivos/20260729_171620_GABARITO%20OFICIAL%20DE%20PINDORAMA-SP%2005.07.2026%20001.2026%20-%20CONCURSO%20PUBLICO.pdf#page=49",
+      "topic": "Projeção vertical",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Na interpretação da prova, o comprimento inclinado de cinquenta metros é a hipotenusa. A altura vertical é o cateto oposto ao ângulo com o solo.\n\nPela definição de seno, \\(\\sin30^\\circ=\\frac{h}{50}\\). O valor conhecido \\(\\sin30^\\circ=\\frac12\\) determina a fração vertical do comprimento.\n\nPortanto, \\(h=50\\cdot\\frac12=25\\) metros. A distância da escola à base não integra o triângulo usado nesse cálculo. Alternativa A.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-42",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 42,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=15",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Deslocamento vertical e amplitude do cosseno",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O gráfico passa por \\((0,5)\\) e \\((\\pi,-1)\\). Usamos essas abscissas porque \\(\\cos0=1\\) e \\(\\cos\\pi=-1\\).\n\nAs duas alturas fornecem \\(a+b=5\\) e \\(a-b=-1\\). Somando, \\(2a=4\\), portanto \\(a=2\\). Substituindo na primeira equação, \\(b=3\\).\n\nO resultado é coerente com o gráfico. A linha média é \\(y=2\\), a amplitude é \\(3\\) e o valor inicial é o máximo, o que confirma o sinal positivo de \\(b\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-25",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 25,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Amplitude e período da senoide",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O seno varia de \\(-1\\) a \\(1\\). Multiplicando por \\(a\\), a amplitude passa a \\(\\lvert a\\rvert\\), e somar \\(d\\) apenas desloca a linha média.\n\nNum gráfico não constante, uma repetição completa ocorre quando o argumento varia em módulo \\(2\\pi\\). Assim, \\(\\lvert b\\rvert T=2\\pi\\), o que dá \\(T=\\frac{2\\pi}{\\lvert b\\rvert}\\).\n\nPortanto, os controles de \\(a\\) e \\(b\\) exploram amplitude e período. Se algum deles for zero, a função se torna constante e deixa de ter período fundamental.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-68",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 68,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Cofunções de ângulos complementares",
+      "q": "Considerando os ângulos \\(\\alpha\\) e \\(\\beta\\), em graus, tais que \\(\\alpha+\\beta=90^\\circ\\), e \\(\\alpha\\) e \\(\\beta>0^\\circ\\), julgue os itens subseqüentes.\n\n\\(\\operatorname{sen}\\alpha=\\frac{1}{\\cos\\beta}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Como \\(\\alpha=90^\\circ-\\beta\\), o cateto oposto a \\(\\alpha\\) é o adjacente a \\(\\beta\\) em um triângulo retângulo. Portanto, \\(\\sin\\alpha=\\cos\\beta\\).\n\nSendo \\(\\beta\\) agudo, temos \\(0<\\cos\\beta<1\\), de modo que \\(\\frac1{\\cos\\beta}>1\\).\n\nUm seno real não ultrapassa um. Logo, o recíproco proposto não pode ser igual ao seno do ângulo complementar.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-69",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 69,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Domínio da tangente de um ângulo agudo",
+      "q": "Considerando os ângulos \\(\\alpha\\) e \\(\\beta\\), em graus, tais que \\(\\alpha+\\beta=90^\\circ\\), e \\(\\alpha\\) e \\(\\beta>0^\\circ\\), julgue os itens subseqüentes.\n\nNas condições apresentadas, \\(\\operatorname{tg}\\alpha\\) sempre existe.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Os dois ângulos são positivos e a soma vale \\(90^\\circ\\). Assim, \\(0^\\circ<\\alpha<90^\\circ\\).\n\nA tangente pode ser escrita como \\(\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}\\). O denominador é estritamente positivo em todo esse intervalo.\n\nA divisão é válida para qualquer ângulo permitido. O caso problemático de \\(90^\\circ\\) foi excluído pela positividade de \\(\\beta\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "12": [
+    {
+      "id": "cespe-ar-2008-118",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 118,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=12",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Arestas e vértices de um poliedro regular",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A planificação apresenta oito faces triangulares. Cada face tem três lados, porém cada aresta pertence a duas faces quando o sólido é montado.\n\nTemos \\(2A=8\\cdot3\\), portanto \\(A=12\\). Para o poliedro convexo, a relação de Euler fornece \\(V-A+F=2\\).\n\nAssim, \\(V=2+12-8=6\\). Trata-se de um octaedro, com doze arestas e seis vértices, e as contagens propostas são incompatíveis.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-ar-2008-97",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 97,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Área externa de cilindros sobrepostos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "As duas tampas externas são iguais nas duas latas e se cancelam na diferença. A área lateral da primeira é \\(2\\pi\\cdot3\\cdot8=48\\pi\\).\n\nNa segunda, as superfícies laterais somam \\(2(2\\pi\\cdot3\\cdot3)+2\\pi\\cdot2\\cdot2=44\\pi\\). Falta incluir as duas coroas circulares expostas nas junções, de área conjunta \\(2\\pi(3^2-2^2)=10\\pi\\).\n\nA diferença é \\((44+10-48)\\pi=6\\pi\\,\\mathrm{cm}^2\\). Contar discos inteiros nas junções incluiria regiões escondidas.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-85",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 85,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Área de superfície com cavidade cônica",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A superfície original tem \\(6\\,\\mathrm m^2\\). Ao escavar o cone, removemos o disco de raio \\(\\frac12\\), cuja área é \\(\\frac{\\pi}{4}\\), e acrescentamos a área lateral interna do cone.\n\nPelo teorema de Pitágoras, a geratriz é \\(g=\\sqrt{1^2+\\left(\\frac12\\right)^2}=\\frac{\\sqrt5}{2}\\). A área lateral vale \\(\\pi rg=\\frac{\\pi\\sqrt5}{4}\\).\n\nA área final é \\(\\left(6-\\frac{\\pi}{4}+\\frac{\\pi\\sqrt5}{4}\\right)\\,\\mathrm m^2\\), equivalente à expressão do item.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-cs-2003-77",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 77,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Distância entre lados paralelos de um losango",
+      "q": "Julgue os itens de 75 a 77.\n\nSe um losango tem diagonais que medem 9 e 12, a distância entre dois de seus lados paralelos será inferior a 7.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "As diagonais do losango se cruzam perpendicularmente em seus pontos médios. As semidiagonais medem \\(4{,}5\\) e \\(6\\), então o lado é \\(s=\\sqrt{4{,}5^2+6^2}=7{,}5\\).\n\nA área calculada pelas diagonais é \\(A=\\frac{9\\cdot12}{2}=54\\). Usando um lado como base, a distância entre os lados paralelos é a altura \\(h\\).\n\nDa igualdade \\(A=sh\\), segue \\(h=\\frac{54}{7{,}5}=7{,}2\\), valor superior ao limite apresentado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-70",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 70,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Relação entre tangentes complementares",
+      "q": "Considerando os ângulos \\(\\alpha\\) e \\(\\beta\\), em graus, tais que \\(\\alpha+\\beta=90^\\circ\\), e \\(\\alpha\\) e \\(\\beta>0^\\circ\\), julgue os itens subseqüentes.\n\n\\(\\operatorname{tg}\\alpha=\\frac{1}{\\operatorname{tg}\\beta}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Pela complementaridade, \\(\\sin\\alpha=\\cos\\beta\\) e \\(\\cos\\alpha=\\sin\\beta\\). Os senos e cossenos dos dois ângulos são positivos.\n\nDividindo as igualdades, \\(\\tan\\alpha=\\frac{\\cos\\beta}{\\sin\\beta}=\\frac1{\\tan\\beta}\\).\n\nGeometricamente, os dois catetos trocam de papel ao mudarmos o ângulo de referência. Por isso as razões são recíprocas.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "13": [
+    {
+      "id": "consulpam-it-2025-01-42",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 42,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=11",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Soma infinita de uma PG",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A divisão de um termo pelo anterior revela a razão \\(q=\\frac49\\div\\frac23=\\frac23\\). A mesma razão produz todos os termos seguintes.\n\nComo \\(\\lvert q\\rvert<1\\), a soma converge. Multiplicar a soma \\(S\\) por \\(q\\) reproduz a série sem o primeiro termo, logo \\(S-qS=\\frac23\\).\n\nDaí \\(S=\\frac{\\frac23}{1-\\frac23}=\\frac{\\frac23}{\\frac13}=2\\). A condição de convergência é indispensável para usar essa identidade na soma infinita. Alternativa B.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-it-2025-01-51",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 51,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=12",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Três termos de uma PA",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Escreva os termos como \\(a-r\\), \\(a\\) e \\(a+r\\). As parcelas com \\(r\\) se cancelam na soma, portanto \\(3a=36\\) e \\(a=12\\).\n\nPelo produto dado, \\(12(12-r)(12+r)=1536\\). Divida por doze e use a diferença de quadrados para obter \\(144-r^2=128\\).\n\nAssim, \\(r^2=16\\). A razão precisa ser positiva, logo \\(r=4\\). Confira com os termos \\(8,12,16\\), cuja soma e cujo produto satisfazem o enunciado. Alternativa D.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mg-2023-47",
+      "board": "FGV",
+      "year": 2023,
+      "city": "Minas Gerais",
+      "role": "Professor de Educação Básica (PEB) – Matemática",
+      "exam": "SEPLAG / SEE-MG • 22/10/2023 • Tipo 2, rosa",
+      "number": 47,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111-professor-de-educacao-basica-peb-matematicacns111-tipo-2.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf#page=14",
+      "topic": "Primeiro termo de PA acima de um limite",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "A razão é \\(17-10=7\\). Após \\(k\\) avanços desde o primeiro termo, chegamos a \\(10+7k\\).\n\nQueremos \\(10+7k>2023\\), ou \\(7k>2013\\). Como \\(7\\cdot287=2009\\) e \\(7\\cdot288=2016\\), o primeiro avanço que satisfaz a desigualdade é o de número \\(288\\).\n\nO termo anterior vale \\(2019\\). O procurado é o de índice \\(289\\), com valor \\(10+2016=2026\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-34",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 34,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=13",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Razão de PA por critérios de divisibilidade",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Comece pelo maior múltiplo de \\(3\\) abaixo de \\(400\\). O número \\(399\\) repete o algarismo \\(9\\). O múltiplo seguinte na ordem decrescente é \\(396\\), cujos algarismos são distintos. Assim, \\(a_{10}=396\\).\n\nO primeiro par acima de \\(400\\) é \\(402\\). Como os termos são consecutivos, \\(r=a_{11}-a_{10}=402-396=6\\), de modo que a progressão é crescente.\n\nDo décimo ao décimo quinto termo há cinco avanços. Portanto, \\(a_{15}=396+5\\cdot6=426\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-39",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 39,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=11",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "PA com posição inicial não nula",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "A primeira fileira já está a \\(1\\) metro da borda. Cada nova fileira acrescenta \\(1{,}5\\) metro à posição da anterior.\n\nA trigésima fileira está a \\(30-1=29\\) intervalos da primeira. A posição é \\(a_{30}=a_1+29r\\).\n\nSubstituindo, \\(a_{30}=1+29\\cdot1{,}5=44{,}5\\,\\mathrm m\\). Usar trinta intervalos levaria à fileira seguinte.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    }
+  ],
+  "14": [
+    {
+      "id": "consulpam-it-2025-01-54",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 54,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=12",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Determinante por dependência linear",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Para cada coluna, mantenha \\(j\\) fixo e faça \\(i\\) variar de um a três. A entrada \\(j^2-i\\) diminui uma unidade quando se desce uma linha.\n\nPortanto, \\(L_2-L_1=(-1,-1,-1)\\) e \\(L_3-L_2=(-1,-1,-1)\\). Igualando as diferenças, resulta \\(L_1-2L_2+L_3=0\\).\n\nEssa relação não trivial mostra que as linhas são linearmente dependentes. O determinante de uma matriz quadrada nessas condições vale zero, dispensando a expansão por cofatores. Alternativa D.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mg-2023-48",
+      "board": "FGV",
+      "year": 2023,
+      "city": "Minas Gerais",
+      "role": "Professor de Educação Básica (PEB) – Matemática",
+      "exam": "SEPLAG / SEE-MG • 22/10/2023 • Tipo 2, rosa",
+      "number": 48,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111-professor-de-educacao-basica-peb-matematicacns111-tipo-2.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf#page=14",
+      "topic": "Distributividade do produto matricial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "A multiplicação de matrizes distribui-se sobre a soma. Mantendo \\(C\\) à direita em cada parcela, obtemos \\((A+B)C=AC+BC\\).\n\nComo a adição de matrizes é comutativa, \\(AC+BC=BC+AC\\). Essa troca de parcelas é válida mesmo quando a troca da ordem dos fatores de um produto falha.\n\nPara verificar por que um produto nulo não basta para anular um fator, tome \\(N=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\). Temos \\(N\\ne O\\), mas \\(N^2=O\\). Isso descarta simultaneamente as duas afirmações sobre produtos nulos.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-43",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 43,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=16",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Forma matricial de um sistema linear",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Fixe a ordem \\(x,y,z,w\\) para as quatro incógnitas e escreva-as em um vetor coluna. Os coeficientes de cada equação ocupam uma linha da matriz \\(A\\).\n\nA primeira linha é \\((2,1,-3,1)\\) e a segunda é \\((4,6,0,-5)\\). O zero na terceira coluna reserva a posição de \\(z\\), ausente na segunda equação.\n\nAssim, \\(A=\\begin{pmatrix}2&1&-3&1\\\\4&6&0&-5\\end{pmatrix}\\) multiplica um vetor de tamanho \\(4\\times1\\). O resultado é a coluna \\(\\begin{pmatrix}-7\\\\-5\\end{pmatrix}\\), de tamanho \\(2\\times1\\). A opção correta respeita a ordem e as dimensões.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-ar-2008-106",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 106,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=11",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Produto de matriz por vetor de quantidades",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na tabela, a linha de índice \\(4\\) contém valores unitários e as colunas representam os anos em ordem crescente. Escrevendo as quantidades na mesma ordem, obtemos uma coluna com entradas \\(0,2,1,3\\).\n\nO elemento de posição \\((4,1)\\) do produto é a soma dos valores dessa linha ponderados pelas respectivas quantidades. Em reais, \\(0\\cdot0+66{,}18\\cdot2+73{,}38\\cdot1+98{,}40\\cdot3=500{,}94\\).\n\nCada grupo de veículos foi contado exatamente uma vez. Portanto, esse elemento representa a despesa total.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-45",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 45,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=12",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "Determinante de uma matriz triangular",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Em uma matriz triangular superior, todas as entradas abaixo da diagonal são nulas. Na expansão pela primeira coluna, sobra apenas a primeira entrada diagonal multiplicada pelo determinante de outra matriz triangular.\n\nRepetindo o argumento, o determinante é o produto dos elementos diagonais. Aqui \\(a_{ii}=i\\), com \\(i\\) variando de \\(1\\) a \\(25\\).\n\nLogo, \\(\\det A=\\prod_{i=1}^{25}i=1\\cdot2\\cdots25=25!\\). As entradas acima da diagonal não alteram esse resultado.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-65",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 65,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Sinal do determinante na matriz inversa",
+      "q": "Na compra de duas maçãs e três mangas, uma pessoa pagou R$ 3,60. Outra pessoa comprou três maçãs e duas mangas e pagou R$ 3,40. Sabendo-se que o preço unitário de cada fruta foi o mesmo em cada compra, o problema de se determinar o valor unitário de cada fruta pode ser expresso por meio de um sistema composto de duas equações lineares e duas incógnitas, que também pode ser escrito na forma matricial: \\(AX=B\\), em que \\(A=\\begin{pmatrix}2&3\\\\3&2\\end{pmatrix}\\) é a matriz dos coeficientes do sistema linear, \\(X=\\begin{pmatrix}x\\\\y\\end{pmatrix}\\) é a matriz das incógnitas e \\(B=\\begin{pmatrix}3{,}60\\\\3{,}40\\end{pmatrix}\\) é a matriz dos termos independentes. Com relação a essas informações, julgue os itens seguintes.\n\nNo caso, a inversa da matriz \\(A\\) é a matriz \\(\\begin{pmatrix}\\frac25&-\\frac35\\\\-\\frac35&\\frac25\\end{pmatrix}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A matriz tem determinante \\(2\\cdot2-3\\cdot3=-5\\), o que garante a existência da inversa.\n\nPara uma matriz de ordem dois, troque os elementos da diagonal principal e inverta o sinal dos demais. Divida essa matriz pelo determinante. Resulta \\(A^{-1}=-\\frac15\\begin{pmatrix}2&-3\\\\-3&2\\end{pmatrix}\\).\n\nA matriz apresentada tem o sinal oposto ao correto. Seu produto por \\(A\\) é \\(-I\\), em vez de \\(I\\).\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "15": [
+    {
+      "id": "consulpam-it-2025-01-55",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 55,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=12",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Equação matricial com parâmetro",
+      "instruction": "A questão continua na página 13 do caderno.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "O produto linha por coluna fornece as equações \\(3x-2y=1\\) e \\(4x+3y=p\\). Multiplique a primeira por três e a segunda por dois para eliminar \\(y\\) pela soma.\n\nResulta \\(17x=3+2p\\). Para \\(x\\) ser inteiro, o lado direito deve ser múltiplo de \\(17\\). As alternativas produzem \\(89,87,85,83,81\\), respectivamente.\n\nSó \\(85=17\\cdot5\\) atende à condição, dando \\(p=41\\) e \\(x=5\\). Substituindo na primeira equação, \\(15-2y=1\\) leva a \\(y=7\\). Ambos são inteiros e \\(4\\cdot5+3\\cdot7=41\\). Alternativa C.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mg-2023-49",
+      "board": "FGV",
+      "year": 2023,
+      "city": "Minas Gerais",
+      "role": "Professor de Educação Básica (PEB) – Matemática",
+      "exam": "SEPLAG / SEE-MG • 22/10/2023 • Tipo 2, rosa",
+      "number": 49,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111-professor-de-educacao-basica-peb-matematicacns111-tipo-2.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf#page=14",
+      "topic": "Sistema linear com idades em dois momentos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Denote as idades atuais por \\(p\\) e \\(f\\). No passado, \\(p-5=3(f-5)\\), isto é, \\(p=3f-10\\). No futuro, \\(p+8=2(f+8)\\), portanto \\(p=2f+8\\).\n\nIgualando as expressões, \\(3f-10=2f+8\\), de onde \\(f=18\\) e \\(p=44\\).\n\nA verificação dá \\(39=3\\cdot13\\) no passado e \\(52=2\\cdot26\\) no futuro. Hoje, as idades somam \\(44+18=62\\) anos.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-ar-2008-116",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 116,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=12",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Sistema linear em uma partilha histórica",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "As duas menores porções somam \\(a+(a+r)=2a+r\\). As outras três somam \\((a+2r)+(a+3r)+(a+4r)=3a+9r\\).\n\nA razão entre esses grupos produz \\(7(2a+r)=3a+9r\\). Já o total de pães exige \\(5a+10r=100\\), equivalente a \\(a+2r=20\\).\n\nEssas são as duas equações propostas. Para conferir, a primeira dá \\(11a=2r\\), e a segunda fornece \\(a=\\frac53\\) e \\(r=\\frac{55}{6}\\). As duas menores parcelas somam \\(12{,}5\\) e as demais, \\(87{,}5\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-47",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 47,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=12",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "Resolução por eliminação e produto das incógnitas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "A primeira relação entre as quantidades dá \\(2a=3+b\\), ou \\(2a-b=3\\). A outra é \\(a+b=69\\).\n\nSomando as equações, cancelamos \\(b\\) e obtemos \\(3a=72\\), portanto \\(a=24\\). Substituindo na segunda, \\(b=69-24=45\\).\n\nA primeira relação confere, pois \\(2\\cdot24=3+45\\). O produto pedido é \\(24\\cdot45=1\\,080\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-cs-2003-76",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 76,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Condição de uso da regra de Cramer",
+      "q": "Julgue os itens de 75 a 77.\n\nTodo sistema linear com \\(m\\) equações e \\(n\\) incógnitas pode ser resolvido pela regra de Cramer, desde que \\(m=n\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A igualdade entre o número de equações e o de incógnitas garante uma matriz quadrada. A regra de Cramer também exige determinante não nulo, pois ele aparece no denominador das soluções.\n\nConsidere \\(x+y=1\\) e \\(2x+2y=2\\). A segunda equação é o dobro da primeira e o determinante é \\(1\\cdot2-1\\cdot2=0\\).\n\nHá infinitas soluções \\((t,1-t)\\). Mesmo com duas equações e duas incógnitas, a regra de Cramer não fornece uma solução única.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-64",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 64,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Eliminação em sistema de compras",
+      "q": "Na compra de duas maçãs e três mangas, uma pessoa pagou R$ 3,60. Outra pessoa comprou três maçãs e duas mangas e pagou R$ 3,40. Sabendo-se que o preço unitário de cada fruta foi o mesmo em cada compra, o problema de se determinar o valor unitário de cada fruta pode ser expresso por meio de um sistema composto de duas equações lineares e duas incógnitas, que também pode ser escrito na forma matricial: \\(AX=B\\), em que \\(A=\\begin{pmatrix}2&3\\\\3&2\\end{pmatrix}\\) é a matriz dos coeficientes do sistema linear, \\(X=\\begin{pmatrix}x\\\\y\\end{pmatrix}\\) é a matriz das incógnitas e \\(B=\\begin{pmatrix}3{,}60\\\\3{,}40\\end{pmatrix}\\) é a matriz dos termos independentes. Com relação a essas informações, julgue os itens seguintes.\n\nO preço de 4 mangas foi igual a R$ 2,40.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Sejam \\(x\\) e \\(y\\) os preços da maçã e da manga. Somando as equações, \\(5x+5y=7\\), portanto \\(x+y=1{,}40\\).\n\nSubtraindo a segunda equação da primeira, \\(y-x=0{,}20\\). Somando essa relação à anterior, obtemos \\(2y=1{,}60\\), ou \\(y=0{,}80\\).\n\nQuatro mangas custam R$ 3,20. A quantia indicada no item pagaria quatro maçãs, cujo preço unitário é R$ 0,60.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-67",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 67,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Tradução de compras para equações lineares",
+      "q": "Na compra de duas maçãs e três mangas, uma pessoa pagou R$ 3,60. Outra pessoa comprou três maçãs e duas mangas e pagou R$ 3,40. Sabendo-se que o preço unitário de cada fruta foi o mesmo em cada compra, o problema de se determinar o valor unitário de cada fruta pode ser expresso por meio de um sistema composto de duas equações lineares e duas incógnitas, que também pode ser escrito na forma matricial: \\(AX=B\\), em que \\(A=\\begin{pmatrix}2&3\\\\3&2\\end{pmatrix}\\) é a matriz dos coeficientes do sistema linear, \\(X=\\begin{pmatrix}x\\\\y\\end{pmatrix}\\) é a matriz das incógnitas e \\(B=\\begin{pmatrix}3{,}60\\\\3{,}40\\end{pmatrix}\\) é a matriz dos termos independentes. Com relação a essas informações, julgue os itens seguintes.\n\nO problema de se determinar o preço unitário de cada fruta se resumiu em resolver o seguinte sistema de equações lineares: \\(\\begin{cases}3x+2y=3{,}4\\\\2x+3y=3{,}6\\end{cases}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Defina \\(x\\) como o preço de uma maçã e \\(y\\) como o preço de uma manga. A primeira compra fornece \\(2x+3y=3{,}60\\), e a segunda fornece \\(3x+2y=3{,}40\\).\n\nO sistema do item apenas apresenta a segunda compra antes da primeira. Trocar a ordem das equações preserva o conjunto solução.\n\nComo verificação, \\(x=0{,}60\\) e \\(y=0{,}80\\) reproduzem ambos os totais.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "16": [
+    {
+      "id": "consulpam-it-2025-01-43",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 43,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=11",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Contagem por casos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Separe os números pelo algarismo dos milhares. Se for \\(1\\), \\(2\\), \\(3\\) ou \\(4\\), o limite já estará satisfeito. Restam seis, cinco e quatro escolhas sucessivas, gerando \\(4\\cdot6\\cdot5\\cdot4=480\\) números.\n\nCom \\(5\\) nos milhares, as centenas precisam ser menores que \\(7\\) e diferentes de \\(5\\). Sobram \\(1,2,3,4,6\\). Há ainda cinco escolhas para a dezena e quatro para a unidade, ou \\(5\\cdot5\\cdot4=100\\) possibilidades.\n\nMilhares iguais a \\(6\\) ou \\(7\\) excedem o limite. Como os casos válidos não se sobrepõem, somamos \\(480+100=580\\). Alternativa C.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mg-2023-35",
+      "board": "FGV",
+      "year": 2023,
+      "city": "Minas Gerais",
+      "role": "Professor de Educação Básica (PEB) – Matemática",
+      "exam": "SEPLAG / SEE-MG • 22/10/2023 • Tipo 2, rosa",
+      "number": 35,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111-professor-de-educacao-basica-peb-matematicacns111-tipo-2.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf#page=14",
+      "topic": "Permutações com restrição de vizinhança",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Há cinco consoantes e duas vogais, todas distintas. Primeiro, ordene as consoantes de \\(5!=120\\) maneiras.\n\nFicam seis espaços para inserir as vogais, contando as duas extremidades. Para mantê-las separadas, a primeira vogal pode ir a qualquer um dos seis espaços e a outra deve ocupar um dos cinco restantes.\n\nAssim, há \\(120\\cdot6\\cdot5=3\\,600\\) ordens. Como já distinguimos as vogais, outro fator \\(2!\\) contaria cada ordem duas vezes.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-36",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 36,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=14",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Princípios aditivo e multiplicativo em problemas de contagem",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Multiplicamos as escolhas sucessivas de um mesmo caso e somamos os totais de casos disjuntos. Em I e IV há uma escolha direta de subconjunto, respectivamente \\(\\binom{10}{3}\\) e \\(\\binom{10}{6}\\).\n\nEm II, é necessário tomar dois vértices em uma reta e um na outra. As possibilidades somam \\(\\binom82\\cdot6+8\\cdot\\binom62\\). Em III, a soma é par com três pares ou com dois ímpares e um par. São \\(\\binom{49}{3}+\\binom{50}{2}\\cdot49\\) escolhas.\n\nEm V, separe números com duas ou três posições e, dentro de cada caso, distinga a unidade zero das outras unidades pares. Cada ramo usa o produto das escolhas disponíveis. Assim, II, III e V combinam os dois princípios.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-43",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 43,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=12",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "Distribuição em grupos identificados",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Escolha seis dos quatorze alunos para a primeira sala. Há \\(\\binom{14}{6}=3\\,003\\) subconjuntos possíveis, pois a ordem interna é irrelevante.\n\nRestam oito alunos. Escolher seis deles para a segunda sala fornece \\(\\binom86=28\\) possibilidades. Os dois restantes vão automaticamente para a terceira sala.\n\nPelo princípio multiplicativo, o total é \\(3\\,003\\cdot28=84\\,084\\). As salas são identificadas, então trocar os grupos de seis gera outra distribuição.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-cs-2003-71",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 71,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Escolha de comissão sem cargos",
+      "q": "Uma classe com 30 alunos deve escolher uma delegação com 3 alunos que a representará no conselho da escola. Sabendo que exatamente 13 alunos dessa classe são homens, julgue os itens de 71 a 74.\n\nEssa delegação pode ser escolhida de \\(5\\times29\\times28\\) maneiras distintas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Cada delegação é determinada pelo conjunto de três pessoas. Em uma escolha ordenada haveria \\(30\\cdot29\\cdot28\\) sequências, mas cada grupo apareceria \\(3!=6\\) vezes.\n\nDividindo pela quantidade de ordens internas, \\(\\binom{30}{3}=\\frac{30\\cdot29\\cdot28}{6}=5\\cdot29\\cdot28\\).\n\nA expressão do item equivale, portanto, ao total de \\(4\\,060\\) delegações.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-cs-2003-73",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 73,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Pelo menos uma pessoa de um grupo",
+      "q": "Uma classe com 30 alunos deve escolher uma delegação com 3 alunos que a representará no conselho da escola. Sabendo que exatamente 13 alunos dessa classe são homens, julgue os itens de 71 a 74.\n\nUma delegação com pelo menos uma mulher pode ser escolhida de \\(8\\times17\\times27\\) maneiras distintas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Para obter comissões com pelo menos uma mulher, exclua do universo de comissões apenas aquelas formadas pelos treze homens da turma.\n\nO total admissível é \\(\\binom{30}{3}-\\binom{13}{3}=4\\,060-\\frac{13\\cdot12\\cdot11}{6}=4\\,060-286=3\\,774\\).\n\nA expressão sugerida resulta em \\(8\\cdot17\\cdot27=3\\,672\\). Como as contagens diferem, o item está errado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-cs-2003-74",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 74,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Combinações com composição fixa",
+      "q": "Uma classe com 30 alunos deve escolher uma delegação com 3 alunos que a representará no conselho da escola. Sabendo que exatamente 13 alunos dessa classe são homens, julgue os itens de 71 a 74.\n\nUma delegação com exatamente um homem pode ser escolhida de \\(8\\times13\\times17\\) maneiras distintas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Se a delegação de três pessoas inclui exatamente um homem, as outras duas pessoas devem ser escolhidas entre as \\(17\\) mulheres.\n\nPara o homem, há \\(13\\) possibilidades. Para a dupla de mulheres, há \\(\\binom{17}{2}=\\frac{17\\cdot16}{2}=17\\cdot8\\) escolhas sem ordem.\n\nPelo princípio multiplicativo, o total é \\(13\\cdot17\\cdot8=1\\,768\\). Coincide com a expressão indicada.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "17": [
+    {
+      "id": "consulpam-it-2025-01-52",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 52,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=12",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Coeficiente binomial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Para formar o termo com \\(x^3\\), escolha \\(-3x\\) em exatamente três dos cinco fatores. Os dois restantes fornecem o fator constante \\(2\\).\n\nHá \\(\\binom53=\\frac{5\\cdot4}{2}=10\\) formas de escolher as posições. Cada uma contribui com \\(2^2(-3)^3x^3\\).\n\nO coeficiente é \\(10\\cdot4\\cdot(-27)=-1080\\). O sinal permanece negativo porque o expoente de \\(-3\\) é ímpar. Alternativa D.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-it-2025-01-53",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 53,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=12",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Potências de um complexo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Use \\(i^2=-1\\) e \\(i^4=1\\). O denominador \\(i^{16}\\) vale um. No numerador, o quadrado \\(\\left(1+i\\right)^2=1+2i+i^2=2i\\) simplifica ambas as potências.\n\nO primeiro termo vira \\(\\left(2i\\right)^{10}=2^{10}i^{10}=-2^{10}\\), porque \\(10\\) deixa resto dois na divisão por quatro.\n\nO segundo é \\(\\left(2i\\right)^{15}=2^{15}i^3=-2^{15}i\\). Subtraindo esse valor, obtemos \\(z=-2^{10}+2^{15}i\\). A subtração muda o sinal da parte imaginária. Alternativa A.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-46",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 46,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=12",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "Módulo de um número complexo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "No plano complexo, o ponto associado a \\(2+5i\\) tem coordenadas \\((2,5)\\). O módulo é a distância desse ponto à origem.\n\nOs deslocamentos horizontal e vertical são os catetos de um triângulo retângulo. Pelo teorema de Pitágoras, \\(\\lvert z_0\\rvert^2=2^2+5^2=4+25=29\\).\n\nComo a distância é não negativa, \\(\\lvert z_0\\rvert=\\sqrt{29}\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-cs-2003-58",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 58,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Divisão de complexos por conjugação",
+      "q": "Com respeito a conjuntos e sistemas numéricos, julgue os itens de 51 a 58.\n\nSabendo que \\(i=\\sqrt{-1}\\), da equação \\(\\frac{10-i}{a+bi}=10+i\\), em que \\(a+bi\\ne0\\), deduz-se que \\(a+b=\\frac{79}{101}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Isole o denominador desconhecido. Como \\(10+i\\ne0\\), temos \\(a+bi=\\frac{10-i}{10+i}\\).\n\nMultiplique numerador e denominador pelo conjugado \\(10-i\\). No denominador, \\(10^2-i^2=101\\). No numerador, \\((10-i)^2=100-20i+i^2=99-20i\\).\n\nComparando as partes real e imaginária, \\(a=\\frac{99}{101}\\) e \\(b=-\\frac{20}{101}\\). Assim, \\(a+b=\\frac{79}{101}\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "18": [
+    {
+      "id": "cespe-ar-2008-117",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 117,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=12",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Extremos de uma PA de cinco termos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A nova hipótese mantém a soma de \\(100\\) e fixa a razão em \\(3\\). Em uma PA de cinco termos, os pares simétricos têm média igual ao termo central.\n\nO termo central é \\(100\\div5=20\\). Do terceiro para o quinto termo há dois passos, então o maior é \\(20+2\\cdot3=26\\).\n\nA sequência \\(14,17,20,23,26\\) soma \\(100\\) e confirma que o máximo proposto está incorreto.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-ar-2008-107",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Aracaju (SE)",
+      "role": "Professor de 5ª a 8ª série (6º ao 9º ano) – Matemática",
+      "exam": "SEMAD • 27/01/2008 • Cargo 7, caderno G",
+      "number": 107,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/SEMADPROF_007_7_PROVA.pdf#page=11",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2007/PREFARACAJU_PROFESSOR2007/arquivos/GAB_DEFINITIVO_SEMADPROF_007_7.pdf#page=1",
+      "topic": "Dependência linear e inversibilidade",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Observe apenas as linhas de índices \\(1\\) e \\(3\\). Ambas têm as três primeiras entradas nulas e a última positiva.\n\nAssim, multiplicar a primeira linha por \\(\\frac{92{,}79}{911{,}58}\\) produz a terceira. Essa proporcionalidade mostra que as linhas são linearmente dependentes.\n\nUma matriz quadrada com linhas dependentes tem determinante nulo. Portanto, a inversa não existe.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-cs-2003-72",
+      "board": "CESPE",
+      "year": 2003,
+      "city": "Distrito Federal",
+      "role": "Professor Nível 3 – Matemática",
+      "exam": "UnB / CESPE • SEGA / SEED-DF • 12/01/2003",
+      "number": 72,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/arquivos/PROF_NIV3_MATEMAT.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/sga_sedf/Arquivos/SEED-DF_GAB_DEFINITIVO.PDF#page=7",
+      "topic": "Contagem de comissões pelo complemento",
+      "q": "Uma classe com 30 alunos deve escolher uma delegação com 3 alunos que a representará no conselho da escola. Sabendo que exatamente 13 alunos dessa classe são homens, julgue os itens de 71 a 74.\n\nUma delegação com, no máximo, duas mulheres pode ser escolhida de \\(29\\times28\\times5-5\\times8\\times17\\) maneiras distintas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A turma inclui \\(30-13=17\\) mulheres. Entre os grupos de três integrantes, o único caso que viola o limite de duas mulheres é o de três mulheres.\n\nHá \\(\\binom{30}{3}=4\\,060\\) grupos ao todo e \\(\\binom{17}{3}=\\frac{17\\cdot16\\cdot15}{6}=680\\) formados apenas por mulheres.\n\nA diferença é \\(3\\,380\\). Como \\(4\\,060=29\\cdot28\\cdot5\\) e \\(680=5\\cdot8\\cdot17\\), a expressão está correta.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-66",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 66,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Equação matricial e ordem dos fatores",
+      "q": "Na compra de duas maçãs e três mangas, uma pessoa pagou R$ 3,60. Outra pessoa comprou três maçãs e duas mangas e pagou R$ 3,40. Sabendo-se que o preço unitário de cada fruta foi o mesmo em cada compra, o problema de se determinar o valor unitário de cada fruta pode ser expresso por meio de um sistema composto de duas equações lineares e duas incógnitas, que também pode ser escrito na forma matricial: \\(AX=B\\), em que \\(A=\\begin{pmatrix}2&3\\\\3&2\\end{pmatrix}\\) é a matriz dos coeficientes do sistema linear, \\(X=\\begin{pmatrix}x\\\\y\\end{pmatrix}\\) é a matriz das incógnitas e \\(B=\\begin{pmatrix}3{,}60\\\\3{,}40\\end{pmatrix}\\) é a matriz dos termos independentes. Com relação a essas informações, julgue os itens seguintes.\n\nPara obter o preço unitário de cada fruta, é suficiente multiplicar a inversa da matriz \\(A\\) à esquerda da matriz \\(B\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O determinante \\(2\\cdot2-3\\cdot3=-5\\) é diferente de zero. Podemos, portanto, multiplicar os dois lados de \\(AX=B\\) por \\(A^{-1}\\) à esquerda.\n\nPela associatividade, \\(A^{-1}(AX)=(A^{-1}A)X=IX=X\\). Assim, \\(X=A^{-1}B\\).\n\nA ordem é essencial. Uma matriz \\(2\\times2\\) multiplica uma coluna \\(2\\times1\\) pela esquerda. O produto na ordem contrária nem está definido.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    }
+  ],
+  "19": [
+    {
+      "id": "fgv-mt-2025-29",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 29,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Efeito de um valor extremo na tendência central",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Organize os tempos. A sequência crescente é \\(29,30,31,35,35,37,52\\). A média é \\(\\frac{249}{7}\\approx35{,}57\\), a mediana é o quarto valor e a moda é o tempo mais frequente, ambos iguais a \\(35\\).\n\nAo retirar \\(52\\), a média cai para \\(\\frac{197}{6}\\approx32{,}83\\), a mediana se torna \\(\\frac{31+35}{2}=33\\) e a moda continua em \\(35\\).\n\nA média sofreu a maior alteração. A habilidade central é interpretar como um dado extremo afeta as três medidas. Uma descrição restrita a operações aritméticas ou à construção de gráficos omite essa comparação.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    }
+  ],
+  "20": [
+    {
+      "id": "consulpam-it-2025-01-56",
+      "board": "Instituto Consulpam",
+      "year": 2025,
+      "city": "Itapoá – SC",
+      "role": "008 – Professor Disciplina de Matemática",
+      "exam": "Concurso Público 042/2025",
+      "number": 56,
+      "source": "https://www.consulpam.com.br/arquivos/20251021_100219_008-%20PROFESSOR%20DISCIPLINA%20MATEM%C3%81TICA%20-%20PROVA%2001.pdf#page=13",
+      "keySource": "https://www.consulpam.com.br/arquivos/20251029_181457_ITAPO%C3%81-SC.pdf#page=15",
+      "topic": "Mediana de dados agrupados por turno",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Cada coluna representa uma observação. Para reunir os turnos, mantenha os dois registros de cada dia, formando uma lista de quatorze valores. Somar os turnos mudaria a unidade observada.\n\nEm ordem crescente, a primeira metade é \\(29,34,40,45,58,61,62\\). A segunda metade é \\(76,81,88,90,103,136,153\\).\n\nComo há um número par de registros, use a média entre o sétimo e o oitavo. Obtemos \\(\\operatorname{Md}=\\frac{62+76}2=69\\) clientes. Alternativa C.",
+      "origin": "drive",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-47",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 47,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=16",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Interpretação da inclinação de uma reta de regressão",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "O eixo explicativo registra árvores em centenas. Passar de \\(A\\) para \\(A+1\\) representa acrescentar cem árvores.\n\nA mudança prevista pela reta ajustada é \\(T(A+1)-T(A)=-0{,}4\\). O termo constante se cancela e o sinal negativo indica uma queda.\n\nA previsão média diminui \\(0{,}4\\,^\\circ\\mathrm C\\) por centena adicional. A associação observada, por si só, não demonstra uma relação causal.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "iv-game-2026-42",
+      "board": "Instituto Verbena/UFG",
+      "year": 2026,
+      "city": "Gameleira de Goiás (GO)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura de Gameleira de Goiás • 01/02/2026",
+      "number": 42,
+      "source": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/provas/professor%20de%20matematica.pdf#page=11",
+      "keySource": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-gameleira/sistema/provas_gabaritos/gabarito_final/professor%20de%20matematica.pdf#page=1",
+      "topic": "Mediana de uma série em tabela",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Ordenando as oito durações da tabela, obtemos \\(47,49,50,50,51,51,52,56\\). As repetições precisam ser mantidas, pois cada aula é uma observação.\n\nCom número par de observações, a mediana é a média entre as posições \\(\\frac82=4\\) e \\(5\\).\n\nOs valores centrais são \\(50\\) e \\(51\\), então a mediana é \\(\\frac{50+51}{2}=50{,}5\\) minutos.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-mt-2025-20",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Mato Grosso",
+      "role": "Professor de Educação Básica – Matemática",
+      "exam": "SEDUC-MT • 22/06/2025 • Tipo 1, branca",
+      "number": 20,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-matematicapeb011-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-seduc-mt.pdf#page=6",
+      "topic": "Leitura de escalas e identificação de variáveis",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "O diagnóstico parte dos erros observados. Antes de ler um valor num gráfico, é necessário identificar o que cada eixo representa e qual a unidade usada.\n\nEm seguida, verifica-se a escala. Se duas marcas numeradas distam \\(20\\) unidades e há quatro intervalos iguais entre elas, cada intervalo representa \\(5\\) unidades. Uma leitura que ignore esse passo pode trocar a quantidade real pela altura em quadrículas.\n\nA dificuldade observada é de interpretação dos dados. Ela não demonstra, por si só, falta de habilidade em produzir gráficos ou desconhecimento do tema da pesquisa.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-59",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 59,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Comparação de barras após reajuste",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Pela escala do gráfico, o pagamento sem encargos é R$ 5.000,00 e o serviço de manutenção custa R$ 6.800,00.\n\nOs encargos acrescentam \\(0{,}35\\cdot5\\,000=1\\,750\\) reais. A despesa corrigida passa a \\(5\\,000+1\\,750=6\\,750\\) reais.\n\nO valor permanece R$ 50,00 abaixo da manutenção. Compare os números do eixo, pois o desenho das barras pode induzir uma estimativa imprecisa.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-60",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 60,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Conversão de gráfico de barras em setores",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Leia as cinco despesas antes de acrescentar encargos. A soma é \\(7\\,300+7\\,900+9\\,000+5\\,000+6\\,800=36\\,000\\) reais.\n\nAs compras para o bar correspondem a \\(\\frac{9\\,000}{36\\,000}=\\frac14\\) do total. Um gráfico de setores preserva essas frequências relativas.\n\nAssim, o setor tem ângulo central \\(360^\\circ\\cdot\\frac14=90^\\circ\\) e ocupa exatamente um quarto do disco.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    }
+  ]
+};
