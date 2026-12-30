@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f3">
+<title>Matemática em 5 semanas</title>
+<link rel="stylesheet" href="style.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']},startup:{typeset:false}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="bank-a.js"></script><script defer src="bank-b.js"></script><script defer src="bank-c.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="shell top"><a class="brand" href="./" aria-label="Página inicial"><span class="logo">∑</span><span>Matemática <small>em 5 semanas</small></span></a><button class="icon-button" id="theme" aria-label="Alternar tema" title="Alternar tema">☾</button></div></header>
+<main class="shell">
+<section id="dashboard">
+<div class="hero">
+<div><div class="eyebrow">GUANAMBI · CONSULPAM</div><h1>Seu plano de estudos.</h1><p>Conhecimentos específicos de Matemática · Edital 001/2026</p><button class="primary" id="continue">Iniciar estudos <span aria-hidden="true">→</span></button></div>
+<div class="progress-card"><div class="progress-ring" id="ring"><div><strong id="percent">0%</strong><small>concluído</small></div></div><div><h2 id="completed">0 de 30 dias</h2><p id="solved">0 de 600 questões respondidas</p><div class="pill">90 horas de preparação</div></div></div>
+</div>
+<div class="section-head"><div><h2>Cronograma</h2><p>Escolha um dia para estudar ou revisar.</p></div><div class="small-text">30 sessões · 20 questões por dia</div></div>
+<nav id="weekTabs" aria-label="Semanas"></nav>
+<div id="weeks"></div>
+</section>
+<section id="session" hidden>
+<div class="session-head"><button class="secondary" id="back">← Cronograma</button><span class="pill" id="dayLabel"></span></div>
+<h1 id="topic"></h1><p id="description"></p>
+<div class="study-grid">
+<aside class="timer-card" aria-labelledby="timerTitle">
+<div class="timer-heading"><h2 id="timerTitle">Sessão de estudo</h2><span id="timerStatus" class="pill">Pronta</span></div>
+<div id="clock" class="clock" aria-label="Tempo restante">03:00:00</div>
+<div class="track"><div id="timerBar"></div></div>
+<p id="stageMessage" aria-live="polite">Inicie o cronômetro quando estiver pronto.</p>
+<div id="phases"></div>
+<div class="timer-controls"><button class="primary" id="startPause">Iniciar</button><button class="secondary" id="resetTimer" title="Reiniciar cronômetro">Reiniciar</button></div>
+<button class="text-button" id="notifications">Ativar alertas do sistema</button><p class="note">Alertas na página e sinal sonoro nas transições. Mantenha a aba aberta.</p>
+</aside>
+<div class="panel" id="quiz">
+<div class="quiz-top"><div><span id="quizBadge" class="eyebrow">LISTA DO DIA</span><h2 id="quizTitle">Questões</h2></div><span class="pill" id="answerCount">0/20</span></div>
+<div class="track"><div id="answerBar"></div></div>
+<div id="questionNav" class="question-nav" aria-label="Navegação das questões"></div>
+<div id="question"></div>
+<div class="quiz-actions"><button class="secondary" id="prevQ">← Anterior</button><button class="secondary" id="nextQ">Próxima →</button></div>
+<div class="finish-row"><p id="finishHint" class="note">Responda todas as questões para liberar o gabarito.</p><button class="primary" id="finish" disabled>Finalizar lista</button></div>
+<div id="results" hidden></div>
+</div>
+</div>
+</section>
+<footer>Material de treino autoral · Não é uma publicação oficial da CONSULPAM. Progresso salvo neste navegador.</footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
