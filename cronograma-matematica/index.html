@@ -4,10 +4,10 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f7f3">
 <title>Matemática em 5 semanas</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']},startup:{typeset:false}};</script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
-<script defer src="bank-a.js"></script><script defer src="bank-b.js"></script><script defer src="bank-c.js"></script><script defer src="app.js"></script>
+<script defer src="bank-a.js"></script><script defer src="bank-b.js"></script><script defer src="bank-c.js"></script><script defer src="theory.js?v=1"></script><script defer src="app.js?v=2"></script>
 </head>
 <body>
 <header><div class="shell top"><a class="brand" href="./" aria-label="Página inicial"><span class="logo">∑</span><span>Matemática <small>em 5 semanas</small></span></a><button class="icon-button" id="theme" aria-label="Alternar tema" title="Alternar tema">☾</button></div></header>
@@ -17,7 +17,7 @@
 <div><div class="eyebrow">GUANAMBI · CONSULPAM</div><h1>Seu plano de estudos.</h1><p>Conhecimentos específicos de Matemática · Edital 001/2026</p><button class="primary" id="continue">Iniciar estudos <span aria-hidden="true">→</span></button></div>
 <div class="progress-card"><div class="progress-ring" id="ring"><div><strong id="percent">0%</strong><small>concluído</small></div></div><div><h2 id="completed">0 de 30 dias</h2><p id="solved">0 de 600 questões respondidas</p><div class="pill">90 horas de preparação</div></div></div>
 </div>
-<div class="section-head"><div><h2>Cronograma</h2><p>Escolha um dia para estudar ou revisar.</p></div><div class="small-text">30 sessões · 20 questões por dia</div></div>
+<div class="section-head"><div><h2>Cronograma</h2><p>Escolha um dia para estudar ou revisar.</p></div><div class="small-text">30 revisões teóricas · 20 questões por dia</div></div>
 <nav id="weekTabs" aria-label="Semanas"></nav>
 <div id="weeks"></div>
 </section>
@@ -34,7 +34,17 @@
 <div class="timer-controls"><button class="primary" id="startPause">Iniciar</button><button class="secondary" id="resetTimer" title="Reiniciar cronômetro">Reiniciar</button></div>
 <button class="text-button" id="notifications">Ativar alertas do sistema</button><p class="note">Alertas na página e sinal sonoro nas transições. Mantenha a aba aberta.</p>
 </aside>
-<div class="panel" id="quiz">
+<div class="study-content" id="studyContent">
+<nav class="study-tabs" aria-label="Material de estudo">
+<button type="button" id="theoryTab" class="study-tab active" aria-pressed="true" aria-controls="theoryPanel"><span aria-hidden="true" class="study-tab-icon">▤</span> Revisão teórica <span class="tab-meta">45 min</span></button>
+<button type="button" id="quizTab" class="study-tab" aria-pressed="false" aria-controls="quiz"><span aria-hidden="true" class="study-tab-icon">✓</span> Questões <span class="tab-meta">20</span></button>
+</nav>
+<article class="panel theory-panel" id="theoryPanel" aria-labelledby="theoryTitle">
+<div class="theory-head"><div><span class="eyebrow">REVISÃO DO DIA</span><h2 id="theoryTitle">Revisão teórica</h2></div><span class="pill">45 min</span></div>
+<div id="theoryContent"></div>
+<div class="theory-actions"><button type="button" id="toQuestions" class="primary">Ir para as questões →</button></div>
+</article>
+<div class="panel" id="quiz" hidden>
 <div class="quiz-top"><div><span id="quizBadge" class="eyebrow">LISTA DO DIA</span><h2 id="quizTitle">Questões</h2></div><span class="pill" id="answerCount">0/20</span></div>
 <div class="track"><div id="answerBar"></div></div>
 <div id="questionNav" class="question-nav" aria-label="Navegação das questões"></div>
@@ -42,6 +52,7 @@
 <div class="quiz-actions"><button class="secondary" id="prevQ">← Anterior</button><button class="secondary" id="nextQ">Próxima →</button></div>
 <div class="finish-row"><p id="finishHint" class="note">Responda todas as questões para liberar o gabarito.</p><button class="primary" id="finish" disabled>Finalizar lista</button></div>
 <div id="results" hidden></div>
+</div>
 </div>
 </div>
 </section>

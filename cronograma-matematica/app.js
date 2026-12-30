@@ -40,7 +40,8 @@ try{const old=JSON.parse(localStorage.getItem(key));if(old&&typeof old.days==='o
 function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){toast('Não foi possível salvar o progresso neste navegador.');}}
 function dayData(day=active){return state.days[day]||(state.days[day]={answers:{},submitted:false,timer:{elapsed:0,start:null,notified:-1}})}
 function questions(){return bank[active]||[]}
-function math(node){if(window.MathJax?.startup?.promise){MathJax.startup.promise.then(()=>MathJax.typesetPromise([node])).catch(console.error)}}
+let mathQueue=Promise.resolve();
+function math(node){if(window.MathJax?.startup?.promise){mathQueue=mathQueue.catch(()=>{}).then(()=>MathJax.startup.promise).then(()=>{if(node.isConnected&&!node.closest('[hidden]'))return MathJax.typesetPromise([node])}).catch(console.error)}}
 function clearMath(node){if(window.MathJax?.typesetClear)window.MathJax.typesetClear([node])}
 function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toastId);toastId=setTimeout(()=>el.classList.remove('show'),8000)}
 function applyTheme(){document.documentElement.dataset.theme=state.theme;$('#theme').textContent=state.theme==='dark'?'☀':'☾'}
@@ -52,7 +53,29 @@ $('#weeks').innerHTML=titles.map((title,w)=>{if(selectedWeek&&selectedWeek!==w+1
 $('#weekTabs').onclick=e=>{const btn=e.target.closest('[data-week]');if(btn){selectedWeek=+btn.dataset.week;renderDashboard()}};
 $('#weeks').onclick=e=>{const btn=e.target.closest('[data-day]');if(btn)openDay(+btn.dataset.day)};
 $('#continue').onclick=()=>{const n=Array.from({length:30},(_,i)=>i+1).find(d=>!state.days[d]?.submitted)||30;openDay(n)};
-function openDay(day){active=day;const d=dayData();qIndex=d.submitted?0:Math.max(0,questions().findIndex((_,i)=>d.answers[i]===undefined));$('#dashboard').hidden=true;$('#session').hidden=false;$('#dayLabel').textContent='Semana '+Math.ceil(day/6)+' · Dia '+day;$('#topic').textContent=topics[day-1][0];$('#description').textContent=topics[day-1][1];renderQuiz();tick();save();window.scrollTo({top:0,behavior:'instant'})}
+function openDay(day){active=day;const d=dayData();qIndex=d.submitted?0:Math.max(0,questions().findIndex((_,i)=>d.answers[i]===undefined));$('#dashboard').hidden=true;$('#session').hidden=false;$('#dayLabel').textContent='Semana '+Math.ceil(day/6)+' · Dia '+day;$('#topic').textContent=topics[day-1][0];$('#description').textContent=topics[day-1][1];showStudyTab(d.submitted||countAnswers(d)||elapsed(d.timer)>=2700?'quiz':'theory',false);tick();save();window.scrollTo({top:0,behavior:'instant'})}
+function renderTheory(){
+  const node=$('#theoryContent'), material=window.THEORY?.[active];
+  clearMath(node);
+  $('#theoryTitle').textContent=topics[active-1][0];
+  if(!material||!Array.isArray(material.sections)){node.innerHTML='<p class="note">Material de revisão indisponível. Recarregue a página para tentar novamente.</p>';return}
+  const paragraphs=text=>String(text||'').split(/\n+/).filter(t=>t.trim()).map(t=>'<p>'+esc(t)+'</p>').join('');
+  node.innerHTML='<div class="theory-intro">'+paragraphs(material.intro)+'</div><nav class="theory-index" aria-label="Índice da revisão"><h3>Nesta revisão</h3><ul>'+material.sections.map((section,i)=>'<li><button type="button" data-section="'+i+'">'+esc(section.title)+'</button></li>').join('')+'</ul></nav>'+
+    material.sections.map((section,i)=>'<section class="theory-section" id="theory-section-'+i+'"><h3>'+esc(section.title)+'</h3>'+paragraphs(section.text)+'</section>').join('')+(material.tip?'<aside class="theory-tip"><h3>Atenção na prova</h3>'+paragraphs(material.tip)+'</aside>':'');
+  math(node);
+}
+function showStudyTab(tab,scroll=false){
+  const theory=tab==='theory';
+  $('#theoryPanel').hidden=!theory;
+  $('#quiz').hidden=theory;
+  for(const [el,on] of [[$('#theoryTab'),theory],[$('#quizTab'),!theory]]){el.classList.toggle('active',on);el.setAttribute('aria-pressed',String(on))}
+  if(theory)renderTheory();else renderQuiz();
+  if(scroll)$('#studyContent').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('#theoryTab').onclick=()=>showStudyTab('theory');
+$('#quizTab').onclick=()=>showStudyTab('quiz');
+$('#toQuestions').onclick=()=>showStudyTab('quiz',true);
+$('#theoryContent').onclick=e=>{const btn=e.target.closest('[data-section]');if(btn){const section=document.getElementById('theory-section-'+btn.dataset.section);section?.scrollIntoView({behavior:'smooth',block:'start'})}};
 $('#back').onclick=()=>{$('#session').hidden=true;$('#dashboard').hidden=false;renderDashboard();window.scrollTo({top:0,behavior:'instant'})};
 function elapsed(t){return Math.min(TOTAL,Math.max(0,t.elapsed+(t.start===null?0:(Date.now()-t.start)/1000)))}
 function stage(e){return e>=TOTAL?3:e>=9000?2:e>=2700?1:0}
