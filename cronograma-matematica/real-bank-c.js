@@ -767,6 +767,56 @@ window.REAL_BANK_C = {
       "solution": "Represente a quantidade inicial por \\(5k\\). Dessa forma, há \\(2k\\) bolas brancas e \\(3k\\) pretas.\n\nApós as mudanças, a quantidade de brancas é \\(3\\cdot2k=6k\\). A de pretas fica em \\(2\\cdot3k=6k\\).\n\nO novo total é \\(12k\\). A fração de brancas passa a ser \\(\\frac{6k}{12k}=\\frac12\\), pois os dois grupos ficaram do mesmo tamanho.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-91",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 91,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Efeito conjunto do preço e do volume de vendas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A receita é o produto do preço unitário pela quantidade vendida. Se o preço é multiplicado por \\(k\\) e a quantidade por \\(1{,}70\\), a receita é multiplicada por \\(1{,}70k\\).\n\nO crescimento da receita corresponde ao fator \\(1{,}36\\). Assim, \\(k=\\frac{1{,}36}{1{,}70}=0{,}80\\).\n\nO novo preço corresponde a \\(80\\%\\) do anterior. A redução é \\(1-0{,}80=0{,}20=20\\%\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-93",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 93,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Capital inicial a partir de juros simples",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Converta os oito meses em \\(\\frac8{12}\\) de ano, pois a taxa foi dada em base anual. A fração de juros no período é \\(0{,}36\\cdot\\frac8{12}=0{,}24\\).\n\nEm juros simples, \\(J=Cit\\). Portanto, \\(77\\,280=0{,}24C\\) e \\(C=\\frac{77\\,280}{0{,}24}=322\\,000\\) reais.\n\nEsse capital é inferior a \\(325\\,000\\) reais. O valor informado como juros não é o montante final da aplicação.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "23": [
@@ -989,6 +1039,186 @@ window.REAL_BANK_C = {
       ],
       "answer": 1,
       "solution": "No desconto racional, o valor atual \\(A\\) aplicado a juros simples durante o prazo restante deve atingir o valor nominal \\(N\\). Assim, \\(N=A(1+in)\\).\n\nO fator é \\(1+0{,}10\\cdot4=1{,}4\\). Portanto, \\(A=\\frac{4\\,200}{1{,}4}=3\\,000\\) reais.\n\nA quantia supera \\(2\\,800\\) reais. Subtrair diretamente \\(40\\%\\) do valor nominal daria o desconto comercial, calculado sobre outra base.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-92",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 92,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Equivalência entre taxa anual e mensal",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Uma taxa efetiva de \\(300\\%\\) ao ano corresponde a um fator anual de \\(1+3=4\\). A taxa mensal equivalente \\(i\\) deve reproduzir esse fator em doze capitalizações.\n\nResolva \\((1+i)^{12}=4\\). Como \\(4=2^2\\), vale \\(1+i=\\sqrt[12]{4}=\\sqrt[6]{2}\\).\n\nA taxa em forma decimal é \\(\\sqrt[6]{2}-1\\). Multiplicando por cem, resulta \\(100(\\sqrt[6]{2}-1)\\%\\) ao mês, a expressão indicada.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-94",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 94,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Desconto composto e antecipação de dívida",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Pelo desconto racional composto, o valor presente é \\(A=\\frac{145\\,200}{(1+0{,}10)^2}=120\\,000\\) reais.\n\nA economia é a diferença entre o valor nominal e o presente, \\(145\\,200-120\\,000=25\\,200\\) reais. Portanto, supera o limite de \\(25\\,000\\) reais.\n\nMesmo se a taxa for entendida como comercial composta, a conclusão se mantém. O desconto seria \\(145\\,200(1-0{,}9^2)=27\\,588\\) reais.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-sc19-95",
+      "board": "Cebraspe",
+      "year": 2019,
+      "city": "São Cristóvão (SE)",
+      "role": "Professor de Educação Básica – Disciplina: Matemática",
+      "exam": "Secretaria Municipal de Educação • 24/11/2019",
+      "number": 95,
+      "source": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/MATRIZ_494_PREFSCSE008.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/gab_definitivo_matriz_494_prefscse008__pag_5.pdf#page=1",
+      "topic": "Recuperação do valor nominal por desconto comercial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "No desconto comercial simples, \\(A=N(1-dt)\\), pois o desconto incide sobre o valor nominal. O desconto total é \\(0{,}10\\cdot3=0{,}30\\) do título.\n\nO valor atual representa \\(70\\%\\) do nominal. Portanto, \\(N=\\frac{910}{0{,}70}=1\\,300\\) reais.\n\nO valor nominal excede \\(1\\,200\\) reais. Confira subtraindo o desconto de \\(390\\) reais, o que devolve o pagamento de \\(910\\) reais.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-sc19-96",
+      "board": "Cebraspe",
+      "year": 2019,
+      "city": "São Cristóvão (SE)",
+      "role": "Professor de Educação Básica – Disciplina: Matemática",
+      "exam": "Secretaria Municipal de Educação • 24/11/2019",
+      "number": 96,
+      "source": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/MATRIZ_494_PREFSCSE008.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/gab_definitivo_matriz_494_prefscse008__pag_5.pdf#page=1",
+      "topic": "Comparação de desconto racional e comercial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O desconto comercial original permite recuperar o nominal, \\(N=\\frac{910}{1-0{,}10\\cdot3}=1\\,300\\) reais.\n\nPelo desconto racional simples, o valor atual é \\(A=\\frac{N}{1+it}=\\frac{1\\,300}{1{,}30}=1\\,000\\) reais.\n\nO desconto seria \\(N-A=300\\) reais. O valor informado de \\(673\\) reais não corresponde à diferença entre o nominal e o valor atual racional.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-sc19-97",
+      "board": "Cebraspe",
+      "year": 2019,
+      "city": "São Cristóvão (SE)",
+      "role": "Professor de Educação Básica – Disciplina: Matemática",
+      "exam": "Secretaria Municipal de Educação • 24/11/2019",
+      "number": 97,
+      "source": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/MATRIZ_494_PREFSCSE008.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/gab_definitivo_matriz_494_prefscse008__pag_5.pdf#page=1",
+      "topic": "Taxa nominal anual com capitalização bimestral",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Há seis bimestres em cada ano. A taxa nominal de \\(12\\%\\) ao ano equivale, por divisão proporcional, a uma taxa de \\(2\\%\\) por período de capitalização.\n\nDois anos contêm doze bimestres. Assim, o montante é \\(M=10\\,000(1{,}02)^{12}\\).\n\nCom a aproximação indicada, \\(M\\approx10\\,000\\cdot1{,}27=12\\,700\\) reais. O valor supera \\(12\\,000\\) reais.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-sc19-101",
+      "board": "Cebraspe",
+      "year": 2019,
+      "city": "São Cristóvão (SE)",
+      "role": "Professor de Educação Básica – Disciplina: Matemática",
+      "exam": "Secretaria Municipal de Educação • 24/11/2019",
+      "number": 101,
+      "source": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/MATRIZ_494_PREFSCSE008.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/gab_definitivo_matriz_494_prefscse008__pag_5.pdf#page=1",
+      "topic": "Montante de depósitos mensais no instante do último aporte",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na data do quinto depósito, o primeiro valor rendeu por quatro meses e o último ainda não teve rendimento. Os fatores são \\(1,(1{,}1),(1{,}1)^2,(1{,}1)^3,(1{,}1)^4\\).\n\nA soma geométrica fornece \\(M=100\\cdot\\frac{(1{,}1)^5-1}{1{,}1-1}\\). Pela aproximação dada, \\(M\\approx100\\cdot\\frac{1{,}61-1}{0{,}10}=610\\) reais.\n\nO saldo excede o nominal da primeira dívida, de \\(600\\) reais. Acrescentar juros ao último depósito anteciparia um período que ainda não transcorreu.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-sed-2006-27",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Pará",
+      "role": "Cargo 11 – Professor AD-4 – Matemática",
+      "exam": "Concurso Público • SEAD/SEDUC-PA",
+      "number": 27,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_011_14.pdf#page=9",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_Gab_Definitivo_011_14.pdf",
+      "topic": "Comparação de ofertas com juros sobre pagamento diferido",
+      "instruction": "Consulte a página 9 do PDF, página impressa 8.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "A proposta M divide o preço em duas parcelas sem acréscimo. Assim, seus totais por traje são 25 reais para o masculino e 28 para o feminino.\n\nA proposta N aplica um acréscimo total de \\(5\\%\\) ao preço de cada traje, para quitação em 60 dias. O masculino custa \\(22\\cdot1{,}05=23{,}10\\) reais e o feminino, \\(30\\cdot1{,}05=31{,}50\\) reais.\n\nComo não há taxa adicional para descontar os fluxos, o critério do gabarito é a soma nominal dos pagamentos. Comprando os masculinos em N e os femininos em M, o total mínimo é \\(16(23{,}10+28)=817{,}60\\) reais.\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1774,6 +2004,83 @@ window.REAL_BANK_C = {
       "solution": "No limite da alternativa B, faça \\(u=-\\frac{x}{2}\\). Quando \\(x\\to-\\infty\\), temos \\(u\\to+\\infty\\). A expressão se torna \\(\\left(1-\\frac1u\\right)^{-2u}=\\left(1+\\frac{1}{u-1}\\right)^{2u}\\).\n\nAgora tome \\(v=u-1\\). A expressão passa a ser \\(\\left[\\left(1+\\frac1v\\right)^v\\right]^2\\left(1+\\frac1v\\right)^2\\).\n\nO limite conhecido dá \\(e\\) para a expressão entre colchetes. O último fator tende a 1. Portanto, o produto tende a \\(e^2\\).\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-111",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 111,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Derivadas sucessivas de um polinômio",
+      "instruction": "Consulte o gráfico da página 12 e a hipótese polinomial na página 13 do PDF.",
+      "contextSource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=12",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Escreva o termo de maior grau como \\(a_m x^m\\), com \\(a_m\\ne0\\). Cada derivação reduz em uma unidade o grau de um termo não constante.\n\nApós \\(m\\) derivações, sobra apenas a constante \\(m!a_m\\). Ao derivar mais uma vez, obtemos \\(F^{(m+1)}(x)=0\\) para todo \\(x\\).\n\nEm particular, \\(F^{(m+1)}(30)=0\\), valor que não supera a unidade.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-117",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 117,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Regra da cadeia em uma função exponencial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Escreva \\(u(t)=-\\frac{t}{20}\\). Sua derivada é \\(u'(t)=-\\frac1{20}\\). Ao derivar \\(e^{u(t)}\\), multiplicamos a própria exponencial por essa derivada interna.\n\nA constante \\(100\\) desaparece. Logo, \\(N'(t)=-50e^{u(t)}\\left(-\\frac1{20}\\right)=\\frac52e^{-\\frac{t}{20}}\\).\n\nO sinal positivo é coerente com o aumento do aproveitamento previsto pelo modelo.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-118",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 118,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Concavidade e ausência de inflexão",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A primeira derivada é \\(N'(t)=\\frac52e^{-\\frac{t}{20}}\\). Uma nova aplicação da regra da cadeia fornece \\(N''(t)=-\\frac18e^{-\\frac{t}{20}}\\).\n\nA exponencial é positiva para todo tempo finito. Portanto, a segunda derivada é estritamente negativa em todo o intervalo e jamais se anula ali.\n\nA curva mantém a concavidade para baixo. Não há mudança de concavidade nem ponto de inflexão.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "26": [
@@ -2089,6 +2396,31 @@ window.REAL_BANK_C = {
       "solution": "Use \\(x=2\\sin t\\). Os extremos \\(x=0\\) e \\(x=2\\) correspondem a \\(t=0\\) e \\(t=\\frac{\\pi}{2}\\). Nesse intervalo \\(\\cos t\\ge0\\), então \\(\\sqrt{4-x^2}=2\\cos t\\) e \\(dx=2\\cos t\\,dt\\).\n\nLogo, \\(I=4\\int_0^{\\frac{\\pi}{2}}\\cos^2 t\\,dt\\). A identidade \\(2\\cos^2 t=1+\\cos(2t)\\) dá \\(I=2\\int_0^{\\frac{\\pi}{2}}[1+\\cos(2t)]\\,dt=\\pi\\).\n\nA expressão proposta usa outro sinal e outro argumento. Seu valor é \\(\\pi-2\\), diferente do resultado correto.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-120",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 120,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Derivada de uma função definida por integral",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A função integrada \\(N(t)=100-50e^{-\\frac{t}{20}}\\) é contínua em \\([0,35]\\). O teorema fundamental do cálculo garante que \\(A(x)=\\int_0^x N(t)\\,dt\\) é derivável no interior do intervalo.\n\nComo o limite superior é a própria variável, \\(A'(x)=N(x)=100-50e^{-\\frac{x}{20}}\\).\n\nA expressão indicada no item é a derivada de \\(N\\), portanto corresponde a \\(A''(x)\\). A primeira parte da afirmação procede, mas a fórmula para a primeira derivada está incorreta.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "27": [
@@ -2327,6 +2659,166 @@ window.REAL_BANK_C = {
       ],
       "answer": 0,
       "solution": "A equação \\(x^2+1=0\\) exemplifica a dificuldade algébrica: nenhum real tem quadrado negativo. Ao introduzir \\(i^2=-1\\), obtêm-se as soluções \\(i\\) e \\(-i\\).\n\nA banca aceita a associação com as equações quadráticas. Historicamente, a consolidação do cálculo com essas quantidades também passou pelas equações cúbicas, em que raízes de números negativos apareciam até em cálculos com resultado real.\n\nUma aplicação moderna é a representação de tensões e correntes senoidais por fasores. O módulo informa a magnitude e o argumento representa a fase. Isso explica o vínculo com circuitos de corrente alternada.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-106",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 106,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Representação posicional sexagesimal",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Uma posição à esquerda das unidades na base sessenta vale \\(60\\). A divisão euclidiana fornece \\(2021=33\\cdot60+41\\).\n\nNa convenção moderna da questão, a letra maiúscula inicial vale \\(10\\). Avançando \\(23\\) posições, chega-se a \\(X=33\\). A minúscula inicial vale \\(36\\), portanto \\(f=36+5=41\\).\n\nA escrita é \\(Xf\\). A base é a parte relacionada à tradição babilônica. As letras usadas para codificar os valores são uma convenção moderna do exercício.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-107",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 107,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Regra de sinais de Descartes",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na regra de Descartes, ordene os termos por grau decrescente e ignore coeficientes nulos. A ausência do termo de grau quatro não cria uma mudança de sinal.\n\nA lista dos sinais é \\((+,-,-,+,-)\\). Há três mudanças: da primeira posição para a segunda, da terceira para a quarta e da quarta para a quinta.\n\nO número de raízes reais positivas, com multiplicidade, é igual ao de mudanças ou menor por um número par. Aqui pode ser \\(3\\) ou \\(1\\), de modo que o limite superior indicado está correto.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-108",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 108,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Fibonacci e a difusão do sistema indo-arábico",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Leonardo de Pisa e Fibonacci designam o mesmo matemático. O livro Liber Abaci ensinava métodos de cálculo com o sistema posicional indo-arábico em problemas como conversão de moedas e operações comerciais.\n\nA obra também contém o problema de crescimento de uma população de coelhos que popularizou a sequência atualmente associada a Fibonacci.\n\nSua contribuição foi difundir esses métodos na Europa latina. Essa distinção evita confundir a divulgação dos numerais com a criação do sistema de numeração.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-109",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 109,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Euclides e os fundamentos da fatoração em primos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A proposição vinte do livro IX dos Elementos mostra que nenhuma lista finita esgota os primos. Ao somar uma unidade ao produto dos primos de uma lista, obtém-se um número que não é divisível por nenhum deles.\n\nA segunda parte exige cuidado histórico. A proposição trinta do livro VII contém o lema sobre o primo que divide um produto. Esse lema sustenta a unicidade da decomposição em primos. A proposição catorze do livro IX trata de um caso dessa unicidade.\n\nA banca rejeita a alegação de fracasso de Euclides. A obra contém os fundamentos da demonstração, embora não apresente em uma única proposição toda a formulação moderna de existência e unicidade.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-sed-2006-22",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Pará",
+      "role": "Cargo 11 – Professor AD-4 – Matemática",
+      "exam": "Concurso Público • SEAD/SEDUC-PA",
+      "number": 22,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_011_14.pdf#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_Gab_Definitivo_011_14.pdf",
+      "topic": "Aproximação indiana da raiz de dois",
+      "instruction": "Consulte a página 7 do PDF, página impressa 6.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "A construção descrita no caderno soma uma unidade, um terço e um doze avos e subtrai a trigésima quarta parte desse último termo. Em frações, \\(1+\\frac13+\\frac1{12}-\\frac1{408}=\\frac{577}{408}\\).\n\nEfetuando a divisão, obtemos \\(1{,}414215686\\ldots\\). O valor de referência é \\(\\sqrt2=1{,}414213562\\ldots\\).\n\nAs duas expansões coincidem nos cinco primeiros algarismos após a vírgula, \\(41421\\). O sexto é 5 na aproximação e 3 na raiz. O gabarito compara os algarismos sucessivos, sem arredondar os dois números.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-sed-2006-25",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Pará",
+      "role": "Cargo 11 – Professor AD-4 – Matemática",
+      "exam": "Concurso Público • SEAD/SEDUC-PA",
+      "number": 25,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_011_14.pdf#page=9",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SEDUC2006/arquivos/SEDUC_Gab_Definitivo_011_14.pdf",
+      "topic": "Fórmula de Bernoulli para dois sucessos em quatro ensaios",
+      "instruction": "Consulte a página 9 do PDF, página impressa 8.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "O texto histórico apresenta a probabilidade de obter um número fixo de sucessos em ensaios independentes. Na notação atual, a probabilidade de insucesso é \\(q=1-p\\).\n\nCom dois sucessos e dois insucessos, uma ordem específica tem probabilidade \\(p^2(1-p)^2\\). Há \\(\\binom42=\\frac{4\\cdot3}{2}=6\\) maneiras de escolher as posições dos sucessos.\n\nEssas ordens são mutuamente exclusivas. Somando suas probabilidades, chegamos a \\(6p^2(1-p)^2\\).\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -3062,6 +3554,59 @@ window.REAL_BANK_C = {
       "solution": "Se \\(x\\) e \\(y\\) medem os lados em metros, o perímetro fornece \\(2(x+y)=1\\,000\\), de modo que \\(y=500-x\\).\n\nA área é \\(A(x)=x(500-x)=62\\,500-(x-250)^2\\). Como o quadrado é sempre não negativo, a área nunca ultrapassa \\(62\\,500\\).\n\nEsse valor é atingido quando \\(x=250\\) e \\(y=250\\). O curral quadrado tem área máxima de \\(62\\,500\\,\\mathrm{m}^2\\).\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-82",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 82,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Quadrado entre retas paralelas",
+      "instruction": "Consulte a página 10 do PDF, página impressa 9.",
+      "q": "Com relação à geometria analítica, julgue os próximos itens.\n\nConsidere que dois lados de um quadrado estejam sobre as retas de equações \\(3x+4y+30=0\\) e \\(3x+4y-15=0\\). Então o perímetro do quadrado é superior a 35 unidades de comprimento e a área do quadrado é inferior a 82 unidades de área.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "As duas retas têm o mesmo vetor normal e termos constantes diferentes. Assim, são paralelas distintas e contêm lados opostos do quadrado.\n\nA distância entre elas é a medida do lado, dada por \\(s=\\frac{\\lvert30-(-15)\\rvert}{\\sqrt{3^2+4^2}}=\\frac{45}{5}=9\\).\n\nO perímetro vale \\(4\\cdot9=36>35\\), e a área é \\(9^2=81<82\\). As duas condições são satisfeitas.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df-2006-113",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 113,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Grau de uma soma de derivadas",
+      "instruction": "Consulte o gráfico da página 12 e a hipótese polinomial na página 13 do PDF.",
+      "contextSource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=12",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O polinômio original tem grau \\(m\\) e coeficiente líder \\(a_m\\ne0\\). A primeira derivada tem grau \\(m-1\\) e termo líder \\(ma_mx^{m-1}\\).\n\nAs demais derivadas da soma têm graus \\(m-2,m-3,\\ldots,0\\). Nenhuma contém termo de grau \\(m-1\\) que possa cancelar o da primeira.\n\nPortanto, o grau da soma é exatamente \\(m-1\\), inferior ao grau original.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "30": [
@@ -3304,6 +3849,32 @@ window.REAL_BANK_C = {
       "solution": "Na interpretação do gabarito, pode-se escolher no máximo um sabor de cada tipo. Para cada tipo acrescentamos a opção de não o incluir no combo.\n\nDesse modo, as quantidades de escolhas são \\(5+1=6\\), \\(6+1=7\\) e \\(10+1=11\\). O produto \\(6\\cdot7\\cdot11=462\\) conta todas as combinações, inclusive a que dispensa os três tipos.\n\nComo o pedido precisa conter pelo menos um tipo, excluímos apenas essa combinação vazia. Restam \\(462-1=461\\) opções.\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-83",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 83,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Área por determinante de coordenadas",
+      "instruction": "Consulte a página 10 do PDF, página impressa 9.",
+      "q": "Com relação à geometria analítica, julgue os próximos itens.\n\nConsidere que os vértices de um triângulo sejam os pontos de coordenadas \\(A=(2,-3)\\), \\(B=(3,2)\\) e \\(C=(-2,5)\\). Nesse caso, a área do triângulo é superior a 15 unidades de área.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Tomando \\(A\\) como origem dos vetores, temos \\(\\overrightarrow{AB}=(1,5)\\) e \\(\\overrightarrow{AC}=(-4,8)\\).\n\nA área do paralelogramo formado pelos vetores é o módulo do determinante, ou seja, \\(\\lvert1\\cdot8-5(-4)\\rvert=28\\).\n\nA área do triângulo é metade desse valor, \\(\\frac{28}{2}=14\\). Portanto, não supera 15.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
     }
   ]
 };

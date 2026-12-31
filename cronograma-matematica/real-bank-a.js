@@ -1207,6 +1207,58 @@ window.REAL_BANK_A = {
       "solution": "Completando o quadrado, temos \\(y=(x-2)^2+1\\). A condição \\(2<y<10\\) equivale a \\(1<(x-2)^2<9\\).\n\nPara \\(x\\) inteiro, o único quadrado estritamente entre \\(1\\) e \\(9\\) é \\(4\\). Assim, \\(x-2=\\pm2\\), dando \\(x=0\\) ou \\(x=4\\).\n\nEm ambos os casos, \\(y=5\\). Há dois pontos válidos. Os pontos nas retas de fronteira ficam de fora pelas desigualdades estritas.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-110",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 110,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Zeros de função polinomial no intervalo",
+      "instruction": "Consulte o gráfico da página 12 e a hipótese polinomial na página 13 do PDF.",
+      "contextSource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=12",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Uma raiz real de \\(F\\) é uma abscissa na qual o gráfico encontra o eixo horizontal. É preciso restringir a análise ao intervalo mostrado no caderno.\n\nO menor valor assinalado na curva é \\(13\\), estritamente positivo. Assim, \\(F(x)\\ge13>0\\) em \\([0,50]\\).\n\nNão há raiz nesse intervalo. O desenho não permite concluir o mesmo sobre o restante da reta real.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-116",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 116,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Inversão de um modelo exponencial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Parta de \\(y=100-50e^{-\\frac{t}{20}}\\). Isolar a exponencial dá \\(e^{-\\frac{t}{20}}=\\frac{100-y}{50}\\). Para \\(t\\ge0\\), temos \\(50\\le y<100\\), logo as duas frações recíprocas são positivas.\n\nInverta os dois membros e aplique o logaritmo natural. Assim, \\(\\frac{t}{20}=\\ln\\left(\\frac{50}{100-y}\\right)\\).\n\nPela propriedade da potência, \\(t=20\\ln\\left(\\frac{50}{100-y}\\right)=\\ln\\left[\\left(\\frac{50}{100-y}\\right)^{20}\\right]\\). Na leitura adotada no gabarito, a potência está dentro do logaritmo.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "4": [
@@ -2183,6 +2235,56 @@ window.REAL_BANK_A = {
       ],
       "answer": 1,
       "solution": "Os argumentos dos dois logaritmos dados são positivos. Podemos dividir o primeiro pelo segundo e aplicar a regra do quociente.\n\nA simplificação fornece \\(\\frac{a^2b^2}{ab^3}=\\frac ab\\). Portanto, \\(\\log_{10}\\left(\\frac ab\\right)=\\log_{10}(a^2b^2)-\\log_{10}(ab^3)=6-5=1\\).\n\nA divisão direta é útil porque dispensa supor que \\(a\\) e \\(b\\) sejam positivos individualmente. Se ambos forem negativos, o quociente continua positivo.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-114",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 114,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Valor inicial de um modelo exponencial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O tempo de experiência aparece em anos. Um profissional sem experiência corresponde a \\(t=0\\).\n\nO expoente se anula nesse instante. Como \\(e^0=1\\), segue que \\(N(0)=100-50\\cdot1=50\\).\n\nA saída do modelo já está em porcentagem. Assim, o aproveitamento inicial é \\(50\\%\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-115",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 115,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Avaliação de uma exponencial de expoente negativo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "No instante \\(t=20\\), o expoente do modelo é \\(-\\frac{20}{20}=-1\\). Portanto, \\(N(20)=100-50e^{-1}\\).\n\nO enunciado indica \\(e^{-1}\\approx0{,}37\\). Usando essa aproximação, obtemos \\(100-50\\cdot0{,}37=100-18{,}5=81{,}5\\).\n\nO valor estimado supera \\(80\\%\\) em 1,5 ponto percentual.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }

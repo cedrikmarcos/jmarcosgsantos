@@ -356,6 +356,58 @@ window.REAL_BANK_B = {
       "solution": "Os dois triângulos retângulos da figura têm a mesma altura, \\(\\sqrt3\\). Sejam \\(B\\) e \\(b\\) as bases do maior e do menor, respectivamente.\n\nPela tangente, \\(B=\\frac{\\sqrt3}{\\tan30^\\circ}=\\frac{\\sqrt3}{\\frac{1}{\\sqrt3}}=3\\). No outro triângulo, \\(b=\\frac{\\sqrt3}{\\tan60^\\circ}=\\frac{\\sqrt3}{\\sqrt3}=1\\).\n\nO segmento procurado exclui a base do triângulo menor. Assim, \\(x=B-b=3-1=2\\).\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-58",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 58,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Área de triângulo pelo seno do ângulo central",
+      "instruction": "Consulte a página 6 do PDF, página impressa 5.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Os dois segmentos \\(OA\\) e \\(OB\\) são raios da circunferência de raio 1. Como \\(A\\) e \\(B\\) são vértices consecutivos de um octógono regular, o ângulo entre eles é \\(\\frac{2\\pi}{8}=\\frac{\\pi}{4}\\).\n\nA área de um triângulo em função de dois lados e do ângulo compreendido é \\(S=\\frac12 ab\\sin\\theta\\).\n\nSubstituindo os valores, \\(S=\\frac12\\cdot1\\cdot1\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt2}{4}\\,\\mathrm{cm}^2\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-59",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 59,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Perímetro por comprimento de uma corda",
+      "instruction": "Consulte a página 6 do PDF, página impressa 5.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O triângulo \\(OA'B'\\) tem dois lados de 2 cm. Os vértices externos consecutivos determinam um ângulo central de \\(\\frac{2\\pi}{8}=\\frac{\\pi}{4}\\).\n\nA altura a partir de \\(O\\) divide a base ao meio e o ângulo central em dois. A metade da corda mede \\(2\\sin\\frac{\\pi}{8}\\), logo \\(A'B'=4\\sin\\frac{\\pi}{8}\\).\n\nO perímetro é \\(4\\left(1+\\sin\\frac{\\pi}{8}\\right)\\) cm. Como o seno e o cosseno desse ângulo são diferentes, a expressão do item é incorreta.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "12": [
@@ -1080,6 +1132,81 @@ window.REAL_BANK_B = {
       "solution": "Os primeiros \\(N\\) termos começam em \\(3^0\\) e terminam em \\(3^{N-1}\\). O termo \\(3^N\\) ainda não está incluído em \\(S_N\\).\n\nMultiplique a soma por três e subtraia a soma original. Os termos intermediários se cancelam e resta \\(2S_N=3^N-1\\).\n\nReorganizando, \\(3^N=2S_N+1\\). Desse modo, \\(3^N-S_N=S_N+1\\), exatamente uma unidade acima da soma inicial.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-86",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 86,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Limite da razão entre termos de Fibonacci",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Divida a recorrência por \\(F_n\\). Com \\(r_n=\\frac{F_{n+1}}{F_n}\\), obtemos \\(r_n=1+\\frac{1}{r_{n-1}}\\). Os termos são positivos e as razões são pelo menos iguais a um.\n\nSe a razão converge para \\(L\\), então \\(L=1+\\frac1L\\). A equação \\(L^2-L-1=0\\) tem raízes \\(\\frac{1\\pm\\sqrt5}{2}\\).\n\nA raiz negativa é incompatível com \\(L\\ge1\\). O limite só pode ser \\(\\frac{1+\\sqrt5}{2}\\), e não as duas possibilidades indicadas.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-88",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 88,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Contagem de termos de uma PA em um intervalo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Como \\(19\\cdot3=57\\), o primeiro múltiplo depois do extremo inferior é \\(19\\cdot4=76\\).\n\nNo outro extremo, \\(19\\cdot69=1\\,311\\) e \\(19\\cdot70=1\\,330\\). O último índice admissível é \\(69\\).\n\nOs índices inteiros de \\(4\\) a \\(69\\) incluem as duas pontas. Há \\(69-4+1=66\\) múltiplos. A diferença simples contaria apenas os intervalos.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-90",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 90,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Acúmulo em progressão geométrica",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O volume inicial \\(V\\) é multiplicado diariamente por \\(1{,}01\\). Após vinte dias, o volume total é \\(V(1{,}01)^{20}\\).\n\nPela aproximação do caderno, \\((1{,}01)^{20}\\approx(1{,}1)^2=1{,}21\\). Para isolar a chuva acumulada, subtraia o volume inicial.\n\nO acréscimo é aproximadamente \\(0{,}21V\\). Isso corresponde a \\(21\\%\\) do volume inicial, muito menos que \\(21\\) vezes esse volume.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "14": [
@@ -1405,6 +1532,56 @@ window.REAL_BANK_B = {
       "solution": "Cada uma das três equações fornece uma linha da matriz dos coeficientes. As linhas são \\((1,2)\\), \\((3,4)\\) e \\((5,6)\\), respeitada a ordem das variáveis \\(x,y\\).\n\nA matriz de ordem \\(3\\times2\\) multiplica a coluna de incógnitas de ordem \\(2\\times1\\). O produto tem ordem \\(3\\times1\\) e deve coincidir com a coluna dos termos independentes \\(3,5,7\\).\n\nConfira a segunda linha: o produto escalar fornece \\(3x+4y=5\\). A forma correta preserva todas as três equações e usa colunas para as incógnitas e os resultados.\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-99",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 99,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Determinante de um produto e singularidade",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Em \\(A\\), subtraia da terceira linha o dobro da segunda. A nova linha é \\((-1,0,0)\\) e o determinante não muda. Expandindo por essa linha, \\(\\det A=x^2+3\\).\n\nEm \\(B\\), expanda pela primeira coluna. O menor correspondente ao único termo não nulo fornece \\(\\det B=6x^2-6\\).\n\nLogo, \\(\\det(AB)=6(x^2+3)(x^2-1)\\). Como \\(x\\) é real, o primeiro fator variável é positivo. O produto se anula exatamente em \\(x=\\pm1\\), isto é, \\(|x|=1\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-100",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 100,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Sinal do determinante da matriz inversa",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Com \\(x=0\\), a primeira coluna da matriz \\(B\\) tem apenas a última entrada não nula, igual a \\(1\\). A expansão por essa coluna tem sinal positivo na posição \\((3,1)\\).\n\nO menor vale \\(0\\cdot0-3\\cdot2=-6\\). Portanto, \\(B\\) é invertível, pois seu determinante não se anula.\n\nA identidade \\(BB^{-1}=I\\) implica \\(\\det(B^{-1})=\\frac1{\\det B}=-\\frac16\\). A afirmação erra o sinal do resultado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "15": [
@@ -1721,6 +1898,83 @@ window.REAL_BANK_B = {
       "solution": "Sejam \\(a\\) e \\(b\\) as quantidades de embalagens dos dois tipos. O volume combinado de \\(2\\,000\\) litros, dividido em porções de meio litro, dá \\(a+b=4\\,000\\).\n\nEm litros, o consumo de suco puro satisfaz \\(0{,}4a+0{,}2b=1\\,000\\). Multiplique por cinco para obter \\(2a+b=5\\,000\\).\n\nSubtraindo a primeira equação, obtemos \\(a=1\\,000\\) e, assim, \\(b=3\\,000\\). A diferença é \\(b-a=2\\,000\\) embalagens.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-101",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 101,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Existência de solução para todo valor do parâmetro",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na matriz de coeficientes, faça \\(L_3\\leftarrow L_3-2L_2\\). Obtém-se \\((-1,0,0)\\) na terceira linha, sem alterar o determinante.\n\nA expansão pela nova linha fornece \\(\\det A=-1\\cdot(-3-x^2)=x^2+3\\). Para qualquer parâmetro real, \\(x^2+3\\ge3>0\\).\n\nA matriz é sempre invertível. O sistema tem exatamente uma solução para qualquer segundo membro, inclusive o vetor indicado na prova.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-86",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 86,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Sistema incompatível com coeficientes proporcionais",
+      "instruction": "Consulte a página 10 do PDF, página impressa 9.",
+      "q": "Considere o sistema de equações lineares a seguir.\n\n\\(\\begin{cases}2x-ay=1,\\\\6x+9y=b,\\end{cases}\\)\n\nem que \\(a\\) e \\(b\\) são constantes reais. Com relação aos valores de \\(a\\) e \\(b\\), julgue os itens subseqüentes.\n\nSe \\(a=-3\\) e \\(b\\ne3\\), então o sistema terá infinitas soluções.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Substituindo \\(a=-3\\), a primeira equação fica \\(2x+3y=1\\). Multiplicando-a por 3, obtemos \\(6x+9y=3\\).\n\nA segunda equação exige \\(6x+9y=b\\). Como \\(b\\ne3\\), a mesma expressão teria de assumir dois valores diferentes.\n\nAs retas são paralelas distintas e o sistema não tem solução.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-para-2006-87",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 87,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=10",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Condição de unicidade independente do termo constante",
+      "instruction": "Consulte a página 10 do PDF, página impressa 9.",
+      "q": "Considere o sistema de equações lineares a seguir.\n\n\\(\\begin{cases}2x-ay=1,\\\\6x+9y=b,\\end{cases}\\)\n\nem que \\(a\\) e \\(b\\) são constantes reais. Com relação aos valores de \\(a\\) e \\(b\\), julgue os itens subseqüentes.\n\nSe \\(a\\ne-3\\), independentemente do valor de \\(b\\), o sistema terá solução única.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Subtraímos três vezes a primeira equação da segunda. O termo em \\(x\\) desaparece e resta \\((9+3a)y=b-3\\).\n\nQuando \\(a\\ne-3\\), o coeficiente de \\(y\\) é diferente de zero. Portanto, \\(y=\\frac{b-3}{3(a+3)}\\) fica determinado para todo valor real de \\(b\\).\n\nA primeira equação fornece então \\(x=\\frac{1+ay}{2}\\), também único. Assim, o sistema é possível e determinado.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
     }
   ],
   "16": [
@@ -2325,6 +2579,236 @@ window.REAL_BANK_B = {
       "solution": "Escreva \\(z=x+iy\\), com \\(x\\) e \\(y\\) reais. Seu conjugado é \\(\\overline z=x-iy\\). Substituindo, resulta \\(3x+3iy=4x-4iy+2\\).\n\nAs partes reais dão \\(3x=4x+2\\), logo \\(x=-2\\). As partes imaginárias dão \\(3y=-4y\\), portanto \\(y=0\\).\n\nO ponto \\((-2,0)\\) fica no semieixo real negativo. Como a parte imaginária é nula, ele não pertence ao interior de nenhum quadrante.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-102",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 102,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Coeficiente de potência na expansão de um trinômio",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Em cada um dos cinco fatores, escolha um termo de grau dois, um de grau um ou a constante. Se as respectivas contagens forem \\(a,b,c\\), precisamos de \\(a+b+c=5\\) e \\(2a+b=7\\).\n\nAs únicas triplas não negativas são \\((2,3,0)\\) e \\((3,1,1)\\). Na primeira, escolhemos duas das cinco posições para o grau dois, em \\(\\binom52=10\\) modos.\n\nNa segunda, escolhemos três posições para o grau dois e uma das duas restantes para o grau um. Há \\(\\binom53\\cdot2=20\\) modos. O coeficiente é \\(10+20=30\\), e não \\(35\\).\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-103",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 103,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Pares conjugados de raízes não reais",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Se os coeficientes de \\(p\\) são reais, a conjugação passa pelas operações do polinômio. Assim, \\(p(\\overline z)=\\overline{p(z)}\\).\n\nSe \\(p(z)=0\\), então \\(p(\\overline z)=0\\). Quando a parte imaginária de \\(z\\) é diferente de zero, essas duas raízes são distintas e ambas são não reais.\n\nDesse modo, raízes não reais aparecem em pares conjugados. Uma lista completa de raízes com exatamente uma não real é impossível.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-104",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 104,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Raízes complexas como vértices no plano",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Fatore \\(x^3-8x^2+25x=x(x^2-8x+25)\\). A primeira raiz é zero. Completando o quadrado, o segundo fator é \\((x-4)^2+9\\), com raízes \\(4\\pm3i\\).\n\nNo plano complexo, os vértices são \\((0,0)\\), \\((4,3)\\) e \\((4,-3)\\). As distâncias da origem aos dois últimos pontos valem \\(\\sqrt{4^2+3^2}=5\\).\n\nA distância entre os conjugados é \\(6\\). Os lados medem \\(5,5,6\\), o que caracteriza um triângulo isósceles.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-105",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 105,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Módulo, norma quadrática e argumento",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Usando \\(\\cos(\\pi/3)=\\frac12\\) e \\(\\operatorname{sen}(\\pi/3)=\\frac{\\sqrt3}{2}\\), obtemos \\(z=1+i\\sqrt3\\). As duas coordenadas positivas colocam o ponto no primeiro quadrante.\n\nO módulo é \\(|z|=\\sqrt{1^2+(\\sqrt3)^2}=2\\). Já o produto com o conjugado dá \\(z\\overline z=|z|^2=4\\).\n\nO gabarito emprega “norma” no sentido de norma quadrática, \\(z\\overline z\\). Na convenção da norma euclidiana, o valor seria \\(2\\). É importante distinguir as duas terminologias.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-sc19-81",
+      "board": "Cebraspe",
+      "year": 2019,
+      "city": "São Cristóvão (SE)",
+      "role": "Professor de Educação Básica – Disciplina: Matemática",
+      "exam": "Secretaria Municipal de Educação • 24/11/2019",
+      "number": 81,
+      "source": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/MATRIZ_494_PREFSCSE008.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_19_prof/arquivos/gab_definitivo_matriz_494_prefscse008__pag_5.pdf#page=1",
+      "topic": "Termo independente no binômio de Newton",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Ao escolher o segundo termo em \\(k\\) dos seis fatores, a parcela obtida é \\(\\binom6k(-1)^kx^{6-k}x^{-k/2}\\).\n\nPara eliminar a variável, o expoente total deve ser zero. Resolva \\(6-k-\\frac k2=0\\), o que fornece \\(k=4\\).\n\nO termo constante é \\(\\binom64(-1)^4=15\\). O sinal é positivo pelo expoente par e o valor supera \\(10\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-52",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 52,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=5",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Área de um setor anular no plano complexo",
+      "instruction": "Consulte a página 5 do PDF, página impressa 4.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O módulo de um complexo é a distância à origem e seu argumento indica o ângulo polar. Os limites de módulo definem uma coroa de raios 3 e 5, cuja área total é \\(\\pi(5^2-3^2)=16\\pi\\).\n\nO intervalo de argumentos tem abertura \\(\\frac{\\pi}{6}\\). Isso corresponde a \\(\\frac{1}{12}\\) da volta completa de \\(2\\pi\\).\n\nA região pedida ocupa essa mesma fração da coroa. Sua área é \\(\\frac{16\\pi}{12}=\\frac{4\\pi}{3}\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-60",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 60,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Rotações sucessivas por multiplicação complexa",
+      "instruction": "Consulte a página 6 do PDF, página impressa 5.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na circunferência interna, oito pontos igualmente espaçados formam ângulos centrais de \\(\\frac{2\\pi}{8}=\\frac{\\pi}{4}\\). A ordem das letras na figura é anti-horária.\n\nComo \\(w=e^{i\\pi/4}\\) tem módulo 1, multiplicar por \\(w\\) mantém o módulo do complexo inicial e acrescenta \\(\\frac{\\pi}{4}\\) ao argumento.\n\nAssim, \\(zw\\) corresponde a \\(B\\), \\(zw^2\\) a \\(C\\) e, sucessivamente, \\(zw^7\\) a \\(H\\). Isso confirma todas as relações do item.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-61",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 61,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Progressão geométrica de pontos de um octógono",
+      "instruction": "Consulte a página 6 do PDF, página impressa 5.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Os oito pontos externos têm módulo 2 e ângulos igualmente espaçados. Para obter o próximo ponto, basta multiplicar o anterior por \\(w=e^{i\\pi/4}\\), o que estabelece uma progressão geométrica.\n\nA razão satisfaz \\(w^8=e^{2\\pi i}=1\\) e \\(w\\ne1\\). Logo, \\(S_8=z_1\\frac{1-w^8}{1-w}=0\\).\n\nTambém se pode verificar o cancelamento diretamente na figura. Cada ponto tem outro diametralmente oposto, cujo complexo é o seu inverso aditivo.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df-2006-112",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Distrito Federal",
+      "role": "Professor Classe A – Matemática",
+      "exam": "SGA-DF • 10/09/2006 • Área 12, caderno Q",
+      "number": 112,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=13",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_Gab_Definitivo_019_17.pdf#page=1",
+      "topic": "Soma das raízes complexas com multiplicidade",
+      "instruction": "Consulte o gráfico da página 12 e a hipótese polinomial na página 13 do PDF.",
+      "contextSource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/SGAPROF2006/arquivos/SGAPROF_019_17.pdf#page=12",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Escreva \\(F(x)=a_mx^m+a_{m-1}x^{m-1}+\\cdots+a_1x+a_0\\). A fatoração sobre os complexos é \\(F(x)=a_m\\prod_{j=1}^{m}(x-r_j)\\), contando cada raiz com sua multiplicidade.\n\nPara formar o termo de grau \\(m-1\\), escolha uma única parcela \\(-r_j\\) e use \\(x\\) nos demais fatores. Logo, \\(\\sum_{j=1}^m r_j=-\\frac{a_{m-1}}{a_m}\\).\n\nAo derivar e substituir zero, obtemos \\(F'(0)=a_1\\). A igualdade proposta exigiria uma relação adicional entre esses coeficientes. Ela não decorre do grau nem das informações do gráfico.\n\nComo verificação de que não se trata de uma identidade geral, o polinômio auxiliar \\(x^4+x+1\\) tem soma das raízes zero e derivada na origem igual a um.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "18": [
@@ -2662,6 +3146,32 @@ window.REAL_BANK_B = {
       "solution": "As duas vogais têm ordem obrigatória entre si. O mesmo ocorre com as três consoantes. Basta determinar as duas posições ocupadas pelas vogais.\n\nHá \\(\\binom52=\\frac{5\\cdot4}{2}=10\\) escolhas. Em cada uma delas, coloque as vogais na ordem exigida e preencha os lugares restantes com as consoantes já ordenadas.\n\nCada escolha determina uma única sequência. Permutar as letras dentro dos grupos contaria ordens proibidas.\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-para-2006-93",
+      "board": "CESPE",
+      "year": 2006,
+      "city": "Parauapebas (PA)",
+      "role": "Cargo 10 – Professor Nível II – Matemática (5.ª a 8.ª séries)",
+      "exam": "Concurso Público • Caderno J",
+      "number": 93,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_010_10.pdf#page=11",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2006/PREFPARAUAPEBAS2006/arquivos/PARAUAPEBAS_Gab_definitivo_010_10.pdf",
+      "topic": "Partidas entre pares de equipes em dois turnos",
+      "instruction": "Consulte a página 11 do PDF, página impressa 10.",
+      "q": "A respeito de combinatória, julgue os itens subseqüentes.\n\nConsidere que 20 equipes, que jogam entre si em turno e returno, participem do campeonato brasileiro de futebol. Nesse caso, no campeonato todo, são realizados mais de 390 jogos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "No primeiro turno, cada par de times joga uma única partida. Existem \\(\\binom{20}{2}=\\frac{20\\cdot19}{2}=190\\) pares.\n\nNo returno, os mesmos pares voltam a jogar. Assim, o campeonato tem \\(2\\cdot190=380\\) jogos.\n\nO resultado fica abaixo de 390, o que refuta a afirmação.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
     }
   ],
   "19": [
@@ -3034,6 +3544,81 @@ window.REAL_BANK_B = {
       "solution": "As sete notas conhecidas somam \\(55\\). Como a média dos nove valores é \\(x\\), temos \\(9x=55+x+y\\), logo \\(y=8x-55\\). Portanto, maximizar \\(y\\) equivale a maximizar \\(x\\).\n\nA mediana é o quinto valor na ordem crescente. Cinco notas conhecidas já são menores ou iguais a \\(8\\), logo \\(x\\le8\\). Isso impõe \\(y\\le8\\cdot8-55=9\\).\n\nPara \\(x=8\\) e \\(y=9\\), há quatro notas menores que \\(8\\) e o quinto valor é \\(8\\). A média também é \\(8\\) e vale \\(x<y\\). Assim, o limite \\(9\\) é atingido.\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-95",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 95,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Contraexemplo envolvendo média e mediana",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Uma alegação de impossibilidade pode ser refutada com um único caso. Escolha três valores igualmente espaçados, por exemplo, \\(2,4,6\\).\n\nComo a lista ordenada tem três elementos, a mediana é o valor central, \\(4\\). A média é \\(\\frac{2+4+6}{3}=4\\).\n\nPortanto, uma quantidade ímpar de dados admite média e mediana iguais. A simetria dos extremos em torno do centro explica a coincidência.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-97",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 97,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Média ponderada por frequências de notas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Some as frequências para determinar o tamanho da turma. Temos \\(3+7+8+10+8+4=40\\) estudantes.\n\nMultiplicando cada nota pela respectiva frequência, a soma das notas é \\(3\\cdot0+7\\cdot2+8\\cdot4+10\\cdot6+8\\cdot8+4\\cdot10=210\\).\n\nA média é \\(\\frac{210}{40}=5{,}25\\), acima de \\(5\\). A média simples das seis notas distintas ignoraria a frequência de cada valor.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-98",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 98,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Quando a variância é nula",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Cada parcela da soma de quadrados dos desvios é não negativa. Para a variância ser estritamente positiva, pelo menos um valor deve diferir da média.\n\nConsidere os dados \\(4,4,4\\). A média é \\(4\\) e os três desvios valem zero. A soma dos quadrados é \\(0\\).\n\nTanto a variância populacional quanto a amostral desse exemplo são nulas. A propriedade universal é \\(\\operatorname{Var}\\ge0\\), sem exigir desigualdade estrita.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "20": [
@@ -3379,6 +3964,31 @@ window.REAL_BANK_B = {
       ],
       "answer": 0,
       "solution": "Some as frequências das quatro classes. O total é \\(2+6+8+4=20\\) estudantes.\n\nNa última faixa há \\(4\\) estudantes. A frequência relativa simples é \\(\\frac{4}{20}=0{,}20\\), ou \\(20\\%\\).\n\nComo \\(0{,}20<0{,}30\\), a comparação apresentada procede. Acumular as frequências até a última linha daria \\(100\\%\\), outra medida.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-al21-96",
+      "board": "Cebraspe",
+      "year": 2021,
+      "city": "Alagoas",
+      "role": "Professor – Especialidade: Matemática",
+      "exam": "SEDUC/AL • Caderno 606_SEDUC_AL_013_01",
+      "number": 96,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_al_21/arquivos/606_SEDUC_AL_013_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/GAB_DEFINITIVO_606_SEDUC_AL_013_01.PDF#page=1",
+      "topic": "Leitura de frequência relativa em histograma",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "As classes têm larguras iguais. Na escala percentual, as duas primeiras barras representam aproximadamente \\(35\\%\\) e \\(24\\%\\) das observações.\n\nJuntas, concentram cerca de \\(59\\%\\) dos estudantes antes dos \\(22\\) anos. As três barras restantes totalizam aproximadamente \\(15\\%+8\\%+18\\%=41\\%\\).\n\nMesmo incluindo todo o grupo que começa em \\(22\\) anos, a parcela não chega à metade. Excluir estudantes com exatamente essa idade só reduziria o percentual.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
