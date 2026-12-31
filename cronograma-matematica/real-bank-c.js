@@ -312,6 +312,86 @@ window.REAL_BANK_C = {
       "solution": "Escreva as quantidades iniciais de bolas brancas e pretas como \\(2k\\) e \\(3k\\). O total inicial é \\(5k\\).\n\nDepois dos acréscimos, a probabilidade de branca fornece \\(\\frac{2k+1}{5k+2}=\\frac{13}{32}\\). Multiplicando em cruz, \\(64k+32=65k+26\\), de modo que \\(k=6\\).\n\nA diferença inicial é \\(3k-2k=k=6\\). Para conferir, havia \\(12\\) brancas e \\(18\\) pretas, passando a \\(13\\) brancas em um total de \\(32\\).\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-28",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 28,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=7",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Exatamente um sucesso em quatro tentativas",
+      "instruction": "Consulte a questão 28 na página 7 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "No modelo binomial adotado pela questão, as tentativas são independentes e a probabilidade de sucesso se mantém em \\(0{,}6\\). A de insucesso é \\(1-0{,}6=0{,}4\\).\n\nSe o único sucesso ocorrer na primeira tentativa, a probabilidade dessa sequência será \\(0{,}6\\cdot0{,}4^3\\). O sucesso também pode ocupar qualquer uma das outras três posições.\n\nAs quatro possibilidades são mutuamente exclusivas. A soma de suas probabilidades é \\(4\\cdot0{,}6\\cdot0{,}4^3=0{,}1536=15{,}36\\%\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-114",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 114,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "União de eventos com interseção",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Ao somar os dois grupos de preferências, os estudantes que escolheram ambas as disciplinas aparecem duas vezes. Corrija essa duplicação pela inclusão e exclusão.\n\nO número de casos favoráveis é \\(12+15-7=20\\). A escolha é uniforme entre \\(30\\) estudantes.\n\nA probabilidade da união é \\(\\frac{20}{30}=\\frac{2}{3}\\). O termo “ou” inclui quem escolheu as duas disciplinas.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-115",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 115,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Seleção de dois estudantes sem reposição",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A probabilidade de o primeiro estudante ser da área urbana é \\(\\frac{20}{30}\\). Após uma escolha urbana, restam \\(19\\) estudantes desse grupo entre \\(29\\).\n\nMultiplique as probabilidades condicionais. O resultado é \\(\\frac{20}{30}\\cdot\\frac{19}{29}=\\frac{38}{87}\\).\n\nPara comparar com \\(\\frac12\\), multiplique em cruz. Como \\(2\\cdot38=76<87\\), a probabilidade é inferior à metade.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "22": [
@@ -545,6 +625,148 @@ window.REAL_BANK_C = {
       "solution": "Uma tonelada corresponde a \\(1\\,000\\) kg. Os dois primeiros componentes ocupam juntos pelo menos \\(180+720=900\\) kg.\n\nPara o terceiro sobram no máximo \\(1\\,000-900=100\\) kg. A participação máxima é \\(\\frac{100}{1\\,000}\\cdot100\\%=10\\%\\). Logo, superar esse percentual violaria uma das quantidades mínimas.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-40",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 40,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Montante semestral em regime simples",
+      "instruction": "Consulte a questão 40 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Um semestre equivale a seis meses. Como a taxa mensal é \\(5\\%=0{,}05\\), em juros simples cada mês rende \\(8\\,000\\cdot0{,}05=400\\) reais sobre o capital inicial.\n\nO total de juros em seis meses é \\(6\\cdot400=2\\,400\\) reais.\n\nO montante inclui o capital aplicado. Somamos as duas parcelas e obtemos \\(M=8\\,000+2\\,400=10\\,400\\) reais.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-107",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 107,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Juros absolutos e rentabilidade relativa",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Os juros pagos são a diferença entre o montante devolvido e o capital recebido. Para a primeira instituição, \\(J_A=5\\,400-5\\,000=400\\) reais.\n\nNa segunda, \\(J_B=3\\,400-3\\,000=400\\) reais. As duas quantias coincidem.\n\nAs taxas sobre os capitais originais são diferentes, pois \\(\\frac{400}{5\\,000}=8\\%\\) e \\(\\frac{400}{3\\,000}\\approx13{,}33\\%\\). A comparação pedida se refere aos valores pagos em juros.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-109",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 109,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Juros simples com taxa mensal",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A taxa é mensal, por isso um ano corresponde a \\(12\\) períodos. No regime simples, os juros de cada mês incidem sobre o capital original.\n\nO juro mensal é \\(5\\,000\\cdot0{,}004=20\\) reais. Em doze meses, os juros totalizam \\(12\\cdot20=240\\) reais.\n\nO pagamento final é \\(5\\,000+240=5\\,240\\) reais, ficando \\(10\\) reais abaixo do limite de comparação.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-32",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 32,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=5",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Proporção direta e taxas de trabalho",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Uniformize o tempo de trabalho. Duas horas correspondem a \\(120\\) minutos, ou seja, a oito intervalos de quinze e quatro intervalos de trinta minutos.\n\nA primeira pessoa corrige \\(8\\cdot3=24\\) redações nesse período. A segunda corrige \\(4\\cdot5=20\\).\n\nComo ambas trabalham durante as duas horas, somam-se as produções. O resultado é \\(24+20=44\\) redações.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-33",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 33,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=5",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Atualização da proporção entre dois grupos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Represente a quantidade inicial por \\(5k\\). Dessa forma, há \\(2k\\) bolas brancas e \\(3k\\) pretas.\n\nApós as mudanças, a quantidade de brancas é \\(3\\cdot2k=6k\\). A de pretas fica em \\(2\\cdot3k=6k\\).\n\nO novo total é \\(12k\\). A fração de brancas passa a ser \\(\\frac{6k}{12k}=\\frac12\\), pois os dois grupos ficaram do mesmo tamanho.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "23": [
@@ -692,6 +914,81 @@ window.REAL_BANK_C = {
       ],
       "answer": 1,
       "solution": "A cada ano se conserva \\(100\\%-10\\%=90\\%\\) do valor do início daquele período. O fator multiplicativo anual é \\(0{,}9\\).\n\nApós três anos, \\(V=60\\,000\\cdot(0{,}9)^3=60\\,000\\cdot0{,}729\\).\n\nO resultado é R$ 43.740,00. O desconto acumulado é de \\(27{,}1\\%\\), pois a base de cálculo diminui a cada ano.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-108",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 108,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Capitalização composta em dois semestres",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Converta a taxa mensal em decimal, \\(0{,}4\\%=0{,}004\\). Para doze meses, o montante é \\(M=3\\,000(1{,}004)^{12}\\).\n\nComo \\(12=2\\cdot6\\), aplique duas vezes o fator semestral aproximado fornecido pela prova. Assim, \\(M\\approx3\\,000(1{,}024)^2=3\\,145{,}728\\) reais.\n\nArredondando para centavos, o valor é aproximadamente \\(3\\,145{,}73\\) reais, abaixo de \\(3\\,200\\) reais. A aproximação indicada não altera a conclusão.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-110",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 110,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Desconto comercial simples por fora",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "No desconto comercial simples, a base é o valor nominal do título. O desconto é \\(D=Nin\\), em que a taxa e o prazo devem estar na mesma unidade de tempo.\n\nPara quatro meses, \\(D=4\\,200\\cdot0{,}10\\cdot4=1\\,680\\) reais.\n\nRetirando o desconto do valor nominal, o pagamento antecipado é \\(4\\,200-1\\,680=2\\,520\\) reais. Esse valor é inferior a \\(2\\,800\\) reais.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-111",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 111,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Desconto racional simples por dentro",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "No desconto racional, o valor atual \\(A\\) aplicado a juros simples durante o prazo restante deve atingir o valor nominal \\(N\\). Assim, \\(N=A(1+in)\\).\n\nO fator é \\(1+0{,}10\\cdot4=1{,}4\\). Portanto, \\(A=\\frac{4\\,200}{1{,}4}=3\\,000\\) reais.\n\nA quantia supera \\(2\\,800\\) reais. Subtrair diretamente \\(40\\%\\) do valor nominal daria o desconto comercial, calculado sobre outra base.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -936,6 +1233,117 @@ window.REAL_BANK_C = {
       ],
       "answer": 0,
       "solution": "Na interpretação do gabarito, procura-se a fração dos docentes fora das três áreas. A interseção de Matemática com Informática tem \\(100-35-25=40\\) pessoas. As outras duas interseções têm \\(25+10=35\\) cada.\n\nPela inclusão e exclusão, a união contém \\(100+90+100-40-35-35+10=190\\) pessoas. A última soma compensa a subtração excessiva dos que atuam nas três áreas.\n\nRestam \\(500-190=310\\) pessoas fora da união, com probabilidade \\(\\frac{310}{500}=0{,}62\\). Os dados não permitem contar separadamente quem ensina uma quarta disciplina junto com alguma das três.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-43",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 43,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Independência de eventos e complementares",
+      "instruction": "Consulte a questão 43 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "A independência dá \\(P(A\\cap B)=P(A)P(B)\\). Subtraindo essa interseção de \\(P(A)\\), obtemos \\(P(A\\cap B^c)=P(A)[1-P(B)]=P(A)P(B^c)\\). Logo, a primeira afirmação é verdadeira.\n\nDa mesma forma, \\(P(A^c\\cap B)=P(B)-P(A\\cap B)=P(A^c)P(B)\\), confirmando a segunda.\n\nPara os dois complementares, \\(P(A^c\\cap B^c)=1-P(A)-P(B)+P(A)P(B)=[1-P(A)][1-P(B)]\\). Eles também são independentes, o que torna a terceira afirmação falsa. A sequência é V, V, F.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-112",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 112,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Porcentagem aplicada a um subgrupo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Se \\(20\\%\\) dos estudantes pertencem ao primeiro grupo, o grupo complementar representa \\(80\\%\\) do total.\n\nOs \\(32\\) estudantes correspondem a \\(5\\%\\) desse complemento. Assim, o complemento tem \\(\\frac{32}{0{,}05}=640\\) estudantes.\n\nPara obter o total, calcule \\(\\frac{640}{0{,}80}=800\\). O número ultrapassa \\(500\\). Como verificação, \\(5\\%\\) de \\(80\\%\\) correspondem a \\(4\\%\\) do total, e \\(0{,}04\\cdot800=32\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-116",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 116,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Complemento do evento pelo menos um",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O evento complementar a escolher pelo menos um estudante da área rural é escolher dois da área urbana. Como os estudantes são distintos, o segundo sorteio tem uma opção a menos.\n\nA probabilidade complementar é \\(\\frac{20}{30}\\cdot\\frac{19}{29}=\\frac{38}{87}\\). Logo, a probabilidade procurada é \\(1-\\frac{38}{87}=\\frac{49}{87}\\).\n\nCompare com \\(\\frac59\\). Temos \\(49\\cdot9=441>435=87\\cdot5\\). Portanto, a probabilidade é ligeiramente superior ao limite apresentado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-59",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 59,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Razão entre volumes após mistura homogênea",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "No primeiro copo o café entra depois da retirada de leite. Permanecem, portanto, todos os \\(50\\,\\mathrm{mL}\\) de café acrescentados.\n\nNo segundo, o volume antes da retirada é \\(250\\,\\mathrm{mL}\\). O café representa \\(\\frac{50}{250}=\\frac15\\) da mistura. Ao retirar \\(50\\,\\mathrm{mL}\\), saem \\(10\\,\\mathrm{mL}\\) de café.\n\nRestam \\(40\\,\\mathrm{mL}\\) de café no segundo copo. A razão na ordem solicitada é \\(\\frac{50}{40}=\\frac54\\).\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1336,6 +1744,36 @@ window.REAL_BANK_C = {
       "solution": "Derive a posição em relação ao tempo para obter \\(v(t)=\\frac1t+\\frac2{t^2}\\). A aceleração é a taxa de variação dessa velocidade.\n\nDerivando novamente, \\(a(t)=-\\frac1{t^2}-\\frac4{t^3}\\). Em \\(t=1\\), temos \\(a(1)=-1-4=-5\\,\\mathrm{m/s}^2\\). O sinal negativo indica que a velocidade está diminuindo.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-ira-2022-01-44",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 44,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Limite exponencial no infinito negativo",
+      "instruction": "Consulte a questão 44 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "No limite da alternativa B, faça \\(u=-\\frac{x}{2}\\). Quando \\(x\\to-\\infty\\), temos \\(u\\to+\\infty\\). A expressão se torna \\(\\left(1-\\frac1u\\right)^{-2u}=\\left(1+\\frac{1}{u-1}\\right)^{2u}\\).\n\nAgora tome \\(v=u-1\\). A expressão passa a ser \\(\\left[\\left(1+\\frac1v\\right)^v\\right]^2\\left(1+\\frac1v\\right)^2\\).\n\nO limite conhecido dá \\(e\\) para a expressão entre colchetes. O último fator tende a 1. Portanto, o produto tende a \\(e^2\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "26": [
@@ -1836,6 +2274,61 @@ window.REAL_BANK_C = {
       "solution": "A definição histórica pede a soma dos divisores positivos próprios. Para \\(28\\), temos \\(1+2+4+7+14=28\\), logo o primeiro número é perfeito.\n\nComo \\(32=2^5\\), seus divisores próprios são as potências de dois de expoentes zero a quatro. A soma é \\(1+2+4+8+16=31\\).\n\nO segundo número não é perfeito. Uma afirmação que exige a propriedade para ambos é falsa quando um deles falha.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-qua-2019-01-27",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 27,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=7",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Euclides e a obra Os Elementos",
+      "instruction": "Consulte a questão 27 na página 7 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "A tradição histórica situa Euclides em Alexandria por volta de 300 a.C., no início do período helenístico. Foi nesse contexto que ele organizou Os Elementos.\n\nA obra clássica possui 13 livros. Além da geometria, aborda proporções e propriedades dos números inteiros, como divisibilidade e números primos. A teoria dos conjuntos como disciplina moderna surgiu muitos séculos depois.\n\nA impressão europeia dos Elementos em 1482 também é posterior à Bíblia de Gutenberg, da década de 1450. A alternativa que identifica corretamente o autor, o local e a época é a B.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-117",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 117,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Números complexos na história da álgebra e nas aplicações",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A equação \\(x^2+1=0\\) exemplifica a dificuldade algébrica: nenhum real tem quadrado negativo. Ao introduzir \\(i^2=-1\\), obtêm-se as soluções \\(i\\) e \\(-i\\).\n\nA banca aceita a associação com as equações quadráticas. Historicamente, a consolidação do cálculo com essas quantidades também passou pelas equações cúbicas, em que raízes de números negativos apareciam até em cálculos com resultado real.\n\nUma aplicação moderna é a representação de tensões e correntes senoidais por fasores. O módulo informa a magnitude e o argumento representa a fase. Isso explica o vínculo com circuitos de corrente alternada.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "28": [
@@ -2270,6 +2763,56 @@ window.REAL_BANK_C = {
       "solution": "O critério é identificar propostas em que a turma possa levantar hipóteses, testá-las e explicar resultados.\n\nCom tecnologias digitais, é possível variar parâmetros e observar regularidades. A história de um conceito permite investigar o problema que motivou sua criação. Jogos favorecem a elaboração e a comparação de estratégias.\n\nAs três abordagens atendem ao objetivo. Nas demais combinações, a simples repetição de procedimentos ou a memorização aparece no lugar de uma das práticas investigativas.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-119",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 119,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Modelagem como representação de fenômenos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A modelagem começa pela seleção de grandezas relevantes para uma situação concreta. Em um trajeto de velocidade constante, por exemplo, podem-se escolher distância, velocidade e tempo.\n\nA relação \\(d=vt\\) organiza a explicação sob a hipótese de velocidade constante. Com dados do trajeto, é possível testar se o modelo descreve bem a experiência.\n\nO exemplo confirma a função explicativa aceita pela banca. Uma equação é uma representação possível do modelo. Se as hipóteses falharem, a representação deve ser revista.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-120",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 120,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Finalidade do letramento matemático",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O letramento matemático envolve mobilizar conhecimentos para formular problemas, usar estratégias, interpretar resultados e justificar decisões em contexto.\n\nPor exemplo, comparar ofertas com embalagens de tamanhos diferentes exige calcular o preço por unidade e interpretar qual compra convém.\n\nEssa atividade pode ser realizada em grupo ou individualmente. A interação entre alunos é um recurso didático possível, enquanto a competência central é raciocinar matematicamente diante da situação.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "29": [
@@ -2489,6 +3032,36 @@ window.REAL_BANK_C = {
       "solution": "A função posição é \\(R(t)=\\ln t-\\frac2t\\), com \\(t>0\\). Suas derivadas são \\(R'(t)=\\frac1t+\\frac2{t^2}\\) e \\(R''(t)=-\\frac1{t^2}-\\frac4{t^3}\\).\n\nNo domínio permitido, os dois termos da segunda derivada são negativos. Portanto, a curva é côncava para baixo em todo o intervalo. A posição pode crescer mesmo com essa concavidade.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-ira-2022-01-35",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 35,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Maior área para um perímetro fixo",
+      "instruction": "Consulte a questão 35 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Se \\(x\\) e \\(y\\) medem os lados em metros, o perímetro fornece \\(2(x+y)=1\\,000\\), de modo que \\(y=500-x\\).\n\nA área é \\(A(x)=x(500-x)=62\\,500-(x-250)^2\\). Como o quadrado é sempre não negativo, a área nunca ultrapassa \\(62\\,500\\).\n\nEsse valor é atingido quando \\(x=250\\) e \\(y=250\\). O curral quadrado tem área máxima de \\(62\\,500\\,\\mathrm{m}^2\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "30": [
@@ -2671,6 +3244,66 @@ window.REAL_BANK_C = {
       "solution": "A derivada de \\(\\ln t-\\frac2t\\) é \\(R'(t)=\\frac1t+\\frac2{t^2}=\\frac{t+2}{t^2}\\).\n\nEm todo o intervalo \\(t>0\\), numerador e denominador são positivos. Pelo critério da primeira derivada, a posição é estritamente crescente no domínio inteiro.\n\nO fato de a velocidade diminuir ao longo do tempo é compatível com esse resultado, pois ela permanece positiva.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-ira-2022-01-38",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 38,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Tempo para atingir um volume em um modelo afim",
+      "instruction": "Consulte a questão 38 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "A função parte de um volume de \\(5\\,\\mathrm{cm}^3\\) e acrescenta \\(4\\,\\mathrm{cm}^3\\) por minuto. Para atingir o volume solicitado, o acréscimo necessário é \\(65-5=60\\,\\mathrm{cm}^3\\).\n\nIgualamos esse acréscimo à parcela variável do modelo. De \\(4t=60\\) segue \\(t=\\frac{60}{4}=15\\) minutos.\n\nSubstituindo esse tempo na expressão original, \\(V(15)=4\\cdot15+5=65\\,\\mathrm{cm}^3\\), como esperado.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-36",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 36,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Escolhas opcionais e exclusão do caso vazio",
+      "instruction": "Consulte a questão 36 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Na interpretação do gabarito, pode-se escolher no máximo um sabor de cada tipo. Para cada tipo acrescentamos a opção de não o incluir no combo.\n\nDesse modo, as quantidades de escolhas são \\(5+1=6\\), \\(6+1=7\\) e \\(10+1=11\\). O produto \\(6\\cdot7\\cdot11=462\\) conta todas as combinações, inclusive a que dispensa os três tipos.\n\nComo o pedido precisa conter pelo menos um tipo, excluímos apenas essa combinação vazia. Restam \\(462-1=461\\) opções.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ]
 };

@@ -326,6 +326,36 @@ window.REAL_BANK_B = {
       "solution": "A parte que preserva a inclinação mede \\(12-4=8\\,\\mathrm{m}\\). A altura da articulação é o cateto oposto ao ângulo com a horizontal.\n\nUse o seno fornecido. A altura vale \\(8\\operatorname{sen}80^\\circ\\approx8\\cdot0{,}98=7{,}84\\,\\mathrm{m}\\).\n\nO trecho solto desce verticalmente, de modo que se subtrai seu comprimento inteiro. A ponta fica a \\(7{,}84-4=3{,}84\\,\\mathrm{m}\\) do piso.\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-40",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 40,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Diferença de bases por tangentes",
+      "instruction": "Consulte a questão 40 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Os dois triângulos retângulos da figura têm a mesma altura, \\(\\sqrt3\\). Sejam \\(B\\) e \\(b\\) as bases do maior e do menor, respectivamente.\n\nPela tangente, \\(B=\\frac{\\sqrt3}{\\tan30^\\circ}=\\frac{\\sqrt3}{\\frac{1}{\\sqrt3}}=3\\). No outro triângulo, \\(b=\\frac{\\sqrt3}{\\tan60^\\circ}=\\frac{\\sqrt3}{\\sqrt3}=1\\).\n\nO segmento procurado exclui a base do triângulo menor. Assim, \\(x=B-b=3-1=2\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "12": [
@@ -653,6 +683,66 @@ window.REAL_BANK_B = {
       "solution": "Na escala dada, \\(1\\,\\mathrm{cm}\\) no desenho representa \\(5\\,000\\,\\mathrm{cm}=50\\,\\mathrm{m}\\) no terreno.\n\nPara cada centímetro quadrado desenhado, o quadrado correspondente no terreno mede \\(50\\cdot50=2\\,500\\,\\mathrm{m}^2\\). A conversão afeta as duas dimensões.\n\nPortanto, a área procurada é \\(4\\cdot2\\,500=10\\,000\\,\\mathrm{m}^2\\).\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-38",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 38,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Área de um triângulo por determinante",
+      "instruction": "Consulte a questão 38 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Usando o vértice \\(A\\) como referência, formamos os vetores \\(\\overrightarrow{AB}=(-3,1)\\) e \\(\\overrightarrow{AC}=(-1,-2)\\).\n\nO módulo do determinante desses vetores fornece a área do paralelogramo que eles formam. O cálculo dá \\(\\lvert(-3)(-2)-1(-1)\\rvert=7\\).\n\nO triângulo ocupa metade desse paralelogramo. Portanto, a área é \\(\\frac{7}{2}\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-49",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 49,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Incidência entre pontos, retas e planos",
+      "instruction": "Consulte a questão 49 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Se dois pontos distintos de uma reta pertencem ao mesmo plano, a reta determinada por esses pontos está inteiramente no plano. A primeira afirmação é verdadeira.\n\nA segunda exige unicidade para quaisquer três pontos. Se forem colineares, há infinitos planos contendo a reta que passa por eles. Essa afirmação é falsa.\n\nDado um plano no espaço tridimensional, sempre há pontos fora dele. Assim, a terceira afirmação também é falsa. A sequência é V, F, F.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "13": [
@@ -899,6 +989,97 @@ window.REAL_BANK_B = {
       "solution": "Escreva \\(a_n=a_1q^{n-1}\\) para os índices positivos. O produto \\(a_i a_j=a_1^2q^{i+j-2}\\) depende da soma dos índices.\n\nComo \\(2+7=3+6=9\\), os dois produtos envolvidos valem \\(a_1^2q^7\\). Não é preciso dividir por nenhum termo da sequência.\n\nA mesma regra não se estende às somas. Por exemplo, para \\(a_1=1\\) e \\(q=2\\), temos \\(a_5+a_8=144\\) e \\(a_3+a_{10}=516\\).\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-34",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 34,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Termos equidistantes em uma progressão aritmética",
+      "instruction": "Consulte a questão 34 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Em uma PA, dois termos equidistantes de um termo central têm média igual a ele. Por isso, \\(a_3=\\frac{a_2+a_4}{2}=20\\) e \\(a_9=\\frac{a_8+a_{10}}{2}=50\\).\n\nDo terceiro ao nono termo há seis passos iguais. A razão é \\(r=\\frac{50-20}{6}=5\\).\n\nAvançando duas posições a partir do nono termo, obtemos \\(a_{11}=50+2\\cdot5=60\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-31",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 31,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Soma de quarenta termos de uma progressão",
+      "instruction": "Consulte a questão 31 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "A diferença entre termos consecutivos é \\(5-2=3\\). Do primeiro ao quadragésimo termo são 39 acréscimos dessa razão.\n\nAssim, \\(a_{40}=2+39\\cdot3=119\\). O primeiro e o último termo somam \\(121\\), e o mesmo vale para cada par de termos equidistantes das extremidades.\n\nOs 40 termos formam 20 pares. Portanto, \\(S_{40}=20\\cdot121=2\\,420\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-60",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 60,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Soma geométrica e diferença para o termo seguinte",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Os primeiros \\(N\\) termos começam em \\(3^0\\) e terminam em \\(3^{N-1}\\). O termo \\(3^N\\) ainda não está incluído em \\(S_N\\).\n\nMultiplique a soma por três e subtraia a soma original. Os termos intermediários se cancelam e resta \\(2S_N=3^N-1\\).\n\nReorganizando, \\(3^N=2S_N+1\\). Desse modo, \\(3^N-S_N=S_N+1\\), exatamente uma unidade acima da soma inicial.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "14": [
@@ -1131,6 +1312,97 @@ window.REAL_BANK_B = {
       ],
       "answer": 2,
       "solution": "Denote as entradas da coluna de entrada por \\(u,v,w\\). Cada linha da matriz atua por produto escalar com essa coluna.\n\nA primeira linha seleciona \\(v\\), a segunda seleciona \\(u\\) e a terceira dá \\(0u+0v+1w=w\\).\n\nPortanto, as duas primeiras posições trocam de lugar e a última permanece inalterada. A identidade universal é \\(c_{3,1}=b_{3,1}\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-30",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 30,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=7",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Determinante com parâmetro na primeira e na segunda linha",
+      "instruction": "Consulte a questão 30 na página 7 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "A primeira coluna contém um zero, o que simplifica a expansão por cofatores. Usando os sinais \\(+,-,+\\), obtemos \\(\\det A=3[(-1)\\cdot3-1\\cdot3]-x[1\\cdot3-3(x+2)]\\).\n\nReduzindo os termos, \\(\\det A=-18+3x^2+3x=3(x+3)(x-2)\\).\n\nO determinante é nulo para \\(x=-3\\) ou \\(x=2\\). Entre as alternativas, só aparece o valor \\(2\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-42",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 42,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Padrão nas potências de uma matriz",
+      "instruction": "Consulte a questão 42 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Multiplicando a matriz por ela mesma, obtemos \\(A^2=\\begin{pmatrix}5&10\\\\10&20\\end{pmatrix}=5A\\).\n\nOutra multiplicação fornece \\(A^3=5A^2=5^2A\\). O padrão começa em \\(A^1=5^0A\\).\n\nSe \\(A^n=5^{n-1}A\\), então \\(A^{n+1}=5^{n-1}A^2=5^nA\\). Logo, para cada inteiro \\(n\\ge1\\), todos os elementos da matriz original são multiplicados por \\(5^{n-1}\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-43",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 43,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Representação matricial de um sistema linear",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Cada uma das três equações fornece uma linha da matriz dos coeficientes. As linhas são \\((1,2)\\), \\((3,4)\\) e \\((5,6)\\), respeitada a ordem das variáveis \\(x,y\\).\n\nA matriz de ordem \\(3\\times2\\) multiplica a coluna de incógnitas de ordem \\(2\\times1\\). O produto tem ordem \\(3\\times1\\) e deve coincidir com a coluna dos termos independentes \\(3,5,7\\).\n\nConfira a segunda linha: o produto escalar fornece \\(3x+4y=5\\). A forma correta preserva todas as três equações e usa colunas para as incógnitas e os resultados.\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1385,6 +1657,68 @@ window.REAL_BANK_B = {
       ],
       "answer": 3,
       "solution": "Para o sistema ter mais de uma solução, as duas equações devem descrever a mesma reta. Os termos independentes mostram que a segunda precisa ser o dobro da primeira.\n\nMultiplicando a primeira por dois, obtemos \\(2x+2ay=2\\). Compare os coeficientes com os de \\(bx+y=2\\).\n\nAssim, \\(b=2\\) e \\(2a=1\\), logo \\(a=0{,}5\\). Apenas zerar o determinante não garantiria a compatibilidade das equações.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-34",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 34,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Sistema linear com somas aos pares",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Ordene os valores como \\(a\\le b\\le c\\). As somas em ordem são \\(a+b=12\\), \\(a+c=26\\) e \\(b+c=48\\).\n\nSome as três equações. Cada variável aparece duas vezes, então \\(2(a+b+c)=86\\) e \\(a+b+c=43\\).\n\nRetire a menor soma para isolar o maior número. Assim, \\(c=43-12=31\\). Os demais são \\(-5\\) e \\(17\\), o que confirma as três somas.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-51",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 51,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Misturas e consumo integral de dois estoques",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Sejam \\(a\\) e \\(b\\) as quantidades de embalagens dos dois tipos. O volume combinado de \\(2\\,000\\) litros, dividido em porções de meio litro, dá \\(a+b=4\\,000\\).\n\nEm litros, o consumo de suco puro satisfaz \\(0{,}4a+0{,}2b=1\\,000\\). Multiplique por cinco para obter \\(2a+b=5\\,000\\).\n\nSubtraindo a primeira equação, obtemos \\(a=1\\,000\\) e, assim, \\(b=3\\,000\\). A diferença é \\(b-a=2\\,000\\) embalagens.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1690,6 +2024,128 @@ window.REAL_BANK_B = {
       "solution": "Ao ignorar o acento, há três ocorrências da mesma vogal. Reserve uma delas para a posição inicial. Sobram seis letras, das quais duas são idênticas.\n\nSe todas fossem distintas, haveria \\(6!\\) ordens. Trocar as duas vogais restantes entre si não modifica a sequência, então cada resultado foi contado \\(2!\\) vezes.\n\nO total é \\(\\frac{6!}{2!}=\\frac{720}{2}=360\\). Também não se multiplica por três ao escolher a primeira letra, pois as cópias são indistinguíveis.\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-26",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 26,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=6",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Contagem com restrições de paridade nas extremidades",
+      "instruction": "Consulte a questão 26 na página 6 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Comece pelas posições com restrições. Há quatro algarismos pares entre 1 e 9 para iniciar a senha e cinco ímpares para encerrá-la. Como esses grupos são disjuntos, as duas escolhas nunca repetem um dígito.\n\nDos nove dígitos, restam sete. Para as três posições internas há, sucessivamente, sete, seis e cinco possibilidades, pois não pode haver repetição.\n\nO princípio multiplicativo dá \\(4\\cdot5\\cdot7\\cdot6\\cdot5=4\\,200\\) senhas.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-37",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 37,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Comissões com representação obrigatória",
+      "instruction": "Consulte a questão 37 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "As alternativas aparecem na página 9 do caderno. Para cada unidade da Federação, há \\(\\binom31=3\\) maneiras de indicar um representante e \\(\\binom32=3\\) de indicar dois.\n\nAs duas opções são excludentes. Somamos suas contagens e obtemos \\(3+3=6\\) escolhas por unidade.\n\nCada escolha pode ser combinada com qualquer uma das escolhas das demais unidades. Como há 26 estados e o Distrito Federal, o total é \\(6^{26+1}=6^{27}\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-44",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 44,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Princípio multiplicativo em pares ordenados",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Separe as letras conforme a exigência para cada posição. A sigla contém quatro consoantes distintas e três vogais distintas.\n\nPara a primeira posição há quatro escolhas. Depois de cada uma delas, continuam disponíveis as três vogais para a segunda posição.\n\nO princípio multiplicativo fornece \\(4\\cdot3=12\\) pares. Inverter as posições não satisfaria o padrão solicitado.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-56",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 56,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Princípio das gavetas e limite garantido",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Cada dia da semana é uma das sete categorias possíveis. Com até três estudantes por categoria, seria possível acomodar apenas \\(7\\cdot3=21\\) estudantes.\n\nComo há \\(25\\) estudantes, pelo menos uma categoria precisa ter quatro ou mais.\n\nPara verificar que não se pode garantir cinco, distribua quatro estudantes em cada uma de quatro categorias e três em cada uma das outras três. O total \\(4\\cdot4+3\\cdot3=25\\) mostra que quatro é o maior limite garantido.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "17": [
@@ -1808,6 +2264,67 @@ window.REAL_BANK_B = {
       "solution": "Isole o denominador desconhecido. Como \\(10+i\\ne0\\), temos \\(a+bi=\\frac{10-i}{10+i}\\).\n\nMultiplique numerador e denominador pelo conjugado \\(10-i\\). No denominador, \\(10^2-i^2=101\\). No numerador, \\((10-i)^2=100-20i+i^2=99-20i\\).\n\nComparando as partes real e imaginária, \\(a=\\frac{99}{101}\\) e \\(b=-\\frac{20}{101}\\). Assim, \\(a+b=\\frac{79}{101}\\).\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-qua-2019-01-29",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 29,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=7",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Módulo da soma de conjugados",
+      "instruction": "Consulte a questão 29 na página 7 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Para obter o conjugado de um número complexo, preservamos a parte real e trocamos o sinal da parte imaginária. Assim, \\(\\overline z=7+2i\\).\n\nA soma é \\((7-2i)+(7+2i)=14+0i\\). As partes imaginárias se cancelam, como ocorre em toda soma de conjugados.\n\nO módulo é a distância até a origem no plano complexo. Portanto, \\(\\lvert z+\\overline z\\rvert=\\sqrt{14^2+0^2}=14\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-54",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 54,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Conjugado de um número complexo e localização no plano",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Escreva \\(z=x+iy\\), com \\(x\\) e \\(y\\) reais. Seu conjugado é \\(\\overline z=x-iy\\). Substituindo, resulta \\(3x+3iy=4x-4iy+2\\).\n\nAs partes reais dão \\(3x=4x+2\\), logo \\(x=-2\\). As partes imaginárias dão \\(3y=-4y\\), portanto \\(y=0\\).\n\nO ponto \\((-2,0)\\) fica no semieixo real negativo. Como a parte imaginária é nula, ele não pertence ao interior de nenhum quadrante.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "18": [
@@ -2054,6 +2571,97 @@ window.REAL_BANK_B = {
       "solution": "Em uma PA de quatro termos, a soma dos extremos coincide com a dos dois centrais. Cada par soma \\(\\frac{40}{2}=20\\).\n\nOs termos centrais têm soma \\(20\\) e produto \\(51\\). Logo, são as raízes de \\(t^2-20t+51=(t-3)(t-17)=0\\). Como a progressão cresce, vêm na ordem \\(3,17\\).\n\nA razão é \\(17-3=14\\). Entre o primeiro e o quarto termo há três intervalos, de modo que a diferença é \\(3\\cdot14=42\\).\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-36",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 36,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Progressão aritmética e área de um triângulo",
+      "instruction": "Consulte a questão 36 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Na ordem indicada, o termo central é a média dos extremos. Logo, \\(2(x-2)=\\frac{x}{2}+x-1\\).\n\nMultiplicando por 2, obtemos \\(4x-8=3x-2\\), ou seja, \\(x=6\\). As três medidas são \\(3,4,5\\).\n\nComo \\(3^2+4^2=5^2\\), o triângulo é retângulo e tem catetos 3 e 4. Sua área é \\(\\frac{3\\cdot4}{2}=6\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-41",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 41,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Termo central da progressão de ângulos internos",
+      "instruction": "Consulte a questão 41 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "A soma dos ângulos internos de um pentágono convexo é \\((5-2)\\cdot180^\\circ=540^\\circ\\).\n\nEm uma progressão aritmética de cinco termos, os ângulos podem ser escritos como \\(m-2r,m-r,m,m+r,m+2r\\). Ao somar, os termos que dependem de \\(r\\) se anulam.\n\nLogo, \\(5m=540^\\circ\\), e o ângulo central da sequência ordenada é \\(m=108^\\circ\\). O polígono não precisa ser regular.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-58",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 58,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Intercalação de duas sequências ordenadas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "As duas vogais têm ordem obrigatória entre si. O mesmo ocorre com as três consoantes. Basta determinar as duas posições ocupadas pelas vogais.\n\nHá \\(\\binom52=\\frac{5\\cdot4}{2}=10\\) escolhas. Em cada uma delas, coloque as vogais na ordem exigida e preencha os lugares restantes com as consoantes já ordenadas.\n\nCada escolha determina uma única sequência. Permutar as letras dentro dos grupos contaria ordens proibidas.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "19": [
@@ -2116,6 +2724,314 @@ window.REAL_BANK_B = {
       ],
       "answer": 0,
       "solution": "A taxa conjunta é uma média ponderada pelas quantias investidas. Se a primeira aplicação vale \\(C\\), a segunda vale \\(2C\\) e o capital total é \\(3C\\).\n\nOs rendimentos somam \\(0{,}11C+0{,}05\\cdot2C=0{,}21C\\). Dividindo pelo capital aplicado, obtemos \\(\\frac{0{,}21C}{3C}=0{,}07=7\\%\\).\n\nA média simples de \\(8\\%\\) daria pesos iguais às taxas. Como a taxa menor incide sobre o dobro do capital, a média correta fica mais próxima de \\(5\\%\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-33",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 33,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Desvio padrão das notas de quatro bimestres",
+      "instruction": "Consulte a questão 33 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "A tabela da questão 33 está na coluna da direita da página 8. As quatro notas têm média \\(\\bar x=\\frac{6+5+7+6}{4}=6\\).\n\nOs desvios em relação a essa média são \\(0,-1,1,0\\). Seus quadrados somam \\(0+1+1+0=2\\). Como o conjunto cobre os quatro bimestres do ano, usamos o desvio padrão populacional.\n\nA variância é \\(\\frac{2}{4}=\\frac{1}{2}\\). Extraindo a raiz, obtemos \\(\\sigma=\\sqrt{\\frac{1}{2}}=\\frac{\\sqrt{2}}{2}\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-48",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 48,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Mediana em uma distribuição por intervalos",
+      "instruction": "Consulte a questão 48 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Acumulando as frequências das duas primeiras classes, chegamos a \\(15\\%+25\\%=40\\%\\). A classe seguinte, de 4 a menos de 6, eleva a frequência acumulada a \\(80\\%\\) e contém o percentil 50.\n\nPara estimar a mediana, usamos a interpolação linear dentro dessa classe. Ainda faltam \\(50-40=10\\) pontos percentuais, o que corresponde a \\(\\frac{10}{40}=\\frac{1}{4}\\) da frequência da classe.\n\nA amplitude é \\(6-4=2\\). Assim, a estimativa é \\(4+2\\cdot\\frac{1}{4}=4{,}5\\). Sem os dados individuais, o valor exato depende da distribuição dentro da classe.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-47",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 47,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Escalas de medida e dispersão",
+      "instruction": "Consulte a questão 47 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Para interpretar a variância ou o desvio padrão, precisamos que a diferença entre dois valores tenha significado quantitativo. O mesmo vale para o desvio médio, que usa distâncias absolutas.\n\nUma escala nominal só distingue categorias. Uma escala ordinal permite ordenar, mas não garante distâncias iguais entre posições consecutivas. A escala intervalar permite interpretar essas diferenças e é o nível mínimo entre as opções apresentadas.\n\nUma escala de razão também satisfaz essa condição. Não é preciso supor distribuição normal para calcular essas medidas descritivas.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-97",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 97,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Amplitude de um conjunto de idades",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A amplitude mede a distância entre o maior e o menor valor observados. Primeiro identifique os extremos das idades, independentemente de suas frequências.\n\nA menor idade é \\(9\\) anos e a maior é \\(12\\) anos. Assim, a amplitude é \\(12-9=3\\) anos.\n\nO número \\(20\\) indica quantos estudantes participaram do levantamento. Ele representa o tamanho da amostra, e não a diferença entre as idades extremas.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-98",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 98,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Média de idades com frequências diferentes",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Cada idade precisa entrar na soma tantas vezes quantas forem suas ocorrências. As quatro parcelas são \\(5\\cdot9=45\\), \\(11\\cdot10=110\\), \\(3\\cdot11=33\\) e \\(1\\cdot12=12\\).\n\nA soma é \\(45+110+33+12=200\\). Como há \\(20\\) estudantes, a média é \\(\\frac{200}{20}=10\\) anos.\n\nO resultado de \\(10{,}5\\) anos apareceria se cada idade distinta recebesse o mesmo peso. Isso ignora a concentração de alunos com dez anos.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-99",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 99,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Mediana com número par de observações",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Em uma lista ordenada de \\(20\\) idades, as posições centrais são a décima e a décima primeira. A mediana é a média desses dois valores.\n\nAs primeiras cinco posições correspondem à idade de \\(9\\) anos. As onze posições seguintes, da sexta à décima sexta, correspondem a \\(10\\) anos.\n\nOs dois valores centrais coincidem. Portanto, \\(\\operatorname{Md}=\\frac{10+10}{2}=10\\) anos.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-100",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 100,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Inclusão de um valor sem alterar a média",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A soma original é \\(5\\cdot9+11\\cdot10+3\\cdot11+12=200\\). Dividindo por \\(20\\), a média inicial é \\(10\\).\n\nSeja \\(x\\) a idade acrescentada. Manter a média exige \\(\\frac{200+x}{21}=10\\), de onde \\(200+x=210\\) e \\(x=10\\).\n\nEm geral, um único valor novo só preserva a média quando coincide com ela. Neste caso, a idade fica abaixo de \\(12\\) anos.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-101",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 101,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Moda e frequência absoluta",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A moda é o valor que aparece mais vezes. Compare as frequências \\(5,11,3,1\\) associadas, nessa ordem, às idades de \\(9,10,11,12\\) anos.\n\nA maior frequência é \\(11\\) e corresponde à idade de \\(10\\) anos. Logo, essa idade é a única moda.\n\nA idade de \\(12\\) anos é o máximo observado, mas ocorreu apenas uma vez. O máximo e a moda medem características diferentes dos dados.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-37",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 37,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Média aritmética e equalização de despesas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Para dividir as despesas igualmente, calcule a média dos pagamentos. O gasto conjunto é \\(360+420+600=1\\,380\\) reais, de modo que cada pessoa deve arcar com \\(\\frac{1\\,380}{3}=460\\) reais.\n\nQuem pagou menos deve repor as diferenças \\(460-360=100\\) e \\(460-420=40\\) reais.\n\nA soma dos repasses é \\(100+40=140\\) reais. Confira pelo excesso de quem antecipou a maior quantia, \\(600-460=140\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-38",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 38,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Média de inteiros consecutivos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Em cinco inteiros consecutivos, o valor central é a média, pois as diferenças em relação ao centro se cancelam. Assim, \\(M\\) também é inteiro.\n\nNo novo grupo, os números são \\(M,M+1,M+2,M+3,M+4\\). O termo central é \\(M+2\\).\n\nPela fórmula da média, chegamos ao mesmo valor: \\(\\frac{5M+10}{5}=M+2\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-52",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 52,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Máximo condicionado por média e mediana",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "As sete notas conhecidas somam \\(55\\). Como a média dos nove valores é \\(x\\), temos \\(9x=55+x+y\\), logo \\(y=8x-55\\). Portanto, maximizar \\(y\\) equivale a maximizar \\(x\\).\n\nA mediana é o quinto valor na ordem crescente. Cinco notas conhecidas já são menores ou iguais a \\(8\\), logo \\(x\\le8\\). Isso impõe \\(y\\le8\\cdot8-55=9\\).\n\nPara \\(x=8\\) e \\(y=9\\), há quatro notas menores que \\(8\\) e o quinto valor é \\(8\\). A média também é \\(8\\) e vale \\(x<y\\). Assim, o limite \\(9\\) é atingido.\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -2383,6 +3299,86 @@ window.REAL_BANK_B = {
       ],
       "answer": 0,
       "solution": "As linhas da tabela incluem todos os tempos até o limite indicado. Para isolar \\(2<T\\le3\\), subtraia as frequências acumuladas, obtendo \\(90\\%-75\\%=15\\%\\).\n\nSe \\(N\\) é o tamanho da equipe, \\(0{,}15N=39\\), logo \\(N=260\\).\n\nA primeira linha corresponde a \\(45\\%\\) do total. Assim, \\(0{,}45\\cdot260=117\\). Um atalho é observar que \\(45\\%\\) equivale ao triplo de \\(15\\%\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-46",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 46,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Organização de notas por classes",
+      "instruction": "Consulte a questão 46 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Uma distribuição de frequências organiza observações em categorias ou intervalos e indica quantas pertencem a cada grupo.\n\nNo caso das notas escolares agrupadas por classes, primeiro delimitamos intervalos sem sobreposição. Depois contamos os alunos de cada intervalo e, se necessário, dividimos cada contagem pelo total de estudantes.\n\nA alternativa B explicita esse agrupamento. As demais descrevem temas de investigação, sem indicar como as observações seriam classificadas e contadas.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-102",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 102,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Estimativa da média por pontos médios de classes",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Para interpretar o gabarito, use a estimativa usual para dados agrupados. Os pontos médios das classes são \\(1{,}355\\), \\(1{,}455\\), \\(1{,}555\\) e \\(1{,}655\\) metros.\n\nPondere cada ponto médio pela frequência. A soma é \\(2{,}71+8{,}73+12{,}44+6{,}62=30{,}50\\). Dividindo por \\(20\\), a média estimada é \\(1{,}525\\,\\mathrm{m}\\), acima de \\(1{,}50\\,\\mathrm{m}\\).\n\nRessalva importante: as alturas individuais não foram informadas. Se todos estivessem nos limites inferiores das respectivas classes, a média seria \\(1{,}48\\,\\mathrm{m}\\). A tabela permite estimar a média, mas não demonstrar que a média exata fica abaixo do limite.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cebraspe-recife-2023-103",
+      "board": "Cebraspe",
+      "year": 2023,
+      "city": "Recife (PE)",
+      "role": "Professor II – Disciplina: Matemática",
+      "exam": "SEDUC/Recife • Cargo 9 • 11/06/2023",
+      "number": 103,
+      "source": "https://cdn.cebraspe.org.br/concursos/seduc_recife_23_professor/arquivos/829_SEDUC_RECIFE_23_009_01.PDF#page=4",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/SEDUC_RECIFE_23_PROFESSOR/arquivos/GAB_DEFINITIVO_829_SEDUC_RECIFE_23_009_01.PDF#page=1",
+      "topic": "Conversão de frequência absoluta em relativa",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Some as frequências das quatro classes. O total é \\(2+6+8+4=20\\) estudantes.\n\nNa última faixa há \\(4\\) estudantes. A frequência relativa simples é \\(\\frac{4}{20}=0{,}20\\), ou \\(20\\%\\).\n\nComo \\(0{,}20<0{,}30\\), a comparação apresentada procede. Acumular as frequências até a última linha daria \\(100\\%\\), outra medida.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }

@@ -434,6 +434,98 @@ window.REAL_BANK_A = {
       "solution": "Comece pelos grupos maiores. A divisão \\(57=3\\cdot15+12\\) exige três símbolos de maior valor.\n\nDo resto, retire um grupo de sete, pois \\(12=1\\cdot7+5\\). A seguir, \\(5=1\\cdot3+2\\) deixa duas unidades simples.\n\nA ordem das quantidades de símbolos, do maior para o menor, é \\((3,1,1,2)\\). A verificação dá \\(45+7+3+2=57\\). Além da soma, a regra de agrupamento precisa ser respeitada.\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-21",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 21,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=5",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Critério de divisibilidade por nove",
+      "instruction": "Consulte a questão 21 na página 5 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Um número inteiro é divisível por 9 quando a soma de seus algarismos é múltipla de 9. Os cinco algarismos conhecidos somam \\(3+7+2+1+9=22\\).\n\nO algarismo desconhecido \\(n\\) pode variar de 0 a 9. Assim, a soma \\(22+n\\) deve estar entre 22 e 31.\n\nO único múltiplo de 9 nesse intervalo é 27. Portanto, \\(n=27-22=5\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-31",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 31,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=5",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Limites para a cardinalidade da união",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Pela inclusão e exclusão, \\(|A\\cup B|=12+18-|A\\cap B|\\). A interseção pode ter de zero a doze elementos.\n\nO maior total ocorre quando os conjuntos são disjuntos e vale \\(30\\). O menor ocorre quando o menor conjunto está contido no maior e vale \\(18\\). Logo, \\(18\\le |A\\cup B|\\le30\\).\n\nA banca escolheu o limite superior atingível. Há uma nuance: dizer que há pelo menos \\(12\\) elementos também é verdadeiro como desigualdade fraca, mas \\(12\\) não é o mínimo possível.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-45",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 45,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Divisibilidade e expoentes de um cubo perfeito",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "As alternativas indicam que a banca procura o menor múltiplo positivo. Se o zero fosse admitido, ele também satisfaria a condição. Como \\(18=2\\cdot3^2\\), o múltiplo procurado precisa conter pelo menos uma potência de dois e duas de três, contadas as multiplicidades.\n\nSe um primo tem expoente \\(e\\) em \\(N\\), em \\(N^2\\) ele tem expoente \\(2e\\). Para que \\(3\\) divida \\(2e\\), deve dividir \\(e\\). Assim, o menor expoente admissível para cada um dos dois primos é \\(3\\).\n\nObtemos \\(N=2^3\\cdot3^3=216\\). A soma pedida é \\(2+1+6=9\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "2": [
@@ -715,6 +807,97 @@ window.REAL_BANK_A = {
       "solution": "Uma solução de \\(f(x)=g(x)\\) é uma abscissa na qual os gráficos apresentam a mesma altura.\n\nA figura mostra duas interseções distintas, uma sobre \\(x=a\\) e outra sobre \\(x=b\\). Como \\(a<b\\), já temos duas soluções. Isso basta para descartar a unicidade.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-39",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 39,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Período sob mudança de escala horizontal",
+      "instruction": "Consulte a questão 39 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Se \\(\\ell\\) é um período de \\(f\\), então \\(f(u+\\ell)=f(u)\\) para todo argumento admissível \\(u\\).\n\nAo substituir \\(x\\) por \\(x+T\\) em \\(g\\), seu argumento passa a ser \\(k(x+T)+m=kx+m+kT\\). Queremos que o acréscimo \\(kT\\) seja igual a \\(\\ell\\).\n\nComo \\(k>0\\), podemos escolher \\(T=\\frac{\\ell}{k}\\). Assim, \\(g(x+T)=f(kx+m+\\ell)=g(x)\\). A translação \\(m\\) não muda o período.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-45",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 45,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=10",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Domínio e imagem de uma soma de radicais",
+      "instruction": "Consulte a questão 45 na página 10 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "No caderno, a função é interpretada como \\(f(x)=\\sqrt{x}+\\sqrt{x^2-1}\\). Para as duas raízes serem reais, precisamos de \\(x\\ge0\\) e \\(x^2-1\\ge0\\).\n\nA segunda condição admite \\(x\\le-1\\) ou \\(x\\ge1\\). Intersectando com a primeira, obtemos o domínio \\([1,+\\infty)\\).\n\nNesse intervalo, as duas parcelas são contínuas e crescentes. O menor valor é \\(f(1)=1\\), e a função cresce sem limite. Pela continuidade, a imagem também é \\([1,+\\infty)\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-41",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 41,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Imagem de função racional composta com seno",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "No intervalo indicado, \\(u=\\operatorname{sen}x\\) percorre \\([0,1]\\). A expressão da função pode ser reescrita como \\(\\frac{2-7u}{4+u}=-7+\\frac{30}{4+u}\\).\n\nÀ medida que \\(u\\) aumenta, o denominador positivo aumenta e a fração diminui. O mínimo ocorre em \\(u=1\\) e o máximo em \\(u=0\\).\n\nCalculando nessa ordem, o mínimo é \\(\\frac{2-7}{5}=-1\\) e o máximo é \\(\\frac24=\\frac12\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "3": [
@@ -961,6 +1144,67 @@ window.REAL_BANK_A = {
       ],
       "answer": 1,
       "solution": "Escreva a entrada como \\(x=\\pi+t\\). Então \\(f(\\pi+t)=\\frac{t^2}{2}+\\sqrt{2}\\).\n\nAo substituir \\(t\\) por \\(-t\\), o quadrado permanece igual. Consequentemente, \\(f(\\pi-t)=f(\\pi+t)\\) para todo \\(t\\) real.\n\nPara \\(t=\\sqrt[3]{7}\\), o ponto simétrico é \\(\\pi+\\sqrt[3]{7}\\). A reflexão ocorre em torno de \\(x=\\pi\\), por isso simplesmente trocar o sinal da entrada não resolve.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-24",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 24,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=6",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Inversa de uma composição de funções afins",
+      "instruction": "Consulte a questão 24 na página 6 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Primeiro determinamos a função composta. Ao substituir \\(g(x)=3x+1\\) na expressão de \\(f\\), obtemos \\(f(g(x))=2(3x+1)-5=6x-3\\).\n\nCalcular a inversa em 3 equivale a procurar a entrada cuja saída é 3. Resolvemos \\(6x-3=3\\), logo \\(6x=6\\) e \\(x=1\\).\n\nA verificação direta dá \\(g(1)=4\\) e \\(f(4)=3\\). Assim, \\((f\\circ g)^{-1}(3)=1\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-57",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 57,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Desigualdades estritas e pontos inteiros de uma parábola",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Completando o quadrado, temos \\(y=(x-2)^2+1\\). A condição \\(2<y<10\\) equivale a \\(1<(x-2)^2<9\\).\n\nPara \\(x\\) inteiro, o único quadrado estritamente entre \\(1\\) e \\(9\\) é \\(4\\). Assim, \\(x-2=\\pm2\\), dando \\(x=0\\) ou \\(x=4\\).\n\nEm ambos os casos, \\(y=5\\). Há dois pontos válidos. Os pontos nas retas de fronteira ficam de fora pelas desigualdades estritas.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1425,6 +1669,98 @@ window.REAL_BANK_A = {
       "solution": "Como \\(2\\) é raiz, o fator linear é \\(x-2\\). A divisão sintética com os coeficientes \\(12,-25,1,2\\) fornece \\(12,-1,-1\\) e resto nulo.\n\nO quociente \\(12x^2-x-1\\) tem como raízes os outros dois valores procurados. Pelas relações de Viète, o produto é o termo constante dividido pelo coeficiente líder.\n\nO resultado é \\(-\\frac{1}{12}\\). Usar diretamente o termo constante só funcionaria se o quociente fosse mônico.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-23",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 23,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=6",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Concavidade, interceptos e extremo de uma parábola",
+      "instruction": "Consulte a questão 23 na página 6 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "A parábola do caderno tem concavidade para cima. Isso implica \\(a>0\\) e faz do vértice um ponto de mínimo.\n\nO gráfico cruza o eixo horizontal em dois pontos distintos, de modo que \\(\\Delta=b^2-4ac>0\\). O cruzamento com o eixo vertical ocorre abaixo da origem, logo \\(c=f(0)<0\\).\n\nA função cresce sem limite quando \\(x\\) aumenta. Portanto, a afirmação falsa é a que atribui um máximo à função.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-48",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 48,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Variação de uma função linear",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Escreva \\(f(t)=at\\). A diferença entre duas imagens vale o coeficiente \\(a\\) multiplicado pela diferença entre as entradas.\n\nAssim, \\(f(7)-f(3)=4a=10\\), o que determina \\(a=\\frac52\\).\n\nA diferença solicitada é \\(f(15)-f(5)=10a=25\\). Também se pode multiplicar o incremento inicial pela razão \\(\\frac{10}{4}\\) entre os dois intervalos.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-53",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 53,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Leitura de raízes e multiplicidades no gráfico",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "O gráfico atravessa o eixo horizontal em \\(-1\\) e toca esse eixo em \\(3\\) sem trocar de sinal. O primeiro zero tem multiplicidade ímpar e o segundo, par.\n\nComo o grau é três e o coeficiente líder é um, só há a possibilidade \\(P(x)=(x+1)(x-3)^2\\).\n\nPara obter a soma pedida sem expandir, observe que \\(P(1)=1+a+b+c\\). Como \\(P(1)=2\\cdot4=8\\), segue que \\(a+b+c=7\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "5": [
@@ -1725,6 +2061,128 @@ window.REAL_BANK_A = {
       ],
       "answer": 3,
       "solution": "Cada avanço de três unidades na variável independente multiplica a grandeza por \\(1+0{,}20=1{,}20\\).\n\nUm avanço de seis unidades contém \\(\\frac{6}{3}=2\\) etapas. O fator acumulado é \\(1{,}20^2=1{,}44\\).\n\nSubtraindo a parcela inicial, obtemos \\(1{,}44-1=0{,}44=44\\%\\). A simples soma das taxas desconsideraria que a segunda incide sobre o valor já aumentado.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-22",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 22,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=6",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Composição de exponencial e logaritmo",
+      "instruction": "Consulte a questão 22 na página 6 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "Na composição, aplicamos primeiro a função interna. A notação do caderno para a segunda função representa o logaritmo na base 2. Assim, \\(g(5)=\\log_2 5\\).\n\nSe \\(t=\\log_2 5\\), a definição de logaritmo dá \\(2^t=5\\).\n\nAo aplicar a função externa, obtemos \\(f(g(5))=2^{\\log_2 5}=5\\). O cancelamento vale porque a base é a mesma e o argumento é positivo.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-25",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 25,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=6",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Equação exponencial com expoentes deslocados",
+      "instruction": "Consulte a questão 25 na página 6 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Reescrevemos as potências com o fator comum \\(2^x\\). As identidades necessárias são \\(2^{x+1}=2\\cdot2^x\\) e \\(2^{x-2}=\\frac{2^x}{4}\\).\n\nA equação fica \\(\\left(10-\\frac34-1\\right)2^x=33\\). O coeficiente é \\(\\frac{33}{4}\\), de modo que \\(2^x=4=2^2\\).\n\nA solução é \\(x=2\\), mas a prova pede o cubo desse número. O resultado é \\(2^3=8\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-39",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 39,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Fator de crescimento exponencial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Reescreva a expressão como \\(P(t)=15\\cdot2^2\\cdot2^t=60\\cdot2^t\\). O coeficiente \\(60\\) representa o valor inicial.\n\nAvançar uma hora eleva o expoente em uma unidade. Assim, \\(P(t+1)=60\\cdot2^t\\cdot2=2P(t)\\).\n\nO fator de crescimento é \\(2\\). A população dobra a cada hora, o que equivale a um aumento de \\(100\\%\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-55",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 55,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Logaritmo de um quociente de monômios",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Os argumentos dos dois logaritmos dados são positivos. Podemos dividir o primeiro pelo segundo e aplicar a regra do quociente.\n\nA simplificação fornece \\(\\frac{a^2b^2}{ab^3}=\\frac ab\\). Portanto, \\(\\log_{10}\\left(\\frac ab\\right)=\\log_{10}(a^2b^2)-\\log_{10}(ab^3)=6-5=1\\).\n\nA divisão direta é útil porque dispensa supor que \\(a\\) e \\(b\\) sejam positivos individualmente. Se ambos forem negativos, o quociente continua positivo.\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -2092,6 +2550,67 @@ window.REAL_BANK_A = {
       "solution": "Subtraia a parte inteira. O restante é \\(0{,}32=\\frac{8}{25}\\), que corresponde ao inverso do denominador externo.\n\nInvertendo, \\(3+\\frac{1}{\\lambda}=\\frac{25}{8}\\). Como \\(3=\\frac{24}{8}\\), sobra \\(\\frac{1}{\\lambda}=\\frac{1}{8}\\).\n\nLogo, \\(\\lambda=8=2^3\\). Trata-se de cubo perfeito. Como \\(2^2<8<3^2\\), não é quadrado perfeito.\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-34",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 34,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Contagem de divisores pares",
+      "instruction": "Consulte a questão 34 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Fatorando em primos, obtemos \\(430=2\\cdot5\\cdot43\\). Cada fator aparece com expoente 1.\n\nUm divisor positivo par deve conter o fator 2. Os fatores 5 e 43 podem ser escolhidos ou descartados independentemente.\n\nHá \\(1\\cdot2\\cdot2=4\\) possibilidades. Os divisores pares são \\(2,10,86,430\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-36",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 36,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Condição de integridade em função racional",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Para \\(\\frac{48}{x+5}\\) ser inteiro, o denominador precisa ser um divisor inteiro não nulo de \\(48\\). Cada divisor \\(d\\) determina uma única entrada \\(x=d-5\\).\n\nA decomposição \\(48=2^4\\cdot3\\) fornece \\((4+1)(1+1)=10\\) divisores positivos, pelas escolhas dos expoentes.\n\nHá também dez divisores negativos. Assim, existem \\(20\\) entradas possíveis. O valor \\(x=-5\\) já foi excluído pela condição de denominador não nulo.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "7": [
@@ -2414,6 +2933,37 @@ window.REAL_BANK_A = {
       ],
       "answer": 0,
       "solution": "Compare os lados menores e depois os maiores. Do primeiro para o segundo retângulo, obtemos os fatores \\(\\frac21=2\\) e \\(\\frac42=2\\).\n\nOs quatro ângulos de cada figura são retos e os lados correspondentes são proporcionais. Essas duas condições garantem a semelhança com razão linear \\(2\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-46",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 46,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Ângulos de triângulo dados por soma e diferença",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Os dois ângulos destacados somam \\(\\frac53\\cdot90^\\circ=150^\\circ\\). Logo, o terceiro mede \\(180^\\circ-150^\\circ=30^\\circ\\).\n\nSendo \\(x\\) o maior dos dois primeiros, o outro é \\(x-70^\\circ\\). Então \\(2x-70^\\circ=150^\\circ\\), de onde \\(x=110^\\circ\\).\n\nOs ângulos são \\(30^\\circ\\), \\(40^\\circ\\) e \\(110^\\circ\\). O maior é o obtuso.\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -2774,6 +3324,68 @@ window.REAL_BANK_A = {
       "solution": "O contorno reúne dois arcos e dois segmentos retos. Cada arco de meia volta tem comprimento \\(\\pi r\\), metade da circunferência completa.\n\nOs arcos juntos medem \\((8+6)\\pi=14\\pi\\) metros. Cada segmento de ligação mede a diferença dos raios, \\(8-6=2\\) metros.\n\nUsando \\(\\pi=3\\) conforme a instrução da prova, o perímetro vale \\(14\\cdot3+2\\cdot2=46\\,\\mathrm{m}\\). Embora seja interno, o arco menor também integra o contorno.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-40",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 40,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Comprimento de corda e ponto médio do arco",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Seja \\(H\\) o ponto médio da corda \\(AB\\) e \\(O\\) o centro. A mediatriz da corda contém \\(O\\) e \\(M\\), e \\(HB=5\\,\\mathrm{cm}\\).\n\nNo triângulo retângulo \\(OHB\\), temos \\(OH=\\sqrt{13^2-5^2}=12\\,\\mathrm{cm}\\). Como \\(M\\) pertence ao arco menor, \\(HM=13-12=1\\,\\mathrm{cm}\\).\n\nAplicando Pitágoras ao triângulo \\(MHB\\), obtemos \\(MB=\\sqrt{1^2+5^2}=\\sqrt{26}\\,\\mathrm{cm}\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-49",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 49,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Ângulo formado por duas tangentes",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Os arcos estão na razão \\(3:7\\). Como a volta completa mede \\(360^\\circ\\), cada uma das dez partes corresponde a \\(36^\\circ\\). O arco menor mede \\(108^\\circ\\).\n\nTrace os raios até os pontos de tangência. Cada raio forma um ângulo reto com a tangente. O quadrilátero formado pelo centro, os dois contatos e o ponto externo tem soma angular de \\(360^\\circ\\).\n\nLogo, o ângulo externo procurado mede \\(360^\\circ-90^\\circ-90^\\circ-108^\\circ=72^\\circ\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "9": [
@@ -3083,6 +3695,97 @@ window.REAL_BANK_A = {
       ],
       "answer": 4,
       "solution": "As medidas horizontais indicam diâmetros. Assim, os raios externos são \\(R=20\\) e \\(r=15\\), e o raio do furo é \\(6\\), em centímetros.\n\nO volume do tronco é \\(V=\\frac{\\pi h(R^2+Rr+r^2)}{3}\\). Substituindo, obtemos \\(12\\pi(400+300+225)=11\\,100\\pi\\,\\mathrm{cm}^3\\).\n\nO cilindro ocupa \\(36\\pi\\cdot6^2=1\\,296\\pi\\,\\mathrm{cm}^3\\). A diferença é \\(9\\,804\\pi\\,\\mathrm{cm}^3\\), pouco acima de \\(9\\,800\\pi\\,\\mathrm{cm}^3\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-35",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 35,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Área total de uma pirâmide quadrangular regular",
+      "instruction": "Consulte a questão 35 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Na interpretação de pirâmide regular usada pela banca, o pé da altura coincide com o centro do quadrado. A distância desse centro ao ponto médio de uma aresta da base é \\(\\frac{6}{2}=3\\,\\mathrm{cm}\\).\n\nO apótema lateral é a hipotenusa do triângulo de catetos 3 e 4. Logo, \\(g=\\sqrt{3^2+4^2}=5\\,\\mathrm{cm}\\).\n\nCada face triangular tem área \\(\\frac{6\\cdot5}{2}=15\\,\\mathrm{cm}^2\\). Somando a base às quatro faces, obtemos \\(6^2+4\\cdot15=96\\,\\mathrm{cm}^2\\). Sem a hipótese de regularidade, a altura e a base, sozinhas, não determinariam a área lateral.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-ira-2022-01-33",
+      "board": "Instituto Consulpam",
+      "year": 2022,
+      "city": "Irauçuba – CE",
+      "role": "19 – Professor do Ensino Fundamental – Matemática",
+      "exam": "Concurso Público 001/2022 • Prova 01",
+      "number": 33,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/89640/consulpam-2022-prefeitura-de-iraucuba-ce-professor-de-ensino-fundamental-matematica-gabarito.pdf#page=33",
+      "topic": "Volume de um cilindro com extremidades hemisféricas",
+      "instruction": "Consulte a questão 33 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial retificado (página 33).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "A parte cilíndrica tem área da base \\(\\pi r^2\\) e altura de 8 metros. Seu volume é \\(8\\pi r^2\\).\n\nOs dois hemisférios de mesmo raio, juntos, têm o volume de uma esfera inteira, \\(\\frac{4}{3}\\pi r^3\\).\n\nSomando e colocando o fator comum em evidência, obtemos \\(V(r)=8\\pi r^2+\\frac{4}{3}\\pi r^3=\\frac{4\\pi r^2(r+6)}{3}\\), em metros cúbicos.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-42",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 42,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Distância do centro de um cubo a uma aresta",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Considere o cubo com centro na origem e arestas paralelas aos eixos coordenados. A distância do centro a cada face é \\(\\frac a2\\).\n\nO ponto médio de uma das arestas pode ser representado por \\(\\left(0,\\frac a2,\\frac a2\\right)\\). Só duas coordenadas contribuem para a distância.\n\nPor Pitágoras, \\(d=\\sqrt{\\frac{a^2}{4}+\\frac{a^2}{4}}=\\frac{a\\sqrt2}{2}\\). A metade da diagonal espacial levaria a um vértice.\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -3427,6 +4130,159 @@ window.REAL_BANK_A = {
       ],
       "answer": 2,
       "solution": "A variação vertical é \\(11-5=6\\), e a horizontal é \\(4-2=2\\). O coeficiente angular é \\(\\frac{6}{2}=3\\).\n\nPela forma ponto-inclinação, \\(y-5=3(x-2)\\), logo \\(y=3x-1\\).\n\nPara \\(x=7\\), a ordenada é \\(3\\cdot7-1=20\\). O par \\((7,20)\\) pertence à reta. A subtração de uma unidade distingue a expressão correta de \\(y=3x\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-37",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 37,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=8",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Mediana de um triângulo no plano cartesiano",
+      "instruction": "Consulte a questão 37 na página 8 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "A mediana que parte de \\(A\\) termina no ponto médio de \\(BC\\). Fazemos a média das coordenadas de \\(B\\) e \\(C\\) separadamente.\n\nO ponto médio é \\(M=\\left(\\frac{4+0}{2},\\frac{-2+4}{2}\\right)=(2,1)\\).\n\nAs diferenças entre as coordenadas de \\(A\\) e \\(M\\) são 1 e 4. Pelo teorema de Pitágoras, \\(AM=\\sqrt{1^2+4^2}=\\sqrt{17}\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-qua-2019-01-39",
+      "board": "Instituto Consulpam",
+      "year": 2019,
+      "city": "Quadra – SP",
+      "role": "13 – Professor de Matemática",
+      "exam": "Concurso Público 001/2018 • Prova 01",
+      "number": 39,
+      "source": "https://arquivos.qconcursos.com/prova/arquivo_prova/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-prova.pdf#page=9",
+      "keySource": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/61093/consulpam-2019-prefeitura-de-quadra-sp-professor-de-matematica-gabarito.pdf#page=25",
+      "topic": "Abscissas determinadas pela distância",
+      "instruction": "Consulte a questão 39 na página 9 da prova 01. O Qconcursos hospeda cópias do caderno e do gabarito oficial após os recursos (página 25).",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "solution": "A diferença das ordenadas vale \\(3-4=-1\\). Já a diferença das abscissas é \\(m-1\\).\n\nElevando a distância ao quadrado, obtemos \\((m-1)^2+(-1)^2=2\\), que se reduz a \\((m-1)^2=1\\).\n\nHá duas possibilidades, \\(m-1=1\\) e \\(m-1=-1\\). Os valores de \\(m\\) são \\(2\\) e \\(0\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-35",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 35,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=6",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Reflexão de um ponto em uma reta vertical",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "A reflexão em torno de uma reta vertical preserva a ordenada. Portanto, a nova ordenada continua sendo \\(-2015\\).\n\nO ponto médio do segmento entre o ponto original e sua imagem precisa estar sobre o eixo de reflexão. Logo, \\(\\frac{2014+x_1}{2}=-1\\).\n\nResolvendo, \\(x_1=-2-2014=-2016\\). A imagem é \\((-2016,-2015)\\). Apenas trocar o sinal da abscissa corresponderia a refletir no eixo vertical que passa pela origem.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-47",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 47,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Área determinada por interseção de retas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Escolha o canto inferior esquerdo como origem. Assim, \\(A=(0,x)\\), \\(B=(2x,x)\\) e a linha divisória dos quadrados fica na abscissa \\(x\\).\n\nUsando \\(u,v\\) para as coordenadas, os segmentos que se cruzam em \\(C\\) estão sobre \\(v=x-\\frac u2\\) e \\(v=u-x\\). A igualdade dá \\(u=\\frac{4x}{3}\\) e \\(v=\\frac x3\\).\n\nA altura até \\(AB\\) vale \\(x-\\frac x3=\\frac{2x}{3}\\). Como a base mede \\(2x\\), a área é \\(\\frac12\\cdot2x\\cdot\\frac{2x}{3}=\\frac{2x^2}{3}\\,\\mathrm{cm}^2\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-am-2014-50",
+      "board": "FGV",
+      "year": 2014,
+      "city": "Amazonas",
+      "role": "Professor – Matemática (20h)",
+      "exam": "SEDUC/AM • 31/08/2014 • Tipo 1, branca",
+      "number": 50,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_professor_20_e_40h_-_matematica_tipo01.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_%28ok%29.pdf#page=77",
+      "topic": "Simetrias em relação aos eixos e à bissetriz",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "As reflexões nos eixos permitem escolher independentemente o sinal de cada coordenada. De \\((3,5)\\) obtemos os quatro pares \\((\\pm3,\\pm5)\\).\n\nA reflexão em \\(y=x\\) troca as coordenadas, produzindo também os quatro pares \\((\\pm5,\\pm3)\\). Como os módulos são diferentes e não nulos, os oito pontos são distintos.\n\nQualquer uma das três reflexões leva esses pontos a outros do mesmo conjunto. Portanto, os oito são necessários e suficientes.\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
