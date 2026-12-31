@@ -201,6 +201,131 @@ window.REAL_BANK_B = {
       "solution": "Os dois ângulos são positivos e a soma vale \\(90^\\circ\\). Assim, \\(0^\\circ<\\alpha<90^\\circ\\).\n\nA tangente pode ser escrita como \\(\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}\\). O denominador é estritamente positivo em todo esse intervalo.\n\nA divisão é válida para qualquer ângulo permitido. O caso problemático de \\(90^\\circ\\) foi excluído pela positividade de \\(\\beta\\).\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-teu-2023-01-31",
+      "board": "Instituto Consulpam",
+      "year": 2023,
+      "city": "Teutônia – RS",
+      "role": "18 – Professor Anos Finais – Matemática",
+      "exam": "Concurso Público 001/2023 • Prova 01",
+      "number": 31,
+      "source": "https://questoes.grancursosonline.com.br/questoes-de-concursos/matematica-403825/3168739",
+      "keySource": "https://teutonia.rs.gov.br/site/arquivo/download/table/edital/id/25167/prefix/original#page=35",
+      "topic": "Altura por observação de lados opostos",
+      "instruction": "Consulte a questão 31 da prova 01 no Gran Questões. A página pode solicitar verificação de segurança. O gabarito oficial está na página 35 do PDF da prefeitura.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Seja \\(h\\) a altura total e sejam \\(u\\) e \\(v\\) as distâncias horizontais dos observadores à base da edificação. Como eles estão em lados opostos, \\(u+v=1\\,350\\).\n\nUsando a tangente, obtemos \\(\\frac hu=\\tan45^\\circ=1\\) e \\(\\frac hv=\\tan30^\\circ=\\frac1{\\sqrt3}\\). Logo, \\(u=h\\) e \\(v=h\\sqrt3\\).\n\nPortanto, \\(h=\\frac{1\\,350}{1+\\sqrt3}\\). Com a aproximação indicada na prova, \\(h\\approx\\frac{1\\,350}{2{,}7}=500\\,\\mathrm m\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-41",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 41,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Seno de uma soma de ângulos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Da condição \\(3+2\\operatorname{sen}(2a)=5\\), obtemos \\(\\operatorname{sen}(2a)=1\\). Pela identidade fundamental, \\(\\cos^2(2a)=1-1^2=0\\).\n\nAo substituir o argumento da função, o ângulo passa a ser \\(2(a+\\frac{\\pi}{4})=2a+\\frac{\\pi}{2}\\). O seno desse ângulo é \\(\\cos(2a)=0\\).\n\nA parcela oscilatória se anula e o resultado é \\(3+2\\cdot0=3\\). A duplicação do deslocamento é essencial.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-45",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 45,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Distância de um ponto à reta e número de construções",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Projete \\(B\\) perpendicularmente em \\(r\\). O triângulo retângulo formado tem hipotenusa de \\(10\\,\\mathrm{cm}\\) e ângulo de \\(30^\\circ\\). A distância de \\(B\\) à reta vale \\(10\\operatorname{sen}30^\\circ=5\\,\\mathrm{cm}\\).\n\nOs possíveis pontos \\(C\\) são as interseções de uma circunferência de centro \\(B\\) com a reta. Para raio igual à distância há uma tangência. Acima dela, há duas interseções.\n\nComo \\(7>5\\), existem duas construções para o comprimento de \\(7\\,\\mathrm{cm}\\). O mesmo vale para \\(12\\,\\mathrm{cm}\\), o que descarta a hipótese de unicidade nesse caso.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-53",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 53,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Projeção vertical de um segmento inclinado",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A parte que preserva a inclinação mede \\(12-4=8\\,\\mathrm{m}\\). A altura da articulação é o cateto oposto ao ângulo com a horizontal.\n\nUse o seno fornecido. A altura vale \\(8\\operatorname{sen}80^\\circ\\approx8\\cdot0{,}98=7{,}84\\,\\mathrm{m}\\).\n\nO trecho solto desce verticalmente, de modo que se subtrai seu comprimento inteiro. A ponta fica a \\(7{,}84-4=3{,}84\\,\\mathrm{m}\\) do piso.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "12": [
@@ -328,6 +453,206 @@ window.REAL_BANK_B = {
       "solution": "Pela complementaridade, \\(\\sin\\alpha=\\cos\\beta\\) e \\(\\cos\\alpha=\\sin\\beta\\). Os senos e cossenos dos dois ângulos são positivos.\n\nDividindo as igualdades, \\(\\tan\\alpha=\\frac{\\cos\\beta}{\\sin\\beta}=\\frac1{\\tan\\beta}\\).\n\nGeometricamente, os dois catetos trocam de papel ao mudarmos o ângulo de referência. Por isso as razões são recíprocas.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-teu-2023-01-34",
+      "board": "Instituto Consulpam",
+      "year": 2023,
+      "city": "Teutônia – RS",
+      "role": "18 – Professor Anos Finais – Matemática",
+      "exam": "Concurso Público 001/2023 • Prova 01",
+      "number": 34,
+      "source": "https://questoes.grancursosonline.com.br/questoes-de-concursos/matematica-403825/3168919",
+      "keySource": "https://teutonia.rs.gov.br/site/arquivo/download/table/edital/id/25167/prefix/original#page=35",
+      "topic": "Segmentos que contêm dois pontos",
+      "instruction": "Consulte a questão 34 da prova 01 no Gran Questões. A página pode solicitar verificação de segurança. O gabarito oficial está na página 35 do PDF da prefeitura.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Dois pontos distintos determinam uma única reta. Fixar os pontos como extremidades determina também um único segmento, mas a questão pergunta pelos segmentos que passam por ambos.\n\nNa reta determinada por \\(A\\) e \\(B\\), escolha um ponto \\(P\\) antes de \\(A\\) e um ponto \\(Q\\) depois de \\(B\\), na ordem \\(P,A,B,Q\\). O segmento \\(\\overline{PQ}\\) contém os dois pontos dados em seu interior.\n\nMantendo \\(P\\) fixo, podemos escolher infinitas posições para \\(Q\\) além de \\(B\\). Cada escolha produz um segmento diferente.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-29",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 29,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Perímetro e diagonal de um retângulo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Se o lado menor é \\(x\\), o maior é \\(x+10\\). Metade do perímetro dá \\(x+(x+10)=50\\), logo \\(2x=40\\).\n\nOs lados medem \\(20\\,\\mathrm{cm}\\) e \\(30\\,\\mathrm{cm}\\). A diagonal é a hipotenusa do triângulo formado por esses lados.\n\nPor Pitágoras, \\(d=\\sqrt{20^2+30^2}=\\sqrt{100\\cdot13}=10\\sqrt{13}\\,\\mathrm{cm}\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-43",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 43,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Investigação de propriedades de quadriláteros na malha",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "No desenho, acompanhe as direções das arestas de \\(B\\) na malha. Cada lado tem um lado oposto paralelo. Isso caracteriza um paralelogramo.\n\nEm um paralelogramo, dois ângulos consecutivos são suplementares. Como os opostos são suplementos de um mesmo ângulo, possuem a mesma medida.\n\nO retângulo da malha, com quatro ângulos retos, já refuta a afirmação de que todo paralelogramo teria ângulos agudos e obtusos. A conclusão válida é a referente a \\(B\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-53",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 53,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=2",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Inclinação de reta entre dois pontos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Em unidades de quarteirão, a origem é \\((0,0)\\) e o destino é \\((-2,3)\\). O deslocamento horizontal é negativo porque o destino fica a oeste.\n\nO coeficiente angular vale \\(m=\\frac{3-0}{-2-0}=-\\frac32=-1{,}5\\). A reta desce quando percorrida da esquerda para a direita. O valor indicado tem sinal positivo.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-74",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 74,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=5",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Tangente perpendicular ao raio",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O raio que une a origem ao centro tem coeficiente angular \\(m_r=\\frac{30}{40}=\\frac34\\). A tangente é perpendicular ao raio no ponto de contato.\n\nComo nenhuma das duas retas é vertical, \\(m_r m_t=-1\\). Assim, \\(m_t=-\\frac43\\). A tangente passa pela origem e tem equação \\(y=-\\frac43x\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-112",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 112,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Escala de áreas em esferas semelhantes",
+      "q": "Julgue os itens a seguir, acerca de um reservatório de gás que tem a forma de uma esfera de \\(10\\) m de raio.\n\nUm reservatório esférico que tem raio igual à metade do raio do reservatório original terá área de superfície igual à metade da área da superfície do reservatório original.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Duas esferas são semelhantes. Se o raio é multiplicado por \\(k\\), a superfície é multiplicada por \\(k^2\\).\n\nAqui \\(k=\\frac12\\), logo \\(S'=\\frac14S\\). Diretamente, com raio de \\(5\\) metros a área é \\(4\\pi\\cdot5^2=100\\pi\\,\\mathrm{m}^2\\), um quarto dos \\(400\\pi\\,\\mathrm{m}^2\\) iniciais.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-canaa-2025-58",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 58,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Escala linear e conversão de áreas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Na escala dada, \\(1\\,\\mathrm{cm}\\) no desenho representa \\(5\\,000\\,\\mathrm{cm}=50\\,\\mathrm{m}\\) no terreno.\n\nPara cada centímetro quadrado desenhado, o quadrado correspondente no terreno mede \\(50\\cdot50=2\\,500\\,\\mathrm{m}^2\\). A conversão afeta as duas dimensões.\n\nPortanto, a área procurada é \\(4\\cdot2\\,500=10\\,000\\,\\mathrm{m}^2\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "13": [
@@ -479,6 +804,99 @@ window.REAL_BANK_B = {
       ],
       "answer": 0,
       "solution": "A primeira fileira já está a \\(1\\) metro da borda. Cada nova fileira acrescenta \\(1{,}5\\) metro à posição da anterior.\n\nA trigésima fileira está a \\(30-1=29\\) intervalos da primeira. A posição é \\(a_{30}=a_1+29r\\).\n\nSubstituindo, \\(a_{30}=1+29\\cdot1{,}5=44{,}5\\,\\mathrm m\\). Usar trinta intervalos levaria à fileira seguinte.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-26",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 26,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Termo central de uma progressão de ímpares",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Ímpares consecutivos estão separados por duas unidades. Se o termo central é \\(c\\), os outros quatro são \\(c\\pm2\\) e \\(c\\pm4\\).\n\nOs deslocamentos se cancelam na soma. Assim, \\(5c=265\\) e \\(c=53\\).\n\nNa ordem decrescente, o quarto lugar está uma posição depois do centro. Ele corresponde a \\(53-2=51\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-39",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 39,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Número de termos e termo médio de uma PA",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Em uma progressão aritmética, \\(a_n=a_1+(n-1)r\\). Substituindo os dados, \\(255=45+7(n-1)\\).\n\nA divisão \\(\\frac{255-45}{7}=30\\) conta os intervalos. Incluindo o termo inicial, há \\(31\\) termos.\n\nO centro ocupa a posição \\(16\\). Seu valor é \\(45+15\\cdot7=150\\), também igual à média dos extremos.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-44",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 44,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Produtos de termos de uma PG",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Escreva \\(a_n=a_1q^{n-1}\\) para os índices positivos. O produto \\(a_i a_j=a_1^2q^{i+j-2}\\) depende da soma dos índices.\n\nComo \\(2+7=3+6=9\\), os dois produtos envolvidos valem \\(a_1^2q^7\\). Não é preciso dividir por nenhum termo da sequência.\n\nA mesma regra não se estende às somas. Por exemplo, para \\(a_1=1\\) e \\(q=2\\), temos \\(a_5+a_8=144\\) e \\(a_3+a_{10}=516\\).\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -653,6 +1071,68 @@ window.REAL_BANK_B = {
       "solution": "A matriz tem determinante \\(2\\cdot2-3\\cdot3=-5\\), o que garante a existência da inversa.\n\nPara uma matriz de ordem dois, troque os elementos da diagonal principal e inverta o sinal dos demais. Divida essa matriz pelo determinante. Resulta \\(A^{-1}=-\\frac15\\begin{pmatrix}2&-3\\\\-3&2\\end{pmatrix}\\).\n\nA matriz apresentada tem o sinal oposto ao correto. Seu produto por \\(A\\) é \\(-I\\), em vez de \\(I\\).\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-slm-2024-33",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 33,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Matriz definida por casos e transposição",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Compare a linha \\(i\\) e a coluna \\(j\\) de cada posição. Na diagonal, \\(2ij\\) fornece \\(2\\) e \\(8\\). Acima dela, \\(a_{12}=2\\cdot1+3\\cdot2=8\\).\n\nAbaixo da diagonal, use \\(4i-j\\). Assim, \\(a_{21}=7\\), \\(a_{31}=11\\) e \\(a_{32}=10\\).\n\nNa transposição, cada coluna passa a ser uma linha. A primeira linha de \\(A^t\\) é \\((2,7,11)\\) e a segunda é \\((8,8,10)\\). A nova ordem é \\(2\\times3\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-46",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 46,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Permutação de coordenadas por produto matricial",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Denote as entradas da coluna de entrada por \\(u,v,w\\). Cada linha da matriz atua por produto escalar com essa coluna.\n\nA primeira linha seleciona \\(v\\), a segunda seleciona \\(u\\) e a terceira dá \\(0u+0v+1w=w\\).\n\nPortanto, as duas primeiras posições trocam de lugar e a última permanece inalterada. A identidade universal é \\(c_{3,1}=b_{3,1}\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "15": [
@@ -845,6 +1325,68 @@ window.REAL_BANK_B = {
       "solution": "Defina \\(x\\) como o preço de uma maçã e \\(y\\) como o preço de uma manga. A primeira compra fornece \\(2x+3y=3{,}60\\), e a segunda fornece \\(3x+2y=3{,}40\\).\n\nO sistema do item apenas apresenta a segunda compra antes da primeira. Trocar a ordem das equações preserva o conjunto solução.\n\nComo verificação, \\(x=0{,}60\\) e \\(y=0{,}80\\) reproduzem ambos os totais.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-slm-2024-35",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 35,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Sistema linear por substituição",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Represente os gastos por \\(G,J,I\\). Das duas comparações vêm \\(J=G+20\\) e \\(I=J-54=G-34\\).\n\nSubstitua essas expressões no total. Assim, \\(G+(G+20)+(G-34)=358\\), de onde \\(3G=372\\) e \\(G=124\\).\n\nOs outros valores são \\(144\\) e \\(90\\) reais. A soma \\(124+144+90=358\\) confirma o resultado.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-42",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 42,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Parâmetros de um sistema indeterminado",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Para o sistema ter mais de uma solução, as duas equações devem descrever a mesma reta. Os termos independentes mostram que a segunda precisa ser o dobro da primeira.\n\nMultiplicando a primeira por dois, obtemos \\(2x+2ay=2\\). Compare os coeficientes com os de \\(bx+y=2\\).\n\nAssim, \\(b=2\\) e \\(2a=1\\), logo \\(a=0{,}5\\). Apenas zerar o determinante não garantiria a compatibilidade das equações.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "16": [
@@ -1042,6 +1584,112 @@ window.REAL_BANK_B = {
       "solution": "Se a delegação de três pessoas inclui exatamente um homem, as outras duas pessoas devem ser escolhidas entre as \\(17\\) mulheres.\n\nPara o homem, há \\(13\\) possibilidades. Para a dupla de mulheres, há \\(\\binom{17}{2}=\\frac{17\\cdot16}{2}=17\\cdot8\\) escolhas sem ordem.\n\nPelo princípio multiplicativo, o total é \\(13\\cdot17\\cdot8=1\\,768\\). Coincide com a expressão indicada.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-104",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 104,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Seleção de atividades sem ordem",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Há cinco atividades diferentes e deseja-se selecionar três. Como a ordem das escolhas não distingue os grupos, usamos uma combinação.\n\nO número de seleções é \\(\\binom53=\\frac{5\\cdot4\\cdot3}{3\\cdot2\\cdot1}=10\\). A divisão por \\(3!\\) elimina as repetições de cada trio.\n\nOutra estratégia é escolher quais duas atividades ficarão de fora. Obtemos o mesmo total, \\(\\binom52=10\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-105",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 105,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Comissões com participação mínima",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Os nove estudantes podem formar \\(\\binom95=\\frac{9!}{5!4!}=126\\) comissões de cinco integrantes, pois os membros não ocupam cargos distintos.\n\nPara garantir pelo menos uma aluna, retire as comissões exclusivamente masculinas. Só existe uma, pois os cinco alunos precisariam participar juntos.\n\nRestam \\(126-1=125\\) comissões, acima do limite apresentado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-107",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 107,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Arranjos de cinco elementos dois a dois",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Em um arranjo simples, a ordem importa e os elementos não se repetem. Há cinco possibilidades para a primeira posição e quatro para a segunda.\n\nAssim, \\(A_{5,2}=\\frac{5!}{3!}=5\\cdot4=20\\). A quantidade indicada, \\(6!=720\\), contaria as permutações de seis elementos diferentes.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-56",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 56,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Permutação com repetição e posição fixa",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Ao ignorar o acento, há três ocorrências da mesma vogal. Reserve uma delas para a posição inicial. Sobram seis letras, das quais duas são idênticas.\n\nSe todas fossem distintas, haveria \\(6!\\) ordens. Trocar as duas vogais restantes entre si não modifica a sequência, então cada resultado foi contado \\(2!\\) vezes.\n\nO total é \\(\\frac{6!}{2!}=\\frac{720}{2}=360\\). Também não se multiplica por três ao escolher a primeira letra, pois as cópias são indistinguíveis.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "17": [
@@ -1262,6 +1910,150 @@ window.REAL_BANK_B = {
       "solution": "O determinante \\(2\\cdot2-3\\cdot3=-5\\) é diferente de zero. Podemos, portanto, multiplicar os dois lados de \\(AX=B\\) por \\(A^{-1}\\) à esquerda.\n\nPela associatividade, \\(A^{-1}(AX)=(A^{-1}A)X=IX=X\\). Assim, \\(X=A^{-1}B\\).\n\nA ordem é essencial. Uma matriz \\(2\\times2\\) multiplica uma coluna \\(2\\times1\\) pela esquerda. O produto na ordem contrária nem está definido.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-teu-2023-01-32",
+      "board": "Instituto Consulpam",
+      "year": 2023,
+      "city": "Teutônia – RS",
+      "role": "18 – Professor Anos Finais – Matemática",
+      "exam": "Concurso Público 001/2023 • Prova 01",
+      "number": 32,
+      "source": "https://questoes.grancursosonline.com.br/questoes-de-concursos/matematica-403825/3168741",
+      "keySource": "https://teutonia.rs.gov.br/site/arquivo/download/table/edital/id/25167/prefix/original#page=35",
+      "topic": "Propriedades do determinante",
+      "instruction": "Consulte a questão 32 da prova 01 no Gran Questões. A página pode solicitar verificação de segurança. O gabarito oficial está na página 35 do PDF da prefeitura.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "A primeira igualdade vale pela multiplicatividade do determinante de matrizes quadradas de mesma ordem, \\(\\det(AB)=\\det(A)\\det(B)\\).\n\nAo multiplicar a matriz inteira por \\(\\alpha\\), todas as \\(n\\) linhas recebem esse fator. O determinante é linear em cada linha separadamente, o que dá \\(\\det(\\alpha A)=\\alpha^n\\det A\\). Para \\(A=I_2\\) e \\(\\alpha=2\\), o resultado é \\(4\\), e não \\(2\\). Assim, II falha.\n\nDuas linhas proporcionais tornam as linhas linearmente dependentes. O determinante então vale zero, confirmando III. Estão corretas I e III.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-44",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 44,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Razão de uma PA a partir de termos não consecutivos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Entre as posições \\(15\\) e \\(17\\) há dois avanços de mesma razão. Logo, \\(2r=53-45=8\\), o que dá \\(r=4\\).\n\nPara chegar da posição \\(17\\) à posição \\(32\\), são necessários \\(32-17=15\\) avanços.\n\nPortanto, \\(a_{32}=53+15\\cdot4=113\\). Tomar a diferença \\(8\\) como razão ignoraria o termo intermediário.\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-106",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 106,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Permutação por blocos de livros",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Considere os livros distintos e trate cada assunto como um único bloco. Os três blocos podem ocupar a estante em \\(3!=6\\) ordens.\n\nDentro de cada bloco, as ordens possíveis são \\(3!\\), \\(3!\\) e \\(2!\\). Cada escolha interna pode ser combinada com qualquer ordem dos blocos.\n\nPelo princípio multiplicativo, o total é \\(3!\\cdot3!\\cdot3!\\cdot2!=6\\cdot6\\cdot6\\cdot2=432\\), que supera 400.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-108",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 108,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=7",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Anagramas com sequência de letras fixa",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Reúna as três letras que devem ficar juntas em um único bloco. As demais letras, X, E e Z, são distintas. Ao todo, há quatro objetos a ordenar.\n\nExistem \\(4!=24\\) ordens. Como a ordem interna do bloco já foi fixada, cada ordem dos quatro objetos produz exatamente um anagrama válido.\n\nO resultado supera 20. Permutar também as letras internas incluiria anagramas proibidos.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-60",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 60,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Simetria de uma PA e equação do segundo grau",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Em uma PA de quatro termos, a soma dos extremos coincide com a dos dois centrais. Cada par soma \\(\\frac{40}{2}=20\\).\n\nOs termos centrais têm soma \\(20\\) e produto \\(51\\). Logo, são as raízes de \\(t^2-20t+51=(t-3)(t-17)=0\\). Como a progressão cresce, vêm na ordem \\(3,17\\).\n\nA razão é \\(17-3=14\\). Entre o primeiro e o quarto termo há três intervalos, de modo que a diferença é \\(3\\cdot14=42\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "19": [
@@ -1293,6 +2085,37 @@ window.REAL_BANK_B = {
       ],
       "answer": 2,
       "solution": "Organize os tempos. A sequência crescente é \\(29,30,31,35,35,37,52\\). A média é \\(\\frac{249}{7}\\approx35{,}57\\), a mediana é o quarto valor e a moda é o tempo mais frequente, ambos iguais a \\(35\\).\n\nAo retirar \\(52\\), a média cai para \\(\\frac{197}{6}\\approx32{,}83\\), a mediana se torna \\(\\frac{31+35}{2}=33\\) e a moda continua em \\(35\\).\n\nA média sofreu a maior alteração. A habilidade central é interpretar como um dado extremo afeta as três medidas. Uma descrição restrita a operações aritméticas ou à construção de gráficos omite essa comparação.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-51",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 51,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Média ponderada de taxas de rendimento",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A taxa conjunta é uma média ponderada pelas quantias investidas. Se a primeira aplicação vale \\(C\\), a segunda vale \\(2C\\) e o capital total é \\(3C\\).\n\nOs rendimentos somam \\(0{,}11C+0{,}05\\cdot2C=0{,}21C\\). Dividindo pelo capital aplicado, obtemos \\(\\frac{0{,}21C}{3C}=0{,}07=7\\%\\).\n\nA média simples de \\(8\\%\\) daria pesos iguais às taxas. Como a taxa menor incide sobre o dobro do capital, a média correta fica mais próxima de \\(5\\%\\).\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1467,6 +2290,99 @@ window.REAL_BANK_B = {
       ],
       "answer": 0,
       "solution": "Leia as cinco despesas antes de acrescentar encargos. A soma é \\(7\\,300+7\\,900+9\\,000+5\\,000+6\\,800=36\\,000\\) reais.\n\nAs compras para o bar correspondem a \\(\\frac{9\\,000}{36\\,000}=\\frac14\\) do total. Um gráfico de setores preserva essas frequências relativas.\n\nAssim, o setor tem ângulo central \\(360^\\circ\\cdot\\frac14=90^\\circ\\) e ocupa exatamente um quarto do disco.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-25",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 25,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Comparação de crescimento em tabela",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Para cada linha, divida o aumento pelo valor do ano inicial. Comparar apenas a diferença absoluta favoreceria as categorias mais numerosas.\n\nNas quatro primeiras linhas, as taxas são \\(\\frac{15}{60}=25\\%\\), \\(\\frac{28}{120}\\approx23{,}3\\%\\), \\(\\frac{32}{150}\\approx21{,}3\\%\\) e \\(\\frac{90}{410}\\approx22\\%\\).\n\nNa última, \\(\\frac{105-70}{70}=\\frac{1}{2}=50\\%\\). Somente essa categoria supera o limite de \\(30\\%\\).\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-45",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 45,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Leitura e comparação de barras",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "A escala vertical avança de cinco em cinco votos. A barra da banana chega a \\(40\\) e supera as demais. A da laranja fica entre \\(30\\) e \\(35\\), aproximadamente em \\(32\\). Isso confirma I e III.\n\nA maçã tem cerca de \\(14\\) votos. O dobro seria \\(28\\), acima dos \\(20\\) do pêssego. A afirmação II é falsa.\n\nSomando as alturas relativas à laranja e à jabuticaba, obtém-se aproximadamente \\(32+18=50\\), acima de \\(40\\). Portanto, IV também é verdadeira.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-49",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 49,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Frequências relativas acumuladas",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "As linhas da tabela incluem todos os tempos até o limite indicado. Para isolar \\(2<T\\le3\\), subtraia as frequências acumuladas, obtendo \\(90\\%-75\\%=15\\%\\).\n\nSe \\(N\\) é o tamanho da equipe, \\(0{,}15N=39\\), logo \\(N=260\\).\n\nA primeira linha corresponde a \\(45\\%\\) do total. Assim, \\(0{,}45\\cdot260=117\\). Um atalho é observar que \\(45\\%\\) equivale ao triplo de \\(15\\%\\).\n\nAlternativa A.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }

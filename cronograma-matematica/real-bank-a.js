@@ -372,6 +372,68 @@ window.REAL_BANK_A = {
       "solution": "Para permitir os dois agrupamentos separadamente, o total deve ser múltiplo comum de \\(6\\) e \\(10\\).\n\nComo \\(6=2\\cdot3\\) e \\(10=2\\cdot5\\), o mínimo múltiplo comum é \\(2\\cdot3\\cdot5=30\\), que está no intervalo permitido.\n\nUma turma com \\(30\\) alunos forma cinco grupos de seis ou três grupos de dez. A existência desse exemplo contradiz a afirmação.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-slm-2024-49",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 49,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=13",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Valor posicional e equivalência de decimais",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Escreva \\(7{,}50=7+\\frac{50}{100}\\). A parte decimal pode ser simplificada para \\(\\frac{5}{10}\\), pois o zero final não altera o valor. Isso valida as leituras de Brenda e Carla.\n\nConvertendo também os inteiros em centésimos, obtemos \\(\\frac{700+50}{100}=\\frac{750}{100}\\). A leitura de Diogo é equivalente.\n\nEm contraste, \\(7+\\frac{50}{10}=12\\) e \\(\\frac{750}{1000}=0{,}75\\). As duas outras leituras mudam a ordem decimal.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-50",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 50,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Agrupamentos sucessivos em sistema aditivo",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Comece pelos grupos maiores. A divisão \\(57=3\\cdot15+12\\) exige três símbolos de maior valor.\n\nDo resto, retire um grupo de sete, pois \\(12=1\\cdot7+5\\). A seguir, \\(5=1\\cdot3+2\\) deixa duas unidades simples.\n\nA ordem das quantidades de símbolos, do maior para o menor, é \\((3,1,1,2)\\). A verificação dá \\(45+7+3+2=57\\). Além da soma, a regra de agrupamento precisa ser respeitada.\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "2": [
@@ -519,6 +581,138 @@ window.REAL_BANK_A = {
       ],
       "answer": 0,
       "solution": "A função afim é crescente. Seus valores extremos são \\(f(1)=5\\) e \\(f(6)=15\\), portanto sua imagem é \\([5,15]\\).\n\nEscreva a outra função como \\(g(x)=(x-2)^2-1\\). O vértice pertence ao domínio e fornece o mínimo \\(-1\\). Nos extremos, \\(g(1)=0\\) e \\(g(6)=15\\). O maior é \\(15\\).\n\nPela continuidade da parábola, sua imagem é \\([-1,15]\\). Logo, \\([5,15]\\subseteq[-1,15]\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-22",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 22,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Transformações do seno e conjunto imagem",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "O seno assume valores entre \\(-1\\) e \\(1\\). A troca de \\(x\\) por \\(x+\\frac{\\pi}{2}\\) antecipa cada ponto da onda em \\(\\frac{\\pi}{2}\\), deslocando o gráfico à esquerda sem mudar essa faixa.\n\nO fator \\(-2\\) reflete o gráfico em relação ao eixo horizontal e duplica a amplitude. A nova imagem é \\([-2,2]\\). Uma translação para baixo exigiria subtrair uma constante fora da função.\n\nSão válidas as observações \\(1\\), \\(2\\) e \\(4\\). A terceira confunde multiplicação das ordenadas com adição.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-85",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 85,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Domínio e continuidade do arco tangente",
+      "q": "Acerca da função \\(f(x)=\\operatorname{arctg} x\\), que é a função inversa de \\(g(x)=\\operatorname{tg} x\\), para \\(-\\frac{\\pi}{2}<x<\\frac{\\pi}{2}\\), julgue os itens a seguir.\n\nA função \\(f\\) é contínua em todo o seu domínio.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "No intervalo \\(\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)\\), a tangente é contínua, estritamente crescente e assume todos os valores reais.\n\nA inversa de uma função contínua e estritamente monótona em um intervalo é contínua em sua imagem. Logo, o arco tangente é contínuo em \\(\\mathbb R\\), que é todo o seu domínio.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-86",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 86,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Imagem da função inversa da tangente",
+      "q": "Acerca da função \\(f(x)=\\operatorname{arctg} x\\), que é a função inversa de \\(g(x)=\\operatorname{tg} x\\), para \\(-\\frac{\\pi}{2}<x<\\frac{\\pi}{2}\\), julgue os itens a seguir.\n\nExiste \\(x_0\\in\\mathbb R\\) tal que \\(f(x_0)=\\frac{3\\pi}{4}\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O arco tangente devolve o único ângulo no intervalo \\(\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)\\) cuja tangente é o argumento dado.\n\nComo \\(\\frac{3\\pi}{4}>\\frac{\\pi}{2}\\), esse ângulo está fora da imagem. Embora sua tangente seja \\(-1\\), a inversa escolhida devolve \\(\\arctan(-1)=-\\frac{\\pi}{4}\\).\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-88",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 88,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Domínio das funções tangente e arco tangente",
+      "q": "Acerca da função \\(f(x)=\\operatorname{arctg} x\\), que é a função inversa de \\(g(x)=\\operatorname{tg} x\\), para \\(-\\frac{\\pi}{2}<x<\\frac{\\pi}{2}\\), julgue os itens a seguir.\n\nA reta \\(x=\\frac{\\pi}{2}\\) é uma assíntota vertical ao gráfico de \\(f\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O número \\(\\frac{\\pi}{2}\\) pertence ao domínio do arco tangente, que é \\(\\mathbb R\\). Nesse ponto a função é contínua e tem valor finito.\n\nAlém disso, todo valor de \\(\\arctan x\\) está entre \\(-\\frac{\\pi}{2}\\) e \\(\\frac{\\pi}{2}\\). Nenhum limite lateral pode ser infinito. A assíntota vertical indicada pertence ao gráfico da tangente.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-90",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 90,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Interseções de gráficos",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 6 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Uma solução de \\(f(x)=g(x)\\) é uma abscissa na qual os gráficos apresentam a mesma altura.\n\nA figura mostra duas interseções distintas, uma sobre \\(x=a\\) e outra sobre \\(x=b\\). Como \\(a<b\\), já temos duas soluções. Isso basta para descartar a unicidade.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -685,6 +879,88 @@ window.REAL_BANK_A = {
       ],
       "answer": 1,
       "solution": "Substituindo \\(x\\) por \\(-x\\) na função original, obtemos \\(f(-x)=ka^{-x}=k\\left(\\frac1a\\right)^x\\).\n\nEssa substituição leva cada ponto \\((x,y)\\) ao ponto \\((-x,y)\\). Trata-se de uma reflexão no eixo vertical.\n\nUma reflexão na reta \\(y=x\\) trocaria as coordenadas, produzindo o gráfico da função inversa, que neste caso é logarítmica.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-89",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 89,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Monotonia de uma função racional",
+      "q": "Acerca da função \\(f(x)=\\operatorname{arctg} x\\), que é a função inversa de \\(g(x)=\\operatorname{tg} x\\), para \\(-\\frac{\\pi}{2}<x<\\frac{\\pi}{2}\\), julgue os itens a seguir.\n\nA função \\(f'\\), derivada primeira da função \\(f\\), é sempre decrescente.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Derivando a identidade \\(\\tan(f(x))=x\\), obtemos \\((1+\\tan^2(f(x)))f'(x)=1\\). Assim, \\(f'(x)=\\frac1{1+x^2}\\).\n\nPara testar se essa função decresce em toda a reta, compare \\(-1\\) e \\(0\\). Temos \\(f'(-1)=\\frac12<1=f'(0)\\).\n\nNa parte negativa da reta, o quadrado de \\(x\\) diminui enquanto \\(x\\) aumenta. Por isso a derivada cresce nesse trecho.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-91",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 91,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=6",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Sinal da diferença de funções",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 6 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Compare os valores das duas funções na mesma abscissa. Nos extremos há interseções, portanto \\(f(a)-g(a)=f(b)-g(b)=0\\).\n\nEntre esses pontos, o gráfico de \\(f\\) está acima do gráfico de \\(g\\). A diferença é positiva no interior e nula nos extremos. Assim, \\(f(x)-g(x)\\ge0\\) em todo o intervalo fechado.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-52",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 52,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=11",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Simetria de uma função em torno de uma reta vertical",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Escreva a entrada como \\(x=\\pi+t\\). Então \\(f(\\pi+t)=\\frac{t^2}{2}+\\sqrt{2}\\).\n\nAo substituir \\(t\\) por \\(-t\\), o quadrado permanece igual. Consequentemente, \\(f(\\pi-t)=f(\\pi+t)\\) para todo \\(t\\) real.\n\nPara \\(t=\\sqrt[3]{7}\\), o ponto simétrico é \\(\\pi+\\sqrt[3]{7}\\). A reflexão ocorre em torno de \\(x=\\pi\\), por isso simplesmente trocar o sinal da entrada não resolve.\n\nAlternativa B.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -1012,6 +1288,143 @@ window.REAL_BANK_A = {
       "solution": "Para um lado fixo de \\(4\\) centímetros e outro de \\(x>0\\), a área numérica é \\(4x\\) e o perímetro numérico é \\(2x+8\\).\n\nO dobro do perímetro vale \\(4x+16\\). A diferença \\(A(x)-2P(x)=4x-(4x+16)=-16\\) é constante.\n\nPortanto, nenhum valor positivo de \\(x\\) torna a área numérica superior ao dobro do perímetro numérico.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-48",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 48,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=13",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Modelagem quadrática e análise de representações",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "A área é o produto dos lados, logo \\(x(x+16)=336\\). Desenvolver e reunir os termos produz \\(x^2+16x-336=0\\). As respostas \\(2\\) e \\(3\\) são equivalentes e o comando não exige uma forma específica.\n\nA resposta \\(1\\) define uma função sem impor a condição da área e ainda perde o fator \\(x\\) no segundo termo. É útil distinguir a variável de uma função da incógnita procurada numa equação.\n\nA expressão \\(4x+32=2x+2(x+16)\\) mede o perímetro. O grupo da resposta \\(4\\) precisa diferenciar comprimento de contorno e área. As intervenções se dirigem, assim, aos grupos de \\(7\\) e \\(5\\) estudantes.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-61",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 61,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Divisibilidade por um fator linear",
+      "q": "Considere os polinômios \\(p(x)=x^3-5x^2+6x\\) e \\(d(x)=x-3\\), e seja \\(q(x)\\) o quociente da divisão de \\(p(x)\\) por \\(d(x)\\), cujo resto é representado por \\(r(x)\\). Nesse caso, é correto afirmar que\n\n\\(p(x)\\) não é divisível por \\(d(x)\\), isto é, para algum valor de \\(x\\) tem-se que \\(r(x)\\ne0\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O resto de uma divisão por \\(x-3\\) é constante. Pelo teorema do resto, basta determinar \\(p(3)\\).\n\nA substituição dá \\(p(3)=27-5\\cdot9+6\\cdot3=27-45+18=0\\). Portanto, o resto é identicamente nulo e a divisão é exata.\n\nTambém se pode fatorar \\(p(x)=x(x-2)(x-3)\\) e identificar diretamente o divisor.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-63",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 63,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Identidade da divisão de polinômios",
+      "q": "Considere os polinômios \\(p(x)=x^3-5x^2+6x\\) e \\(d(x)=x-3\\), e seja \\(q(x)\\) o quociente da divisão de \\(p(x)\\) por \\(d(x)\\), cujo resto é representado por \\(r(x)\\). Nesse caso, é correto afirmar que\n\no valor de \\(p(x)\\) em \\(x=3\\) é igual a \\(r(3)\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A divisão euclidiana fornece a identidade \\(p(x)=(x-3)q(x)+r(x)\\). A igualdade vale para todo valor de \\(x\\), inclusive para a raiz do divisor.\n\nSubstituindo \\(x=3\\), obtemos \\(p(3)=0\\cdot q(3)+r(3)=r(3)\\). Neste caso, \\(p(3)=27-45+18=0\\), confirmando que o resto também se anula.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-75",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 75,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=5",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Construção de uma função lucro",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O faturamento de \\(x\\) unidades é \\(R(x)=1\\,000x\\). O custo combina uma parcela fixa de \\(100\\) reais e uma parcela variável de \\(\\frac{x^2}{10}\\) reais.\n\nO lucro é \\(L(x)=R(x)-C(x)=-\\frac{x^2}{10}+1\\,000x-100\\). A expressão proposta equivale a \\(10L(x)\\).\n\nMultiplicar por dez preserva as raízes do lucro, mas altera o valor em reais. Com produção nula, a perda é de 100 reais.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-43",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 43,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Fatoração cúbica e produto de raízes",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Como \\(2\\) é raiz, o fator linear é \\(x-2\\). A divisão sintética com os coeficientes \\(12,-25,1,2\\) fornece \\(12,-1,-1\\) e resto nulo.\n\nO quociente \\(12x^2-x-1\\) tem como raízes os outros dois valores procurados. Pelas relações de Viète, o produto é o termo constante dividido pelo coeficiente líder.\n\nO resultado é \\(-\\frac{1}{12}\\). Usar diretamente o termo constante só funcionaria se o quociente fosse mônico.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "5": [
@@ -1283,6 +1696,37 @@ window.REAL_BANK_A = {
       "solution": "Pela definição do logaritmo decimal, o argumento deve valer \\(10^2=100\\). Assim, \\((x^2+3x+1)^2=100\\).\n\nEm geral, a expressão interna poderia valer \\(10\\) ou \\(-10\\). Para \\(x\\ge0\\), porém, \\(x^2+3x+1\\ge1\\). Só resta \\(x^2+3x-9=0\\).\n\nO discriminante é \\(9+36=45\\). A raiz positiva é \\(x_0=\\frac{-3+3\\sqrt5}{2}\\), e a outra raiz está fora do domínio.\n\nAlternativa D.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-57",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 57,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Crescimento exponencial em incrementos discretos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Cada avanço de três unidades na variável independente multiplica a grandeza por \\(1+0{,}20=1{,}20\\).\n\nUm avanço de seis unidades contém \\(\\frac{6}{3}=2\\) etapas. O fator acumulado é \\(1{,}20^2=1{,}44\\).\n\nSubtraindo a parcela inicial, obtemos \\(1{,}44-1=0{,}44=44\\%\\). A simples soma das taxas desconsideraria que a segunda incide sobre o valor já aumentado.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "6": [
@@ -1474,6 +1918,180 @@ window.REAL_BANK_A = {
       "solution": "Uma desigualdade encadeada só é válida quando cada comparação é verdadeira. Basta verificar se \\(a<b\\).\n\nComo \\(\\sqrt2>1\\), temos \\(a=\\sqrt2-1\\). Além disso, \\(1{,}3^2=1{,}69<2\\), logo \\(\\sqrt2>1{,}3\\).\n\nSubtraindo um, resulta \\(a>0{,}3=b\\). Essa comparação já contradiz a ordem proposta, sem necessidade de aproximar o terceiro número.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-slm-2024-30",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 30,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Aritmética de restos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Como \\(10\\) é múltiplo de \\(5\\), basta usar o último algarismo de cada fator para descobrir seu resto.\n\nNa ordem dos fatores, os restos são \\(2,3,4,1\\). O primeiro produto equivale a \\(2\\cdot3=6\\) e o segundo a \\(4\\cdot1=4\\), módulo \\(5\\).\n\nA soma equivale a \\(10\\), que é divisível por \\(5\\). Portanto, o resto é \\(0\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-31",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 31,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Equivalência entre equações lineares",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Traduza cada parte fracionária multiplicando a quantidade pela fração correspondente. A igualdade fica \\(\\frac{3M}{4}=\\frac{N}{5}\\).\n\nO mínimo múltiplo comum dos denominadores é \\(20\\). Multiplicar ambos os membros por ele preserva a igualdade e produz \\(15M=4N\\).\n\nSubtraindo \\(4N\\) de ambos os lados, obtemos \\(15M-4N=0\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-47",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 47,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Dízima periódica e precisão da calculadora",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A fração \\(\\frac{3}{4}\\) tem representação decimal finita, pois \\(\\frac{3}{4}=0{,}75\\). Já \\(\\frac{1}{3}=0{,}\\overline{3}\\) exige infinitas casas.\n\nCom oito algarismos após a vírgula, o número usado é \\(\\frac{33\\,333\\,333}{100\\,000\\,000}\\). Multiplicá-lo por três dá \\(\\frac{99\\,999\\,999}{100\\,000\\,000}=0{,}99999999\\).\n\nA diferença para a unidade é \\(10^{-8}\\). Ela decorre de operar com uma aproximação finita. A igualdade exata \\(3\\cdot(\\frac{1}{3})=1\\) continua válida.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-62",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 62,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=3",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Produto das raízes de um polinômio",
+      "q": "Considere os polinômios \\(p(x)=x^3-5x^2+6x\\) e \\(d(x)=x-3\\), e seja \\(q(x)\\) o quociente da divisão de \\(p(x)\\) por \\(d(x)\\), cujo resto é representado por \\(r(x)\\). Nesse caso, é correto afirmar que\n\no produto das raízes de \\(p(x)\\) é igual a \\(6\\).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Coloque \\(x\\) em evidência, obtendo \\(p(x)=x(x^2-5x+6)\\). Os números \\(2\\) e \\(3\\) têm soma \\(5\\) e produto \\(6\\), o que permite escrever \\(p(x)=x(x-2)(x-3)\\).\n\nAs três raízes são \\(0\\), \\(2\\) e \\(3\\). O produto é \\(0\\cdot2\\cdot3=0\\). O valor \\(6\\) considera apenas as duas raízes do fator quadrático.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-76",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 76,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=5",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Concavidade da função lucro",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Da receita linear subtraímos o custo total. Isso fornece \\(L(x)=1\\,000x-100-\\frac{x^2}{10}\\).\n\nO coeficiente de \\(x^2\\) é \\(-\\frac1{10}<0\\). O gráfico do modelo contínuo é uma parábola com concavidade para baixo. O vértice corresponde ao máximo do lucro.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-59",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 59,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Fração contínua finita e potência inteira",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Subtraia a parte inteira. O restante é \\(0{,}32=\\frac{8}{25}\\), que corresponde ao inverso do denominador externo.\n\nInvertendo, \\(3+\\frac{1}{\\lambda}=\\frac{25}{8}\\). Como \\(3=\\frac{24}{8}\\), sobra \\(\\frac{1}{\\lambda}=\\frac{1}{8}\\).\n\nLogo, \\(\\lambda=8=2^3\\). Trata-se de cubo perfeito. Como \\(2^2<8<3^2\\), não é quadrado perfeito.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "7": [
@@ -1634,6 +2252,170 @@ window.REAL_BANK_A = {
       "solution": "Em um triângulo plano, a soma dos três ângulos internos é \\(180^\\circ\\). Denote o terceiro ângulo por \\(\\gamma\\).\n\nComo \\(\\alpha+\\beta=90^\\circ\\), temos \\(\\gamma=180^\\circ-(\\alpha+\\beta)=90^\\circ\\).\n\nA presença de um ângulo reto é precisamente a condição para classificar o triângulo como retângulo.\n\nJulgamento oficial — Certo.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-slm-2024-21",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 21,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=7",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Mediatriz e classificação de triângulos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Chame de \\(M\\) o ponto médio de \\(BC\\). A construção mantém \\(AM\\) perpendicular a \\(BC\\) e garante \\(BM=CM\\).\n\nOs triângulos retângulos \\(AMB\\) e \\(AMC\\) têm dois catetos correspondentes iguais. Por Pitágoras, \\(AB^2=AM^2+BM^2=AM^2+CM^2=AC^2\\).\n\nAssim, \\(AB=AC\\) enquanto o vértice se move. A equidistância é a propriedade usada para justificar a classificação do triângulo como isósceles, conclusão que o gabarito privilegia.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-36",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 36,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Paralelas e decomposição de ângulos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Trace por \\(P\\) uma paralela a \\(r\\) e a \\(s\\). A semirreta que desce para a esquerda divide o ângulo procurado em duas parcelas.\n\nA primeira parcela, entre a horizontal para a esquerda e a nova semirreta, é o suplemento do ângulo obtuso indicado. Logo, mede \\(180^\\circ-146^\\circ=34^\\circ\\).\n\nA segunda é correspondente ao ângulo de \\(68^\\circ\\) formado pela transversal \\(v\\) com \\(s\\). Portanto, \\(x=34^\\circ+68^\\circ=102^\\circ\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-52",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 52,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=2",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Distância em linha reta e teorema de Pitágoras",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "As componentes do deslocamento têm comprimentos \\(2\\cdot500=1\\,000\\) metros e \\(3\\cdot500=1\\,500\\) metros. O percurso retilíneo é a hipotenusa do triângulo formado por essas duas direções perpendiculares.\n\nPor Pitágoras, \\(d=500\\sqrt{2^2+3^2}=500\\sqrt{13}\\) metros. Como \\(13<16\\), segue que \\(d<500\\cdot4=2\\,000\\) metros.\n\nSomar os dois catetos daria o trajeto pelas ruas. O enunciado pede a distância em linha reta.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-57",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 57,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=2",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Triângulo retângulo delimitado por gráficos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Na fronteira da região, o ponto sobre o eixo horizontal é \\(A=(1,0)\\). Na vertical \\(x=1\\), a parábola fornece \\(y=-\\frac12(1)(1-3)=1\\), logo \\(C=(1,1)\\).\n\nA interseção da reta inclinada com a parábola satisfaz \\((x-2)(x+1)=0\\). Como \\(x\\ge1\\), obtemos \\(B=(2,1)\\).\n\nOs catetos \\(AC\\) e \\(CB\\) medem uma unidade cada. Por Pitágoras, \\(AB=\\sqrt2\\). Portanto, o perímetro \\(2+\\sqrt2\\) é maior que \\(3\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-117",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 117,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Proporções entre lados de retângulos",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 8 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O segundo retângulo mede \\(2\\) por \\(4\\) centímetros. A razão entre o lado menor e o maior é \\(\\frac24=\\frac12\\).\n\nNo terceiro retângulo, a razão correspondente é \\(\\frac46=\\frac23\\). Como essas razões diferem, não há um único fator de escala que transforme um retângulo no outro.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-118",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 118,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Razão de semelhança entre retângulos",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 8 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Compare os lados menores e depois os maiores. Do primeiro para o segundo retângulo, obtemos os fatores \\(\\frac21=2\\) e \\(\\frac42=2\\).\n\nOs quatro ângulos de cada figura são retos e os lados correspondentes são proporcionais. Essas duas condições garantem a semelhança com razão linear \\(2\\).\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "8": [
@@ -1752,6 +2534,246 @@ window.REAL_BANK_A = {
       "solution": "Considere os vértices \\(A(0,0)\\), \\(B(4,0)\\), \\(C(3,2)\\) e \\(D(1,2)\\), nessa ordem. As bases horizontais têm comprimentos \\(4\\) e \\(2\\), portanto a figura não é um retângulo.\n\nPela fórmula da distância, \\(AC=\\sqrt{3^2+2^2}=\\sqrt{13}\\) e \\(BD=\\sqrt{(-3)^2+2^2}=\\sqrt{13}\\).\n\nEsse trapézio isósceles tem diagonais de mesma medida e serve de contraexemplo à afirmação universal.\n\nJulgamento oficial — Errado.",
       "origin": "external",
       "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "consulpam-teu-2023-01-40",
+      "board": "Instituto Consulpam",
+      "year": 2023,
+      "city": "Teutônia – RS",
+      "role": "18 – Professor Anos Finais – Matemática",
+      "exam": "Concurso Público 001/2023 • Prova 01",
+      "number": 40,
+      "source": "https://questoes.grancursosonline.com.br/questoes-de-concursos/matematica-403825/3168949",
+      "keySource": "https://teutonia.rs.gov.br/site/arquivo/download/table/edital/id/25167/prefix/original#page=35",
+      "topic": "Área de revestimento com margem e compra de unidades inteiras",
+      "instruction": "Consulte a questão 40 da prova 01 no Gran Questões. A página pode solicitar verificação de segurança. O gabarito oficial está na página 35 do PDF da prefeitura.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Cada folha tem área \\(2\\cdot1{,}5=3\\,\\mathrm m^2\\). A margem de dez por cento deve ser aplicada à área total requerida, dando \\(102\\cdot1{,}10=112{,}2\\,\\mathrm m^2\\).\n\nDividindo pela área de uma folha, obtemos \\(\\frac{112{,}2}{3}=37{,}4\\). Como só se vendem folhas inteiras, são necessárias \\(38\\), pois \\(37\\) forneceriam apenas \\(111\\,\\mathrm m^2\\).\n\nO custo da compra é \\(38\\cdot450=17\\,100\\) reais.\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "consulpam-teu-2023-01-35",
+      "board": "Instituto Consulpam",
+      "year": 2023,
+      "city": "Teutônia – RS",
+      "role": "18 – Professor Anos Finais – Matemática",
+      "exam": "Concurso Público 001/2023 • Prova 01",
+      "number": 35,
+      "source": "https://questoes.grancursosonline.com.br/questoes-de-concursos/matematica-403825/3168922",
+      "keySource": "https://teutonia.rs.gov.br/site/arquivo/download/table/edital/id/25167/prefix/original#page=35",
+      "topic": "Área máxima com soma dos catetos constante",
+      "instruction": "Consulte a questão 35 da prova 01 no Gran Questões. A página pode solicitar verificação de segurança. O gabarito oficial está na página 35 do PDF da prefeitura.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Em um quadrado de lado \\(s\\), a diagonal vale \\(s\\sqrt2\\). O valor informado fornece \\(s=2\\,\\mathrm{cm}\\). Os lados que partem do vértice \\(A\\) são perpendiculares, então o triângulo tem catetos \\(x\\) e \\(2-x\\).\n\nPara \\(0\\le x\\le2\\), a área é \\(S(x)=\\frac{x(2-x)}2=\\frac12-\\frac{(x-1)^2}{2}\\).\n\nO quadrado é sempre não negativo e se anula em \\(x=1\\). Nesse caso, os catetos medem um centímetro cada e a área máxima é \\(\\frac12\\,\\mathrm{cm}^2\\).\n\nAlternativa C.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-24",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 24,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Ângulo inscrito em uma semicircunferência",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O segmento \\(BL\\) passa pelo centro e tem as extremidades na circunferência. É, portanto, um diâmetro.\n\nO ângulo em \\(E\\) intercepta um arco de \\(180^\\circ\\). Como o ângulo inscrito mede metade do arco correspondente, esse ângulo é reto.\n\nDa soma dos ângulos do triângulo vem \\(x=180^\\circ-90^\\circ-34^\\circ=56^\\circ\\).\n\nAlternativa B.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-32",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 32,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Perímetro de uma cadeia de hexágonos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Separados, \\(n\\) hexágonos oferecem \\(6n\\) lados. Na cadeia há \\(n-1\\) junções, porque cada peça depois da primeira toca uma anterior.\n\nCada junção esconde dois lados contados inicialmente. Restam \\(6n-2(n-1)=4n+2\\) lados externos.\n\nPara \\(n=10\\), o perímetro é \\(42\\cdot12=504\\,\\mathrm{cm}\\). Gustavo aplicou essa contagem. A intervenção deve mostrar aos demais por que descontar duas cópias de cada junção.\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-34",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 34,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Propriedades angulares de um losango",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Um quadrilátero simples com os quatro lados iguais é um losango. Uma diagonal o divide em dois triângulos congruentes pelo critério lado-lado-lado.\n\nA congruência iguala os ângulos opostos que ficaram inteiros. Repetindo o raciocínio com a outra diagonal, obtém-se a igualdade para o segundo par.\n\nPor exemplo, um losango com ângulos alternados de \\(60^\\circ\\) e \\(120^\\circ\\) não tem todos os ângulos iguais. A propriedade universal foi identificada pelo quinto estudante.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-119",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 119,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Perímetro a partir da área e da semelhança",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 8 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O primeiro retângulo tem área \\(1\\cdot2=2\\,\\mathrm{cm}^2\\). O novo tem área 16 vezes maior, pois \\(\\frac{32}{2}=16\\).\n\nA razão entre áreas é o quadrado da razão linear. Assim, o fator linear positivo é \\(k=\\sqrt{16}=4\\). Os novos lados medem 4 e 8 centímetros.\n\nO perímetro é \\(2(4+8)=24\\,\\mathrm{cm}\\), acima do indicado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-120",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 120,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Área a partir do perímetro e da semelhança",
+      "instruction": "Consulte também a figura que antecede o grupo de itens na página 8 do PDF.",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O terceiro retângulo mede \\(4\\) por \\(6\\) centímetros. Seu perímetro é \\(2(4+6)=20\\,\\mathrm{cm}\\).\n\nComo o perímetro pretendido é \\(40\\,\\mathrm{cm}\\), cada lado é multiplicado por \\(\\frac{40}{20}=2\\). O novo retângulo mede 8 por 12 centímetros.\n\nA área é \\(8\\cdot12=96\\,\\mathrm{cm}^2\\), uma unidade quadrada acima do limite indicado.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-48",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 48,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=10",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Perímetro de meia coroa circular",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "O contorno reúne dois arcos e dois segmentos retos. Cada arco de meia volta tem comprimento \\(\\pi r\\), metade da circunferência completa.\n\nOs arcos juntos medem \\((8+6)\\pi=14\\pi\\) metros. Cada segmento de ligação mede a diferença dos raios, \\(8-6=2\\) metros.\n\nUsando \\(\\pi=3\\) conforme a instrução da prova, o perímetro vale \\(14\\cdot3+2\\cdot2=46\\,\\mathrm{m}\\). Embora seja interno, o arco menor também integra o contorno.\n\nAlternativa E.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
   ],
   "9": [
@@ -1893,6 +2915,174 @@ window.REAL_BANK_A = {
       ],
       "answer": 0,
       "solution": "A aresta do cubo mede um metro, portanto seu volume é \\(1\\,\\mathrm m^3\\). O círculo inscrito em uma face tem diâmetro igual à aresta, de modo que \\(r=\\frac12\\,\\mathrm m\\).\n\nA altura do cone é a distância entre faces opostas, \\(h=1\\,\\mathrm m\\). Seu volume é \\(\\frac13\\pi r^2h=\\frac{\\pi}{12}\\,\\mathrm m^3\\).\n\nSubtraindo o volume retirado, fica \\(1-\\frac{\\pi}{12}=\\frac{12-\\pi}{12}\\) metro cúbico.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-23",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 23,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=8",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Volume útil e massa armazenada",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "O limite de enchimento exclui a cobertura. O diâmetro indicado fornece raio \\(r=\\frac{2}{2}=1\\,\\mathrm{m}\\). Com a aproximação pedida, a área da seção circular é \\(3\\cdot1^2=3\\,\\mathrm{m}^2\\).\n\nA parte cilíndrica comporta \\(3\\cdot5=15\\,\\mathrm{m}^3\\). O fundo cônico acrescenta \\(3\\cdot\\frac{2}{3}=2\\,\\mathrm{m}^3\\).\n\nMultiplicando a capacidade útil pela massa por unidade de volume, obtemos \\(17\\cdot450=7\\,650\\,\\mathrm{kg}=7{,}65\\,\\mathrm{t}\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-slm-2024-27",
+      "board": "FGV",
+      "year": 2024,
+      "city": "São Lourenço da Mata (PE)",
+      "role": "Professor de Matemática",
+      "exam": "Secretaria Municipal de Educação • 13/10/2024 • Tipo 1, branca",
+      "number": 27,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns201-tipo-1.pdf#page=9",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/smesaolourenco2024_gabarito_definitivo_dfds3sd.pdf#page=2",
+      "topic": "Volume restante em um reservatório",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "A base mede \\(4\\cdot2{,}5=10\\,\\mathrm{m}^2\\). Converta a altura vazia para metros, obtendo \\(0{,}36\\,\\mathrm{m}\\).\n\nO espaço sem água ocupa \\(10\\cdot0{,}36=3{,}6\\,\\mathrm{m}^3\\), equivalentes a \\(3\\,600\\,\\mathrm{L}\\).\n\nEsse volume representa o que falta. Para achar o conteúdo, subtraia-o da capacidade total. Resultam \\(15\\,000-3\\,600=11\\,400\\,\\mathrm{L}\\).\n\nAlternativa D.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-109",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 109,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Volume da esfera",
+      "q": "Julgue os itens a seguir, acerca de um reservatório de gás que tem a forma de uma esfera de \\(10\\) m de raio.\n\nO volume desse reservatório é igual a \\(4.000\\,\\pi\\) m³.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A expressão para o volume de uma esfera de raio \\(r\\) é \\(V=\\frac43\\pi r^3\\). O raio informado é de \\(10\\) metros.\n\nSubstituindo, \\(V=\\frac43\\pi\\cdot10^3=\\frac{4\\,000\\pi}{3}\\,\\mathrm{m}^3\\). O valor proposto é três vezes o volume calculado, pois falta o divisor \\(3\\).\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-110",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 110,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Área da superfície esférica",
+      "q": "Julgue os itens a seguir, acerca de um reservatório de gás que tem a forma de uma esfera de \\(10\\) m de raio.\n\nA área de superfície do reservatório é igual a \\(400\\,\\pi\\) m².",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "A área total da superfície de uma esfera é \\(S=4\\pi r^2\\). Pode-se interpretá-la como quatro vezes a área do disco de mesmo raio.\n\nPara \\(r=10\\,\\mathrm m\\), temos \\(S=4\\pi\\cdot10^2=400\\pi\\,\\mathrm{m}^2\\). A unidade é quadrada porque medimos a superfície.\n\nJulgamento oficial — Certo.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "cespe-df8-2008-111",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 111,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=8",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Variação de volume com o raio",
+      "q": "Julgue os itens a seguir, acerca de um reservatório de gás que tem a forma de uma esfera de \\(10\\) m de raio.\n\nSe for construído um novo reservatório esférico, com raio igual à metade do raio do reservatório original, então o volume desse novo reservatório será igual à metade do volume do outro reservatório.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O volume depende do cubo do raio. Se o novo raio é \\(r'=\\frac r2\\), então \\(V'=\\frac43\\pi\\left(\\frac r2\\right)^3\\).\n\nComo \\(\\left(\\frac r2\\right)^3=\\frac{r^3}{8}\\), segue que \\(V'=\\frac V8\\). Reduzir o raio à metade deixa apenas \\(12{,}5\\%\\) do volume original.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Reprodução didática autorizada na fonte; consulte o caderno original."
+    },
+    {
+      "id": "fgv-canaa-2025-54",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 54,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Volume de tronco de cone com cavidade cilíndrica",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "As medidas horizontais indicam diâmetros. Assim, os raios externos são \\(R=20\\) e \\(r=15\\), e o raio do furo é \\(6\\), em centímetros.\n\nO volume do tronco é \\(V=\\frac{\\pi h(R^2+Rr+r^2)}{3}\\). Substituindo, obtemos \\(12\\pi(400+300+225)=11\\,100\\pi\\,\\mathrm{cm}^3\\).\n\nO cilindro ocupa \\(36\\pi\\cdot6^2=1\\,296\\pi\\,\\mathrm{cm}^3\\). A diferença é \\(9\\,804\\pi\\,\\mathrm{cm}^3\\), pouco acima de \\(9\\,800\\pi\\,\\mathrm{cm}^3\\).\n\nAlternativa E.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }
@@ -2131,6 +3321,112 @@ window.REAL_BANK_A = {
       ],
       "answer": 0,
       "solution": "A reta passa pela origem e tem inclinação \\(\\frac{3-0}{1-0}=3\\). Logo, suas coordenadas satisfazem \\(b=3a\\).\n\nO ponto também pertence à circunferência de raio \\(2\\), portanto \\(a^2+b^2=4\\). Substituindo, \\(10a^2=4\\) e \\(a^2=\\frac25\\).\n\nO primeiro quadrante seleciona a raiz positiva. Para o produto, podemos usar diretamente \\(ab=3a^2=\\frac65\\).\n\nAlternativa A.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-51",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 51,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=2",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Sinais das coordenadas no plano",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Tome a casa como origem e cada lado de quarteirão como uma unidade. O deslocamento para oeste reduz a primeira coordenada, enquanto o deslocamento para norte aumenta a segunda.\n\nNa convenção da prova, duas unidades para oeste e três para norte dão \\(P=(-2,3)\\). O ponto \\((2,3)\\) ficaria a leste, no lado oposto do eixo vertical.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-54",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 54,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=2",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Intercepto de reta perpendicular",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "A reta que liga \\((0,0)\\) a \\((-2,3)\\) tem inclinação \\(-\\frac32\\). Duas retas perpendiculares de inclinações finitas satisfazem \\(m_1m_2=-1\\), logo a perpendicular tem inclinação \\(\\frac23\\).\n\nEscreva sua equação como \\(y=\\frac23 x+b\\). Ela passa pela escola, então \\(3=-\\frac43+b\\). Daí \\(b=3+\\frac43=\\frac{13}{3}\\).\n\nO item pede o coeficiente linear. É preciso isolar \\(b\\) usando as duas coordenadas da escola.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "cespe-df8-2008-73",
+      "board": "CESPE",
+      "year": 2008,
+      "city": "Distrito Federal",
+      "role": "Professor de Educação Básica – Área 1 – Matemática",
+      "exam": "SEPLAG-DF • Cargo 11 • Parte II",
+      "number": 73,
+      "source": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_011_11.PDF#page=5",
+      "keySource": "https://cdn.cebraspe.org.br/concursos/_antigos/2008/SEPLAGDF_PROF2008/arquivos/SEPLAG08DFPROF_Gab_Definitivo_011_11.PDF#page=1",
+      "topic": "Raio e equação reduzida da circunferência",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "optionLabels": [
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "O centro é a escola, de coordenadas \\((40,30)\\). A origem pertence à circunferência, então o raio é \\(r=\\sqrt{40^2+30^2}=50\\).\n\nA equação correta é \\((x-40)^2+(y-30)^2=2\\,500\\). O membro direito proposto é \\(70^2=4\\,900\\). Substituir a origem já mostra que a igualdade proposta falha.\n\nJulgamento oficial — Errado.",
+      "origin": "external",
+      "reproduction": "Enunciado e alternativas no caderno original (link)."
+    },
+    {
+      "id": "fgv-canaa-2025-55",
+      "board": "FGV",
+      "year": 2025,
+      "city": "Canaã dos Carajás (PA)",
+      "role": "Professor de Matemática",
+      "exam": "Prefeitura Municipal • 30/03/2025 • Tipo 1, branca",
+      "number": 55,
+      "source": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns311-tipo-1.pdf#page=12",
+      "keySource": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202402_gabarito_definitivo_-compilado-30.03_0.pdf#page=13",
+      "topic": "Equação da reta por dois pontos",
+      "q": "Consulte a questão no caderno original e marque a alternativa escolhida.",
+      "options": [
+        "Alternativa A",
+        "Alternativa B",
+        "Alternativa C",
+        "Alternativa D",
+        "Alternativa E"
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "A variação vertical é \\(11-5=6\\), e a horizontal é \\(4-2=2\\). O coeficiente angular é \\(\\frac{6}{2}=3\\).\n\nPela forma ponto-inclinação, \\(y-5=3(x-2)\\), logo \\(y=3x-1\\).\n\nPara \\(x=7\\), a ordenada é \\(3\\cdot7-1=20\\). O par \\((7,20)\\) pertence à reta. A subtração de uma unidade distingue a expressão correta de \\(y=3x\\).\n\nAlternativa C.",
       "origin": "external",
       "reproduction": "Enunciado e alternativas no caderno original (link)."
     }

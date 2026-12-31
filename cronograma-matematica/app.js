@@ -79,7 +79,7 @@ function sourceHTML(q,showKey=false){
  if(!q.source)return '';
  const u=safeURL(q.source),k=showKey?safeURL(q.keySource):'';
  return '<div class="source-card"><div class="source-info"><strong>'+esc([q.board,q.year,q.city].filter(Boolean).join(' · '))+'</strong><span>'+esc(q.role||'Professor de Matemática')+' · Questão '+esc(q.number)+'</span>'+(q.exam?'<span>'+esc(q.exam)+'</span>':'')+(q.reproduction?'<small>'+esc(q.reproduction)+'</small>':'')+(q.instruction?'<small>'+esc(q.instruction)+'</small>':'')+'</div>'+
- (u?'<a class="secondary source-link" href="'+u+'" target="_blank" rel="noopener noreferrer">Abrir caderno original ↗</a>':'')+
+ (u?'<a class="secondary source-link" href="'+u+'" target="_blank" rel="noopener noreferrer">'+(q.source.includes('questoes.grancursosonline.com.br')?'Abrir questão em repositório externo':'Abrir caderno original')+' ↗</a>':'')+
  (safeURL(q.contextSource)?'<a class="source-key" href="'+safeURL(q.contextSource)+'" target="_blank" rel="noopener noreferrer">Abrir texto de referência ↗</a>':'')+
  (k?'<a class="source-key" href="'+k+'" target="_blank" rel="noopener noreferrer">Consultar gabarito oficial ↗</a>':'')+'</div>';
 }
