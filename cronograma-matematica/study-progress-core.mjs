@@ -19,3 +19,12 @@ export function totals(days){
   return cleanDays(days).reduce((a,d)=>({days:a.days+Number(d.complete),answered:a.answered+d.answered,graded:a.graded+d.graded,correct:a.correct+d.correct,seconds:a.seconds+d.seconds}),{days:0,answered:0,graded:0,correct:0,seconds:0});
 }
 export function percent(correct,graded){return graded?Math.round(correct/graded*100)+'%':'—'}
+// Compact, fixed-size storage: no arbitrary text or nested answer records.
+export function encodeDays(input){
+ const days=cleanDays(input);
+ return {answered:days.map(d=>d.answered),graded:days.map(d=>d.graded),correct:days.map(d=>d.correct),complete:days.map(d=>d.complete),minutes:days.map(d=>Math.floor(d.seconds/60))};
+}
+export function decodeDays(value){
+ if(Array.isArray(value))return cleanDays(value);
+ return cleanDays(Array.from({length:30},(_,i)=>({day:i+1,answered:value?.answered?.[i],graded:value?.graded?.[i],correct:value?.correct?.[i],complete:value?.complete?.[i],seconds:Number.isFinite(value?.minutes?.[i])?value.minutes[i]*60:0})));
+}
