@@ -1,0 +1,12 @@
+.study-sharing{margin:24px 0;padding:clamp(16px,3vw,28px);overflow-wrap:anywhere}
+.study-sharing h2,.study-sharing h3{margin:0 0 12px}
+.study-sharing [hidden]{display:none!important}
+.study-sharing form,.study-sharing #sharing-controls{display:grid;gap:12px;max-width:760px;margin:14px 0}
+.study-sharing label{display:block;line-height:1.5}
+.study-sharing input:not([type=checkbox]){display:block;width:100%;max-width:460px;box-sizing:border-box;padding:10px;margin-top:6px;background:transparent;color:inherit;border:1px solid currentColor;border-radius:8px;font:inherit}
+.study-sharing input[type=checkbox]{margin-inline-end:8px}
+.sharing-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.sharing-table,#sharing-detail{overflow-x:auto;margin-top:12px}
+.study-sharing table{width:100%;border-collapse:collapse;text-align:left;min-width:620px}
+.study-sharing th,.study-sharing td{padding:10px;border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.study-sharing button:disabled{opacity:.5;cursor:not-allowed}
