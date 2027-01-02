@@ -1,5 +1,5 @@
 import {firebaseConfig} from './study-sharing-config.mjs';
-import {cleanDays,mergeDays,totals,percent} from './study-progress-core.mjs';
+import {cleanDays,mergeDays,totals,percent,encodeDays,decodeDays} from './study-progress-core.mjs';
 
 const dashboard=document.querySelector('#dashboard');
 if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDomain && dashboard){
@@ -49,7 +49,7 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
     boot=(async()=>{
       const base='https://www.gstatic.com/firebasejs/13.5.1/';
       const [core,authLib,firestore]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
-      A=authLib;F=firestore;const app=core.initializeApp(firebaseConfig,'study-tracker');auth=A.getAuth(app);db=F.getFirestore(app);
+      A=authLib;F=firestore;const app=core.initializeApp(firebaseConfig,'study-tracker');auth=A.getAuth(app);auth.languageCode='pt-BR';db=F.getFirestore(app);
       await A.setPersistence(auth,A.browserSessionPersistence);
       A.onAuthStateChanged(auth,()=>void renderAuth().catch(()=>status(errorText())));
     })().catch(e=>{boot=null;throw e;});
@@ -90,15 +90,15 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
     await F.runTransaction(db,async tx=>{
       if(epoch!==started||auth.currentUser?.uid!==uid||!$('consent').checked)throw Error('Consentimento não ativo');
       const ref=authRef(uid),previous=await tx.get(ref);
-      tx.set(ref,{email:u.email,days:mergeDays(previous.data()?.days,days),updatedAt:F.serverTimestamp()});
+      tx.set(ref,{email:u.email,days:encodeDays(mergeDays(decodeDays(previous.data()?.days),days)),updatedAt:F.serverTimestamp()});
     });
     if(epoch!==started||auth.currentUser?.uid!==uid)return;
-    enabled=true;lastHash=JSON.stringify(days);$('enable').disabled=true;status('Acompanhamento ativado nesta sessão.');
+    enabled=true;lastHash=JSON.stringify(encodeDays(days));$('enable').disabled=true;status('Acompanhamento ativado nesta sessão.');
     unsubscribe=F.onSnapshot(authRef(uid),snap=>{if(enabled&&!snap.exists()&&!snap.metadata.fromCache){stop();status('Acompanhamento interrompido: os dados compartilhados foram excluídos.')}},()=>{stop();status('Acompanhamento pausado: não foi possível verificar sua autorização.')});
   });
   async function push(){
     pending=null;if(!enabled||writing||!verified()||admin)return;
-    const u=auth.currentUser,uid=u.uid,started=epoch,days=local(),hash=JSON.stringify(days);
+    const u=auth.currentUser,uid=u.uid,started=epoch,days=local(),hash=JSON.stringify(encodeDays(days));
     if(hash===lastHash)return;
     writing=true;
     try{
@@ -106,13 +106,13 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
         if(!enabled||epoch!==started||auth.currentUser?.uid!==uid)return false;
         const ref=authRef(uid),previous=await tx.get(ref);
         if(!previous.exists())return false;
-        tx.set(ref,{email:u.email,days:mergeDays(previous.data().days,days),updatedAt:F.serverTimestamp()});
+        tx.set(ref,{email:u.email,days:encodeDays(mergeDays(decodeDays(previous.data().days),days)),updatedAt:F.serverTimestamp()});
         return true;
       });
       if(epoch!==started)return;
       if(saved){lastHash=hash;status('Progresso compartilhado atualizado.')}else{stop();status('Acompanhamento interrompido.')}
     }catch{if(epoch===started)status('Sem sincronização agora. Seus estudos locais continuam salvos.')}
-    finally{writing=false;if(enabled&&JSON.stringify(local())!==lastHash)schedule();}
+    finally{writing=false;if(enabled&&JSON.stringify(encodeDays(local()))!==lastHash)schedule();}
   }
   function schedule(){if(enabled&&!pending)pending=setTimeout(push,60000)}
   window.addEventListener('study-progress-changed',schedule);
@@ -133,7 +133,7 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
   function table(headers){const t=document.createElement('table'),h=t.createTHead().insertRow();for(const label of headers){const th=document.createElement('th');th.scope='col';th.textContent=label;h.append(th)}return [t,t.createTBody()]}
   function showDetail(data){
     const [t,body]=table(['Dia','Concluído','Respondidas','Acertos','Tempo registrado']);
-    for(const d of cleanDays(data.days)){const row=body.insertRow();[d.day,d.complete?'Sim':'Não',d.answered,percent(d.correct,d.graded),Math.round(d.seconds/60)+' min'].forEach(v=>cell(row,v))}
+    for(const d of decodeDays(data.days)){const row=body.insertRow();[d.day,d.complete?'Sim':'Não',d.answered,percent(d.correct,d.graded),Math.round(d.seconds/60)+' min'].forEach(v=>cell(row,v))}
     const h=document.createElement('h4');h.textContent='Detalhes: '+data.email;$('detail').replaceChildren(h,t);
   }
   $('list').onclick=run(async()=>{
@@ -143,7 +143,7 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
     if(!admin||auth.currentUser?.uid!==uid)return;
     const [t,body]=table(['Estudante','Dias','Respondidas','Acertos','Tempo registrado','Última atualização']);
     for(const doc of result.docs){
-      const data=doc.data(), s=totals(data.days), row=body.insertRow(), td=document.createElement('td'), b=document.createElement('button');
+      const data=doc.data(), s=totals(decodeDays(data.days)), row=body.insertRow(), td=document.createElement('td'), b=document.createElement('button');
       b.type='button';b.className='text-button';b.textContent=data.email;b.onclick=()=>{if(admin&&auth.currentUser?.uid===uid)showDetail(data)};td.append(b);row.append(td);
       [s.days+'/30',s.answered,percent(s.correct,s.graded),Math.round(s.seconds/60)+' min',data.updatedAt?.toDate().toLocaleString('pt-BR')||'—'].forEach(v=>cell(row,v));
     }
