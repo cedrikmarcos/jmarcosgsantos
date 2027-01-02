@@ -52,7 +52,7 @@ const TOTAL=10800, key='matematica-5-semanas-v1', $=s=>document.querySelector(s)
 const mathEsc=s=>esc(window.formatStudyMath?window.formatStudyMath(s):s);
 let state={days:{},theme:'light',notification:false}, active=1, qIndex=0, selectedWeek=0, toastId,audioCtx;
 try{const old=JSON.parse(localStorage.getItem(key));if(old&&typeof old.days==='object')state={...state,...old}}catch(e){}
-function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){toast('Não foi possível salvar o progresso neste navegador.');}}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){toast('Não foi possível salvar o progresso neste navegador.');}window.dispatchEvent(new Event('study-progress-changed'));}
 function dayData(day=active){return state.days[day]||(state.days[day]={answers:{},submitted:false,timer:{elapsed:0,start:null,notified:-1}})}
 function questions(){
   const d=dayData();
@@ -171,3 +171,19 @@ $('#switchList').onclick=()=>{if(dayData().bankVersion===currentVersion(active))
 $('#appendReal').onclick=appendRealQuestions;
 $('#restoreArchive').onclick=()=>{const d=dayData();if(!d.archive?.length)return;if(!confirm('Rever a última lista arquivada? A sessão atual também será preservada no histórico.'))return;const index=Number($('#archiveChoice').value);const previous=d.archive.splice(Number.isInteger(index)&&index>=0&&index<d.archive.length?index:d.archive.length-1,1)[0];archiveList(d);d.answers=previous.answers;d.bankVersion=previous.bankVersion;d.submitted=previous.submitted;d.realIds=previous.realIds;qIndex=0;save();renderQuiz();};
 renderDashboard();
+
+// Read-only, minimal summary for explicitly authorized sharing. No answer choices are exported.
+window.studyProgressSnapshot=()=>Array.from({length:30},(_,i)=>{
+ const day=i+1,d=state.days[day],cap=isCalculusDay(day)?10:20;
+ const attempts=[...(d?.archive||[]),...(d?[d]:[])];
+ const current=attempts.filter(a=>a.bankVersion===currentVersion(day));
+ let answered=0,graded=0,correct=0;
+ for(const a of current){
+  const qs=a.bankVersion===4?calculusBank[day]||[]:(a.realIds||[]).map(id=>realById.get(id));
+  const valid=qs.map((q,k)=>q&&Number.isInteger(q.answer)&&q.answer>=0&&Number.isInteger(a.answers?.[k])?k:-1).filter(k=>k>=0);
+  answered=Math.max(answered,valid.length);
+  if(a.submitted&&valid.length>=graded){graded=valid.length;correct=valid.filter(k=>a.answers[k]===qs[k].answer).length;}
+ }
+ return {day,answered:Math.min(cap,answered),graded:Math.min(cap,graded),correct:Math.min(cap,correct),complete:current.some(a=>a.submitted&&(a.bankVersion===4||a.realIds?.length===20)),seconds:d?.timer?Math.max(0,Math.min(TOTAL,Math.round(elapsed(d.timer)))):0};
+});
+
