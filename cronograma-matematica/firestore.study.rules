@@ -1,55 +1,26 @@
 rules_version = '2';
 service cloud.firestore {
  match /databases/{database}/documents {
-  function verified() {
-   return request.auth != null && request.auth.token.email_verified == true;
-  }
-  function admin() {
-   return verified() && exists(/databases/$(database)/documents/studyAdmins/$(request.auth.uid));
-  }
+  function verified() { return request.auth != null && request.auth.token.email_verified == true; }
+  function admin() { return verified() && exists(/databases/$(database)/documents/studyAdmins/$(request.auth.uid)); }
   function owner(uid) { return verified() && request.auth.uid == uid; }
-  function validDay(d,day,cap) {
-   return d is map && d.keys().hasOnly(['day','answered','graded','correct','complete','seconds'])
-   && d.day == day && d.answered is int && d.answered >= 0 && d.answered <= cap
-   && d.graded is int && d.graded >= 0 && d.graded <= d.answered
-   && d.correct is int && d.correct >= 0 && d.correct <= d.graded
-   && d.complete is bool && d.seconds is int && d.seconds >= 0 && d.seconds <= 10800;
+  function counts(xs) {
+   return xs is list && xs.size() == 30
+    && xs.toSet().hasOnly([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20])
+    && xs[24] <= 10 && xs[25] <= 10;
+  }
+  function minutes(xs) {
+   return xs is list && xs.size()==30 && xs.toSet().hasOnly([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180]);
   }
   function validSummary() {
    let d = request.resource.data;
+   let v = d.days;
    return d.keys().hasOnly(['email','days','updatedAt'])
-   && d.email == request.auth.token.email && d.updatedAt == request.time
-   && d.days is list && d.days.size() == 30
-   && validDay(d.days[0],1,20)
-   && validDay(d.days[1],2,20)
-   && validDay(d.days[2],3,20)
-   && validDay(d.days[3],4,20)
-   && validDay(d.days[4],5,20)
-   && validDay(d.days[5],6,20)
-   && validDay(d.days[6],7,20)
-   && validDay(d.days[7],8,20)
-   && validDay(d.days[8],9,20)
-   && validDay(d.days[9],10,20)
-   && validDay(d.days[10],11,20)
-   && validDay(d.days[11],12,20)
-   && validDay(d.days[12],13,20)
-   && validDay(d.days[13],14,20)
-   && validDay(d.days[14],15,20)
-   && validDay(d.days[15],16,20)
-   && validDay(d.days[16],17,20)
-   && validDay(d.days[17],18,20)
-   && validDay(d.days[18],19,20)
-   && validDay(d.days[19],20,20)
-   && validDay(d.days[20],21,20)
-   && validDay(d.days[21],22,20)
-   && validDay(d.days[22],23,20)
-   && validDay(d.days[23],24,20)
-   && validDay(d.days[24],25,10)
-   && validDay(d.days[25],26,10)
-   && validDay(d.days[26],27,20)
-   && validDay(d.days[27],28,20)
-   && validDay(d.days[28],29,20)
-   && validDay(d.days[29],30,20); 
+    && d.email == request.auth.token.email && d.updatedAt == request.time
+    && v is map && v.keys().hasOnly(['answered','graded','correct','complete','minutes'])
+    && counts(v.answered) && counts(v.graded) && counts(v.correct)
+    && v.complete is list && v.complete.size()==30 && v.complete.toSet().hasOnly([true,false])
+    && minutes(v.minutes);
   }
   match /studyAdmins/{uid} {
    allow get: if owner(uid);
