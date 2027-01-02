@@ -34,7 +34,7 @@ if(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.authDo
   const $=id=>box.querySelector('#sharing-'+id), show=(id,on)=>{$(id).hidden=!on}, status=s=>{$('status').textContent=s};
   let auth,db,F,A,boot,enabled=false,epoch=0,lastHash='',pending=null,writing=false,admin=false,unsubscribe=null;
   let active=false;
-  const local=()=>cleanDays(window.studyProgressSnapshot?.());
+  const local=()=>{if(typeof window.studyProgressSnapshot!=='function')throw Error('Atualize a página para sincronizar o progresso.');return cleanDays(window.studyProgressSnapshot());};
   const authRef=uid=>F.doc(db,'studyParticipants',uid);
   const verified=()=>Boolean(auth?.currentUser?.emailVerified);
   function stop(){
