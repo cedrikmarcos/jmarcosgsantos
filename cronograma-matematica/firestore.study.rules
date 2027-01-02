@@ -1,0 +1,65 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function verified() {
+   return request.auth != null && request.auth.token.email_verified == true;
+  }
+  function admin() {
+   return verified() && exists(/databases/$(database)/documents/studyAdmins/$(request.auth.uid));
+  }
+  function owner(uid) { return verified() && request.auth.uid == uid; }
+  function validDay(d,day,cap) {
+   return d is map && d.keys().hasOnly(['day','answered','graded','correct','complete','seconds'])
+   && d.day == day && d.answered is int && d.answered >= 0 && d.answered <= cap
+   && d.graded is int && d.graded >= 0 && d.graded <= d.answered
+   && d.correct is int && d.correct >= 0 && d.correct <= d.graded
+   && d.complete is bool && d.seconds is int && d.seconds >= 0 && d.seconds <= 10800;
+  }
+  function validSummary() {
+   let d = request.resource.data;
+   return d.keys().hasOnly(['email','days','updatedAt'])
+   && d.email == request.auth.token.email && d.updatedAt == request.time
+   && d.days is list && d.days.size() == 30
+   && validDay(d.days[0],1,20)
+   && validDay(d.days[1],2,20)
+   && validDay(d.days[2],3,20)
+   && validDay(d.days[3],4,20)
+   && validDay(d.days[4],5,20)
+   && validDay(d.days[5],6,20)
+   && validDay(d.days[6],7,20)
+   && validDay(d.days[7],8,20)
+   && validDay(d.days[8],9,20)
+   && validDay(d.days[9],10,20)
+   && validDay(d.days[10],11,20)
+   && validDay(d.days[11],12,20)
+   && validDay(d.days[12],13,20)
+   && validDay(d.days[13],14,20)
+   && validDay(d.days[14],15,20)
+   && validDay(d.days[15],16,20)
+   && validDay(d.days[16],17,20)
+   && validDay(d.days[17],18,20)
+   && validDay(d.days[18],19,20)
+   && validDay(d.days[19],20,20)
+   && validDay(d.days[20],21,20)
+   && validDay(d.days[21],22,20)
+   && validDay(d.days[22],23,20)
+   && validDay(d.days[23],24,20)
+   && validDay(d.days[24],25,10)
+   && validDay(d.days[25],26,10)
+   && validDay(d.days[26],27,20)
+   && validDay(d.days[27],28,20)
+   && validDay(d.days[28],29,20)
+   && validDay(d.days[29],30,20); 
+  }
+  match /studyAdmins/{uid} {
+   allow get: if owner(uid);
+   allow list, write: if false;
+  }
+  match /studyParticipants/{uid} {
+   allow get: if owner(uid) || admin();
+   allow list: if admin() && request.query.limit <= 100;
+   allow create, update: if owner(uid) && !admin() && validSummary();
+   allow delete: if owner(uid);
+  }
+ }
+}
